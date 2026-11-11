@@ -1,6 +1,6 @@
 {
- "asOf": "2026-11-11T12:57:42.972Z",
- "fetchedAt": "2026-11-11T12:57:42.972Z",
+ "asOf": "2026-11-11T22:20:09.065Z",
+ "fetchedAt": "2026-11-11T22:20:09.065Z",
  "status": "live",
  "source": "Artificial Analysis Intelligence Index (public leaderboard page)",
  "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
@@ -15,7 +15,7 @@
    "index": 64.6,
    "priceIn": 8,
    "priceOut": 40,
-   "speed": 101,
+   "speed": 95,
    "context": 1000000
   },
   {
@@ -28,7 +28,7 @@
    "index": 62.2,
    "priceIn": 8,
    "priceOut": 40,
-   "speed": 105,
+   "speed": 102,
    "context": 1000000
   },
   {
@@ -41,7 +41,7 @@
    "index": 61.8,
    "priceIn": 8,
    "priceOut": 40,
-   "speed": 96,
+   "speed": 98,
    "context": 1000000
   },
   {
@@ -54,7 +54,7 @@
    "index": 60,
    "priceIn": 4,
    "priceOut": 20,
-   "speed": 78,
+   "speed": 79,
    "context": 1000000
   },
   {
@@ -93,7 +93,7 @@
    "index": 57.4,
    "priceIn": 4,
    "priceOut": 20,
-   "speed": 110,
+   "speed": 108,
    "context": 1000000
   },
   {
@@ -106,7 +106,7 @@
    "index": 56.9,
    "priceIn": 10,
    "priceOut": 50,
-   "speed": 38,
+   "speed": 37,
    "context": 1000000
   },
   {
@@ -119,7 +119,7 @@
    "index": 56.4,
    "priceIn": 8,
    "priceOut": 40,
-   "speed": 93,
+   "speed": 92,
    "context": 1000000
   },
   {
@@ -171,7 +171,7 @@
    "index": 54.5,
    "priceIn": 2,
    "priceOut": 10,
-   "speed": 145,
+   "speed": 146,
    "context": 1000000
   },
   {
@@ -184,7 +184,7 @@
    "index": 54.2,
    "priceIn": 4,
    "priceOut": 20,
-   "speed": 62,
+   "speed": 60,
    "context": 1000000
   },
   {
@@ -197,7 +197,7 @@
    "index": 53.9,
    "priceIn": 8,
    "priceOut": 40,
-   "speed": 95,
+   "speed": 96,
    "context": 1000000
   },
   {
@@ -210,7 +210,7 @@
    "index": 52.5,
    "priceIn": 2,
    "priceOut": 10,
-   "speed": 55,
+   "speed": 54,
    "context": 1000000
   },
   {
@@ -223,7 +223,7 @@
    "index": 51.8,
    "priceIn": 4,
    "priceOut": 20,
-   "speed": 106,
+   "speed": 105,
    "context": 1000000
   },
   {
@@ -236,7 +236,7 @@
    "index": 51.6,
    "priceIn": 10,
    "priceOut": 50,
-   "speed": 43,
+   "speed": 42,
    "context": 1000000
   },
   {
@@ -249,7 +249,7 @@
    "index": 51.3,
    "priceIn": 1,
    "priceOut": 5,
-   "speed": 74,
+   "speed": 72,
    "context": 1000000
   },
   {
@@ -262,7 +262,7 @@
    "index": 50.4,
    "priceIn": 4,
    "priceOut": 20,
-   "speed": 66,
+   "speed": 65,
    "context": 1000000
   },
   {
@@ -275,7 +275,7 @@
    "index": 50.3,
    "priceIn": 2,
    "priceOut": 10,
-   "speed": 56,
+   "speed": 55,
    "context": 1000000
   },
   {
@@ -301,7 +301,7 @@
    "index": 49.9,
    "priceIn": 2,
    "priceOut": 10,
-   "speed": 139,
+   "speed": 138,
    "context": 1000000
   },
   {
@@ -340,7 +340,7 @@
    "index": 46.3,
    "priceIn": 2,
    "priceOut": 10,
-   "speed": 58,
+   "speed": 57,
    "context": 1000000
   },
   {
@@ -353,7 +353,7 @@
    "index": 45.3,
    "priceIn": 1,
    "priceOut": 5,
-   "speed": 72,
+   "speed": 71,
    "context": 1000000
   },
   {
@@ -366,7 +366,7 @@
    "index": 43.6,
    "priceIn": 4,
    "priceOut": 20,
-   "speed": 120,
+   "speed": 115,
    "context": 1048576
   },
   {
@@ -392,7 +392,7 @@
    "index": 42.4,
    "priceIn": 1,
    "priceOut": 5,
-   "speed": 70,
+   "speed": 68,
    "context": 1000000
   },
   {
@@ -405,7 +405,7 @@
    "index": 41.5,
    "priceIn": 2,
    "priceOut": 10,
-   "speed": 141,
+   "speed": 140,
    "context": 1000000
   },
   {
@@ -418,7 +418,7 @@
    "index": 40.5,
    "priceIn": 4,
    "priceOut": 20,
-   "speed": 120,
+   "speed": 113,
    "context": 1048576
   },
   {
@@ -431,7 +431,7 @@
    "index": 38.2,
    "priceIn": 1,
    "priceOut": 5,
-   "speed": 70,
+   "speed": 68,
    "context": 1000000
   },
   {
@@ -457,7 +457,7 @@
    "index": 36,
    "priceIn": 0.1,
    "priceOut": 0.5,
-   "speed": 454,
+   "speed": 446,
    "context": 1048576
   },
   {
@@ -470,7 +470,7 @@
    "index": 35.5,
    "priceIn": 2,
    "priceOut": 6,
-   "speed": 63,
+   "speed": 64,
    "context": 500000
   },
   {
@@ -496,7 +496,7 @@
    "index": 34.8,
    "priceIn": 4,
    "priceOut": 20,
-   "speed": 108,
+   "speed": 107,
    "context": 1000000
   },
   {
@@ -509,7 +509,7 @@
    "index": 34.8,
    "priceIn": 2,
    "priceOut": 10,
-   "speed": 56,
+   "speed": 55,
    "context": 1000000
   },
   {
@@ -548,7 +548,7 @@
    "index": 34.1,
    "priceIn": 0.1,
    "priceOut": 0.5,
-   "speed": 459,
+   "speed": 447,
    "context": 1048576
   },
   {
@@ -574,7 +574,7 @@
    "index": 32.6,
    "priceIn": 0.3,
    "priceOut": 1.2,
-   "speed": 142,
+   "speed": 145,
    "context": 1000000
   },
   {
@@ -587,7 +587,7 @@
    "index": 31.7,
    "priceIn": 1.4,
    "priceOut": 4.4,
-   "speed": 70,
+   "speed": 72,
    "context": 1000000
   },
   {
@@ -626,7 +626,7 @@
    "index": 30.8,
    "priceIn": 0.75,
    "priceOut": 3.75,
-   "speed": 115,
+   "speed": 114,
    "context": 1000000
   },
   {
@@ -639,7 +639,7 @@
    "index": 30.6,
    "priceIn": 0.3,
    "priceOut": 1,
-   "speed": 116,
+   "speed": 109,
    "context": 1024000
   },
   {
@@ -652,7 +652,7 @@
    "index": 30.5,
    "priceIn": 1,
    "priceOut": 5,
-   "speed": 69,
+   "speed": 68,
    "context": 1000000
   },
   {
@@ -678,7 +678,7 @@
    "index": 29.9,
    "priceIn": 0.1,
    "priceOut": 0.5,
-   "speed": 228,
+   "speed": 227,
    "context": 1000000
   },
   {
@@ -717,7 +717,7 @@
    "index": 29.4,
    "priceIn": 1,
    "priceOut": 5,
-   "speed": 68,
+   "speed": 66,
    "context": 1000000
   },
   {
@@ -730,8 +730,21 @@
    "index": 29.1,
    "priceIn": 0.15,
    "priceOut": 0.6,
-   "speed": 162,
+   "speed": 158,
    "context": 1000000
+  },
+  {
+   "slug": "qwen3-8-flash-next",
+   "name": "Qwen3.8-Flash-Next",
+   "creator": "Alibaba",
+   "color": "#ff7018",
+   "openWeights": true,
+   "reasoning": true,
+   "index": 28.6,
+   "priceIn": 0.15,
+   "priceOut": 0.47,
+   "speed": 81,
+   "context": 256000
   },
   {
    "slug": "deepseek-v4-1-flash-1017-high",
@@ -743,7 +756,7 @@
    "index": 28.6,
    "priceIn": 0.3,
    "priceOut": 1.2,
-   "speed": 146,
+   "speed": 148,
    "context": 1000000
   },
   {
@@ -782,7 +795,7 @@
    "index": 27.8,
    "priceIn": 0.15,
    "priceOut": 0.5,
-   "speed": 49,
+   "speed": 48,
    "context": 1000000
   },
   {
@@ -808,7 +821,7 @@
    "index": 26.1,
    "priceIn": 0.7,
    "priceOut": 2.1,
-   "speed": 120,
+   "speed": 118,
    "context": 1000000
   },
   {
@@ -821,7 +834,7 @@
    "index": 25.6,
    "priceIn": 2,
    "priceOut": 10,
-   "speed": 138,
+   "speed": 137,
    "context": 1000000
   },
   {
@@ -834,7 +847,7 @@
    "index": 24.9,
    "priceIn": 1.25,
    "priceOut": 4.25,
-   "speed": 172,
+   "speed": 168,
    "context": 1048576
   },
   {
@@ -847,7 +860,7 @@
    "index": 24.6,
    "priceIn": 0.1,
    "priceOut": 0.5,
-   "speed": 225,
+   "speed": 224,
    "context": 1000000
   },
   {
@@ -860,7 +873,7 @@
    "index": 24,
    "priceIn": 0.1,
    "priceOut": 0.3,
-   "speed": 197,
+   "speed": 198,
    "context": 1000000
   },
   {
@@ -873,7 +886,7 @@
    "index": 23.5,
    "priceIn": 0.1,
    "priceOut": 0.5,
-   "speed": 103,
+   "speed": 102,
    "context": 1000000
   },
   {
@@ -886,7 +899,7 @@
    "index": 23.1,
    "priceIn": 0.7,
    "priceOut": 2.1,
-   "speed": 111,
+   "speed": 107,
    "context": 1000000
   },
   {
@@ -899,7 +912,7 @@
    "index": 23.1,
    "priceIn": 1.32,
    "priceOut": 3.96,
-   "speed": 70,
+   "speed": 73,
    "context": 1000000
   },
   {
@@ -912,7 +925,7 @@
    "index": 23.1,
    "priceIn": 1.4,
    "priceOut": 4.4,
-   "speed": 61,
+   "speed": 60,
    "context": 1000000
   },
   {
@@ -925,7 +938,7 @@
    "index": 22.5,
    "priceIn": 0.75,
    "priceOut": 3.75,
-   "speed": 106,
+   "speed": 104,
    "context": 1000000
   },
   {
@@ -964,7 +977,7 @@
    "index": 20.1,
    "priceIn": 0.5,
    "priceOut": 3,
-   "speed": 46,
+   "speed": 44,
    "context": 256000
   },
   {
@@ -977,7 +990,7 @@
    "index": 18.9,
    "priceIn": 0.3,
    "priceOut": 1.2,
-   "speed": 120,
+   "speed": 121,
    "context": 1000000
   },
   {
@@ -990,7 +1003,7 @@
    "index": 18.6,
    "priceIn": 0.1,
    "priceOut": 0.5,
-   "speed": 220,
+   "speed": 218,
    "context": 1000000
   },
   {
@@ -1003,7 +1016,7 @@
    "index": 18.5,
    "priceIn": 0.1,
    "priceOut": 0.5,
-   "speed": 99,
+   "speed": 97,
    "context": 1000000
   },
   {
@@ -1029,21 +1042,8 @@
    "index": 17.8,
    "priceIn": 0,
    "priceOut": 0,
-   "speed": 208,
+   "speed": 211,
    "context": 524288
-  },
-  {
-   "slug": "reflection-beam",
-   "name": "Beam 1.0",
-   "creator": "Reflection",
-   "color": "#195428",
-   "openWeights": true,
-   "reasoning": true,
-   "index": 17.7,
-   "priceIn": 0.4,
-   "priceOut": 1.2,
-   "speed": 287,
-   "context": 1048576
   }
  ]
 }
