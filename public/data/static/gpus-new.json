@@ -1,0 +1,15 @@
+{
+ "asOf": "2026-11-10", "status": "snapshot",
+ "source": "Lowest new in-stock US price — rtx.live (RTX 50) and BasketPrice (others); MSRP = launch price",
+ "sourceUrl": "https://rtx.live/",
+ "sources": [{"label":"rtx.live","url":"https://rtx.live/"},{"label":"BasketPrice GPU","url":"https://www.basketprice.com/gpu"}],
+ "items": [
+  {"label":"RTX 5090","slug":"rtx-5090","msrp":1999,"newLow":6200,"newSrc":"rtx.live (Newegg)"},
+  {"label":"RTX 5080","slug":"rtx-5080","msrp":999,"newLow":1700,"newSrc":"rtx.live (Best Buy)"},
+  {"label":"RTX 5070 Ti","slug":"rtx-5070-ti","msrp":749,"newLow":1180,"newSrc":"rtx.live (Amazon)"},
+  {"label":"RTX 5070","slug":"rtx-5070","msrp":549,"newLow":800,"newSrc":"rtx.live"},
+  {"label":"RTX 5060 Ti 16GB","slug":"rtx-5060-ti-16","msrp":429,"newLow":769.99,"newSrc":"rtx.live (PNY listing)"},
+  {"label":"RX 9070 XT","slug":"rx-9070-xt","msrp":599,"newLow":959.99,"newSrc":"BasketPrice"},
+  {"label":"RTX 3060 12GB","slug":"rtx-3060-12","msrp":329,"newLow":459.99,"newSrc":"BasketPrice"}
+ ]
+}

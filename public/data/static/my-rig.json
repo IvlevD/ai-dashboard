@@ -1,0 +1,9 @@
+{
+ "status": "config",
+ "note": "Daniel's own hardware; used values come from gpus-used.json when a matching slug exists.",
+ "items": [
+  {"name":"Dell R730 · Proxmox","role":"Homelab server","gpu":"RTX 3060 12GB","slug":"rtx-3060-12","mem":"12 GB VRAM"},
+  {"name":"Gaming / AI PC","role":"Workstation","gpu":"RTX 5070 Ti","slug":"rtx-5070-ti","mem":"16 GB VRAM"},
+  {"name":"Mac Studio M6 Ultra","role":"MLX / Ollama","gpu":"Apple silicon","slug":null,"mem":"256 GB unified"}
+ ]
+}
