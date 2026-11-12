@@ -4,7 +4,14 @@ The site is 100% static: `npm run build` writes everything to `dist/` with **rel
 (`vite.config.ts` uses `base: './'`), so the folder works at a domain root or in a sub-folder.
 Data lives in `dist/data/*.json` and is just more static files.
 
-## Option A — GitHub Connect + scheduled refresh (recommended)
+## Current setup — hub repo `IvlevD/sites` (Nov 2026)
+
+Porkbun GitHub Connect points at **`IvlevD/sites` → `main`** (one repo per domain; subdomain rows map to folders).
+The workflow publishes `dist/` into `sites/ai/` (replacing only that folder) using the deploy key stored as the
+`SITES_DEPLOY_KEY` Actions secret, and Porkbun's subdomain row `ai` → `/ai` serves it at `ai.<domain>`.
+The `deploy` branch below is still published as well, for now. See the `sites` repo README.
+
+## Option A — GitHub Connect + scheduled refresh (single-site setup)
 
 Porkbun's GitHub Connect watches **one repo + one branch** and serves that branch's **root** as-is
 (it doesn't run a build step). So a GitHub Action builds the site and pushes `dist/` to a `deploy` branch:
