@@ -14,7 +14,16 @@ const $ = <T extends Element = HTMLElement>(s: string, el: ParentNode = document
 const esc = (s: any) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]!));
 const C = { cyan: '#22d3ee', lime: '#a3e635', pink: '#f472b6', violet: '#a78bfa', amber: '#fbbf24', red: '#fb7185', green: '#4ade80', blue: '#60a5fa', mut: '#8b95a5', dim: '#5b6575', line: 'rgba(148,163,184,.12)' };
 const PALETTE = [C.cyan, C.lime, C.pink, C.violet, C.amber, C.blue, C.green, C.red, '#2dd4bf', '#f97316', '#e879f9', '#94a3b8'];
-const KIND_C: Record<string, string> = { consumer: C.cyan, server: C.amber, workstation: C.violet };
+const KIND_C: Record<string, string> = { consumer: C.cyan, server: C.amber, workstation: C.violet, mining: C.pink };
+const SV_PAL = PALETTE.filter((c) => c !== C.pink && c !== C.cyan);
+const PINNED = ['rtx-3090-24', 'cmp-170hx'];
+/** keep top-n but always include pinned cards, then re-sort */
+function withPinned(all: any[], n: number, desc: boolean): any[] {
+  const sorted = [...all].sort((a, b) => (desc ? b.value - a.value : a.value - b.value));
+  const top = sorted.slice(0, n);
+  for (const x of sorted) if (x.slug && PINNED.includes(x.slug) && !top.includes(x)) top.push(x);
+  return top.map((x) => (PINNED.includes(x.slug) ? { ...x, name: '◆ ' + x.name } : x)).sort((a, b) => (desc ? b.value - a.value : a.value - b.value));
+}
 const usd = (n: number | null | undefined, d = 0) => (n == null || isNaN(+n) ? '—' : '$' + (+n).toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d }));
 const compact = (n: number) => Intl.NumberFormat('en-US', { notation: 'compact', maximumFractionDigits: 1 }).format(n);
 const pct = (n: number | null | undefined, d = 1) => (n == null ? '—' : `${n > 0 ? '+' : ''}${n.toFixed(d)}%`);
@@ -117,7 +126,7 @@ function kpiPanel() {
   const el = panel({ id: 'kpi', title: 'Pulse', idx: '00', accent: C.cyan, span: [12, 8, 6, 4, 18] });
   const aa = D.aa?.items?.[0], lm = D.lmarena?.items?.[0], dc = D.dc?.items?.[0];
   const g = (s: string) => D.gpus?.items?.find((x: any) => x.slug === s);
-  const g3090 = g('rtx-3090-24'), gp40 = g('tesla-p40');
+  const g3090 = g('rtx-3090-24'), gp40 = g('tesla-p40'), cmp = g('cmp-170hx');
   const ram = D.ram?.items, ssd = D.ssd?.items, nv = D.stocks?.items?.find((x: any) => x.symbol === 'NVDA');
   const r0 = ram?.at(-31) ?? ram?.[0], r1 = ram?.at(-1);
   const k = (label: string, value: string, sub: string, c: string, st: Status, sp = '') => `<div class="kpi" style="--c:${c}"><div class="k-badge">${badge(st)}</div><div class="k-l">${label}</div><div class="k-row"><div class="k-v" title="${value}">${value}</div>${sp}</div><div class="k-s" title="${sub}">${sub}</div></div>`;
@@ -128,6 +137,7 @@ function kpiPanel() {
     nv ? k('NVDA', usd(nv.price, 2), `${pct(nv.changePct, 2)} · cap ${nv.marketCap ?? '—'}`, nv.changePct >= 0 ? C.green : C.red, 'live', spark(nv.spark, 64, 22)) : '',
     g3090 ? k('Used RTX 3090', usd(g3090.median), `${pct(g3090.change7d)} 7d · ${g3090.sales} sold/${g3090.windowDays}d`, C.lime, 'live', spark(g3090.history.map((h: any) => h[1]).slice(-60), 64, 22)) : '',
     gp40 ? k('Used Tesla P40', usd(gp40.median), `${pct(gp40.change7d)} 7d · $${(gp40.median / 24).toFixed(0)}/GB VRAM`, C.amber, 'live', spark(gp40.history.map((h: any) => h[1]).slice(-60), 64, 22)) : '',
+    cmp?.median ? k('CMP 170HX · 8→64GB unlock', usd(cmp.median), `reported paid, n=${cmp.sales}/30d · $${Math.round(cmp.median / cmp.vram)}/GB @64GB`, C.pink, 'live', spark(cmp.history.map((h: any) => h[1]), 64, 22, C.pink)) : '',
     r1 ? k('DDR5 $/GB', usd(r1.ddr5PerGB, 2), `${pct(((r1.ddr5PerGB - r0.ddr5PerGB) / r0.ddr5PerGB) * 100)} 30d · 32GB kit ${usd(r1.ddr5_32)}`, C.pink, 'live', spark(ram.map((x: any) => x.ddr5PerGB), 64, 22, C.pink)) : '',
     ssd?.length ? k('2TB NVMe $/TB', usd(ssd.at(-1).nvme2, 2), `4TB ${usd(ssd.at(-1).nvme4, 2)}/TB · 1TB ${usd(ssd.at(-1).nvme1, 2)}/TB`, C.blue, 'live', spark(ssd.map((x: any) => x.nvme2).filter(Boolean), 64, 22, C.blue)) : '',
   ].join('')}</div>`;
@@ -215,13 +225,15 @@ function usedGpuPanel() {
   const el = panel({ id: 'used', title: 'GPU prices — used (eBay sold)', idx: '05', accent: C.lime, span: [5, 5, 6, 4, 8] });
   const g = D.gpus; if (!g) return missing(el, 'GPU');
   const specs = D.specs?.items || {};
-  const groups: [string, string][] = [['consumer', 'Consumer'], ['workstation', 'Workstation'], ['server', 'Server / datacenter']];
+  const groups: [string, string][] = [['consumer', 'Consumer'], ['workstation', 'Workstation'], ['server', 'Server / datacenter'], ['mining', 'Mining → AI (community-reported prices)']];
+  const cs = D.cmpSnap;
   const max = Math.max(...g.items.map((x: any) => priceOf(x) || 0));
   body(el).innerHTML = `<div class="scroll"><table class="tbl"><thead><tr><th>GPU</th><th class="num">VRAM</th><th class="num">Median</th><th class="num">Typical range</th><th class="num">7d</th><th>Trend (≈90d)</th><th class="num">$/GB</th><th class="num">Sold</th></tr></thead><tbody>${groups.map(([k, label]) => `<tr class="grp"><td colspan="8">${label}</td></tr>` + g.items.filter((x: any) => x.kind === k).map((x: any) => {
     const p = priceOf(x); const thin = x.median == null;
-    return `<tr><td class="name"><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a></td><td class="num">${x.vram}GB</td><td class="num bar-cell"><div class="bar" style="width:${((p || 0) / max) * 100}%"></div><span>${usd(p)}${thin ? '<span class="pill" title="Too few recent sales for a typical price; last tape median shown">thin</span>' : ''}</span></td><td class="num" style="color:var(--dim)">${x.range ? `${usd(x.range[0])}–${usd(x.range[1])}` : '—'}</td><td class="num ${cls(x.change7d)}">${pct(x.change7d)}</td><td>${spark(x.history.map((h: any) => h[1]).slice(-90), 90, 20)}</td><td class="num">${p ? '$' + Math.round(p / x.vram) : '—'}</td><td class="num" style="color:var(--mut)">${x.sales ?? '—'}${x.windowDays ? `<span style="color:var(--dim)">/${x.windowDays}d</span>` : ''}</td></tr>`;
-  }).join('')).join('')}</tbody></table></div>`;
-  foot(el, [{ status: 'live', asOf: g.asOf, src: 'GPU Sold — US eBay sold medians incl. shipping', url: g.sourceUrl }], specs ? '' : '');
+    const tag = x.slug === 'cmp-170hx' ? `<a class="pill notable" href="https://cmp.wiki/wiki/Unlocks" target="_blank" rel="noopener" title="${esc(cs?.verdict || '8 GB SKU unlocks to 64 GB via the cmpunlocker driver patch')}">8→64GB unlock ↗</a>` : '';
+    return `<tr class="${PINNED.includes(x.slug) ? 'pin' : ''}"><td class="name"><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a>${tag}</td><td class="num">${x.vramNote ? `<span title="${esc(x.vramNote)}">${x.vram}GB*</span>` : x.vram + 'GB'}</td><td class="num bar-cell"><div class="bar" style="width:${((p || 0) / max) * 100}%"></div><span>${usd(p)}${thin ? '<span class="pill" title="Too few recent sales for a typical price; last tape median shown">thin</span>' : ''}${x.reported ? '<span class="pill" title="Median of member-reported USD paid/sold prices on cmp.wiki, last 30 days; not an eBay sold median">rep</span>' : ''}</span></td><td class="num" style="color:var(--dim)">${x.range ? `${usd(x.range[0])}–${usd(x.range[1])}` : '—'}</td><td class="num ${cls(x.change7d)}">${pct(x.change7d)}</td><td>${spark(x.history.map((h: any) => h[1]).slice(-90), 90, 20)}</td><td class="num">${p ? '$' + Math.round(p / x.vram) : '—'}</td><td class="num" style="color:var(--mut)">${x.sales ?? '—'}${x.windowDays ? `<span style="color:var(--dim)">/${x.windowDays}d</span>` : ''}</td></tr>`;
+  }).join('')).join('')}${cs ? `<tr class="callout"><td colspan="8"><b>Notable: CMP 170HX.</b> ${esc(cs.verdict)} ${cs.links.map((l: any) => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join(' · ')}</td></tr>` : ''}</tbody></table></div>`;
+  foot(el, [{ status: 'live', asOf: g.asOf, src: 'GPU Sold — US eBay sold medians incl. shipping', url: g.sourceUrl }, ...(D.cmp ? [{ status: 'live' as Status, asOf: D.cmp.asOf, src: 'CMP 170HX: cmp.wiki price log', url: D.cmp.sourceUrl }] : [])], '* CMP 170HX VRAM = 64 GB unlocked (8 GB SKU, 8 GB stock); range = 30-day IQR of reports.');
 }
 
 function newVsUsedPanel() {
@@ -232,16 +244,16 @@ function newVsUsedPanel() {
   mkChart($('.chart', el), {
     legend: { top: 0, right: 0, textStyle: { color: C.mut, fontSize: 10.5 }, itemWidth: 10, itemHeight: 8 },
     grid: { left: 6, right: 10, top: 26, bottom: 4, containLabel: true },
-    xAxis: { type: 'category', data: rows.map((r: any) => r.label.replace('RTX ', '').replace(' 16GB', '').replace(' 12GB', '')), ...AX, axisLabel: { ...AX.axisLabel, interval: 0, rotate: 0, fontSize: 10 } },
+    xAxis: { type: 'category', data: rows.map((r: any) => r.label.replace('RTX ', '').replace(' 16GB', '').replace(' 12GB', '')), ...AX, axisLabel: { ...AX.axisLabel, interval: 0, rotate: 0, fontSize: 10, formatter: (v: string) => (v === '3090' ? '{pin|3090}' : v), rich: { pin: { color: C.lime, fontWeight: 700, fontFamily: 'JetBrains Mono Variable', fontSize: 10 } } } },
     yAxis: { type: 'log', logBase: 2, ...AX, min: 256, axisLabel: { ...AX.axisLabel, formatter: (v: number) => '$' + compact(v) } },
-    tooltip: { ...TT, trigger: 'axis', valueFormatter: (v: number) => usd(v) },
+    tooltip: { ...TT, trigger: 'axis', formatter: (p: any) => { const r = rows[p[0].dataIndex]; return `<b>${esc(r.label)}</b><br/>MSRP ${usd(r.msrp)}${r.msrpSrc ? ` <span style="opacity:.6">(${esc(r.msrpSrc)})</span>` : ''}<br/>New ${r.newLow ? usd(r.newLow) : 'n/a'} <span style="opacity:.6">${esc(r.newSrc || '')}</span><br/>Used median ${usd(r.used)}${r.note ? `<br/><span style="opacity:.7;white-space:normal;display:inline-block;max-width:280px">${esc(r.note)}</span>` : ''}`; } },
     series: [
       { name: 'MSRP', type: 'bar', data: rows.map((r: any) => r.msrp), itemStyle: { color: 'rgba(148,163,184,.35)', borderRadius: [3, 3, 0, 0] }, barGap: '10%' },
       { name: 'New (lowest)', type: 'bar', data: rows.map((r: any) => r.newLow), itemStyle: { color: grad(C.cyan, false), borderRadius: [3, 3, 0, 0] } },
       { name: 'Used median', type: 'bar', data: rows.map((r: any) => r.used), itemStyle: { color: grad(C.lime, false), borderRadius: [3, 3, 0, 0] } },
     ],
   });
-  foot(el, [{ status: 'snapshot', asOf: n.asOf, src: 'rtx.live', url: 'https://rtx.live/' }, { status: 'snapshot', src: 'BasketPrice', url: 'https://www.basketprice.com/gpu' }, { status: 'live', src: 'used: GPU Sold', url: 'https://gpusold.com/' }], 'Log scale. New = lowest in-stock US retail; memory shortage has pushed street prices far above MSRP.');
+  foot(el, [{ status: 'snapshot', asOf: n.asOf, src: 'rtx.live', url: 'https://rtx.live/' }, { status: 'snapshot', src: 'BasketPrice', url: 'https://www.basketprice.com/gpu' }, { status: 'live', src: 'used: GPU Sold', url: 'https://gpusold.com/' }], 'Log scale. New = lowest in-stock US retail. RTX 3090 "new" = leftover reseller stock (<a href="https://www.itcreations.com/product/132529" target="_blank" rel="noopener">IT Creations</a>); mainstream retail is gone. MSRP <a href="https://www.nvidia.com/en-us/geforce/news/introducing-rtx-30-series-graphics-cards/" target="_blank" rel="noopener">$1,499</a>.');
 }
 
 function valuePanel() {
@@ -256,20 +268,22 @@ function valuePanel() {
         grid: { left: 6, right: 20, top: 28, bottom: 6, containLabel: true },
         xAxis: { type: 'log', ...AX, axisLabel: { ...AX.axisLabel, formatter: (v: number) => '$' + compact(v) } },
         yAxis: { type: 'value', name: 'GB/s', nameTextStyle: { color: C.dim, fontSize: 10 }, ...AX },
-        tooltip: { ...TT, formatter: (p: any) => { const x = p.data.x; return `<b>${esc(x.label)}</b><br/>${usd(x.p)} used · ${x.vram} GB<br/>${x.bw} GB/s → <b>${Math.round((x.bw / x.p) * 1000)}</b> GB/s per $1k<br/>$${Math.round(x.p / x.vram)}/GB VRAM`; } },
-        series: ['consumer', 'workstation', 'server'].map((k) => ({ name: k, type: 'scatter', data: rows.filter((x: any) => x.kind === k).map((x: any) => ({ value: [x.p, x.bw], x, symbolSize: 6 + Math.sqrt(x.vram) * 3.2 })),
+        tooltip: { ...TT, formatter: (p: any) => { const x = p.data.x; return `<b>${esc(x.label)}</b><br/>${usd(x.p)} ${x.reported ? 'reported paid (cmp.wiki)' : 'used'} · ${x.vram} GB${x.vramNote ? ' (unlocked; 8 GB stock)' : ''}<br/>${x.bw} GB/s → <b>${Math.round((x.bw / x.p) * 1000)}</b> GB/s per $1k<br/>$${Math.round(x.p / x.vram)}/GB VRAM`; } },
+        series: ['consumer', 'workstation', 'server', 'mining'].map((k) => ({ name: k, type: 'scatter', data: rows.filter((x: any) => x.kind === k).map((x: any) => ({ value: [x.p, x.bw], x, symbolSize: 6 + Math.sqrt(x.vram) * 3.2 })),
           itemStyle: { color: KIND_C[k] + 'cc', borderColor: KIND_C[k], borderWidth: 1, shadowBlur: 12, shadowColor: KIND_C[k] },
-          label: { show: ch.clientWidth > 480, position: 'top', color: '#c9d1d9', fontSize: 9.5, formatter: (p: any) => p.data.x.label.replace('Tesla ', '').replace('Instinct ', '').replace('RTX ', '').replace('Quadro ', '') } })),
+          label: { show: ch.clientWidth > 480, position: 'top', color: '#c9d1d9', fontSize: 9.5, formatter: (p: any) => p.data.x.label.replace('Tesla ', '').replace('Instinct ', '').replace('RTX ', '').replace('Quadro ', '') },
+          labelLayout: { hideOverlap: true } })).concat([{ name: 'pinned', type: 'scatter', z: 5, silent: true, data: rows.filter((x: any) => PINNED.includes(x.slug)).map((x: any) => ({ value: [x.p, x.bw], symbolSize: 10 + Math.sqrt(x.vram) * 3.2 })), itemStyle: { color: 'transparent', borderColor: '#fff', borderWidth: 1.5, borderType: 'dashed' } as any,
+          label: { show: ch.clientWidth <= 480, position: 'right', color: '#fff', fontWeight: 700, fontSize: 10, formatter: (p: any) => (p.dataIndex === 0 && rows.filter((x: any) => PINNED.includes(x.slug))[0] ? rows.filter((x: any) => PINNED.includes(x.slug))[p.dataIndex].label.replace('RTX ', '') : rows.filter((x: any) => PINNED.includes(x.slug))[p.dataIndex].label) } } as any]),
         legend: { bottom: 0, right: 0, textStyle: { color: C.mut, fontSize: 10 }, itemWidth: 8, itemHeight: 8, show: false },
       });
     } else if (i === 1) {
-      const r = rows.map((x: any) => ({ name: x.label, value: Math.round((x.bw / x.p) * 1000), color: KIND_C[x.kind] })).sort((a: any, b: any) => b.value - a.value).slice(0, 14);
+      const r = withPinned(rows.map((x: any) => ({ slug: x.slug, name: x.label, value: Math.round((x.bw / x.p) * 1000), color: KIND_C[x.kind] })), 14, true);
       hbar(ch, r, { fmt: (v) => v + ' GB/s' });
     } else {
-      const r = rows.map((x: any) => ({ name: `${x.label} (${x.vram}GB)`, value: Math.round(x.p / x.vram), color: KIND_C[x.kind] })).sort((a: any, b: any) => a.value - b.value).slice(0, 14);
+      const r = withPinned(rows.map((x: any) => ({ slug: x.slug, name: `${x.label} (${x.vram}GB${x.vramNote ? ' unlocked' : ''})`, value: Math.round(x.p / x.vram), color: KIND_C[x.kind] })), 14, false);
       hbar(ch, r, { fmt: (v) => '$' + v + '/GB' });
     }
-    foot(el, [{ status: 'live', asOf: g.asOf, src: 'used prices: GPU Sold', url: g.sourceUrl }, { status: 'spec', src: 'bandwidth: TechPowerUp GPU DB', url: D.specs.sourceUrl }], 'x = used price (log) · y = memory bandwidth (≈ single-user LLM decode speed) · bubble = VRAM. cyan consumer · violet workstation · amber server');
+    foot(el, [{ status: 'live', asOf: g.asOf, src: 'used prices: GPU Sold', url: g.sourceUrl }, { status: 'spec', src: 'bandwidth: TechPowerUp GPU DB', url: D.specs.sourceUrl }, ...(D.cmp ? [{ status: 'live' as Status, src: 'CMP 170HX price: cmp.wiki reports', url: D.cmp.sourceUrl }, { status: 'spec' as Status, src: '170HX 1,493 GB/s', url: 'https://askgeek.io/en/gpus/NVIDIA/CMP-170HX-8-GB' }] : [])], 'x = used price (log) · y = memory bandwidth (≈ single-user LLM decode speed) · bubble = VRAM. cyan consumer · violet workstation · amber server · pink mining. Dashed ring = pinned (RTX 3090, CMP 170HX). 170HX uses its unlocked 64 GB; PCIe Gen1–2 makes model loads slow.');
   });
 }
 
@@ -284,7 +298,7 @@ function serverTrendPanel() {
       return foot(el, [{ status: 'snapshot', asOf: a.asOf, src: 'CresvaMent eBay asking-price index', url: a.sourceUrl }], 'Asking prices, not sold prices — higher-end datacenter cards rarely sell enough on eBay for a sold median.');
     }
     if (!g) return missing(el, 'GPU');
-    const sv = g.items.filter((x: any) => x.kind === 'server' && x.history.length > 5);
+    const sv = g.items.filter((x: any) => (x.kind === 'server' || x.slug === 'rtx-3090-24' || (i === 1 && x.slug === 'cmp-170hx')) && x.history.length > 5);
     const dates = [...new Set(sv.flatMap((x: any) => x.history.map((h: any) => h[0])))].sort() as string[];
     b.innerHTML = '<div class="chart"></div>';
     mkChart($('.chart', b), {
@@ -295,21 +309,22 @@ function serverTrendPanel() {
       tooltip: { ...TT, trigger: 'axis', valueFormatter: (v: number) => (v == null ? '—' : i === 0 ? v.toFixed(1) : usd(v)) },
       series: sv.map((x: any, k: number) => {
         const m = new Map(x.history.map((h: any) => [h[0], h[1]])); const first = x.history[0][1];
-        return { name: x.label.replace('Tesla ', '').replace('Instinct ', ''), type: 'line', smooth: 0.3, showSymbol: false, connectNulls: true, lineStyle: { width: 1.8 }, color: PALETTE[k % PALETTE.length],
+        const ref = x.slug === 'rtx-3090-24', cm = x.slug === 'cmp-170hx';
+        return { name: x.label.replace('Tesla ', '').replace('Instinct ', '') + (ref ? ' (ref)' : cm ? ' (weekly, reported)' : ''), type: 'line', smooth: 0.3, showSymbol: cm, symbolSize: 4, connectNulls: true, z: ref || cm ? 4 : 2, lineStyle: { width: ref || cm ? 2.4 : 1.8, type: ref ? 'dashed' : 'solid' }, color: ref ? C.cyan : cm ? C.pink : SV_PAL[k % SV_PAL.length],
           data: dates.map((d) => { const v = m.get(d) as number | undefined; return v == null ? null : i === 0 ? +((v / first) * 100).toFixed(1) : v; }) };
       }),
     });
-    foot(el, [{ status: 'live', asOf: g.asOf, src: 'GPU Sold daily sold medians', url: g.sourceUrl }], i === 0 ? 'Indexed: 100 = first tracked day for each card (window differs per card, ≈2–4 months).' : '');
+    foot(el, [{ status: 'live', asOf: g.asOf, src: 'GPU Sold daily sold medians', url: g.sourceUrl }], i === 0 ? 'Indexed: 100 = first tracked day for each card (window differs per card, ≈2–4 months). Dashed = RTX 3090 consumer reference. CMP 170HX is on the $ tab only: its post-unlock ~5× run would flatten this scale.' : 'Dashed = RTX 3090 consumer reference. Pink = CMP 170HX, weekly median of member-reported paid/sold prices (<a href="https://cmp.wiki/prices/" target="_blank" rel="noopener">cmp.wiki</a>), not eBay sold data.');
   });
 }
 
 function popularityPanel() {
   const el = panel({ id: 'pop', title: 'Popularity — units sold / week', idx: '09', accent: C.cyan, span: [3, 3, 3, 4, 4] });
   const g = D.gpus; if (!g) return missing(el, 'GPU');
-  const rows = g.items.filter((x: any) => x.sales && x.windowDays).map((x: any) => ({ name: x.label, value: +((x.sales / x.windowDays) * 7).toFixed(1), color: KIND_C[x.kind] })).sort((a: any, b: any) => b.value - a.value).slice(0, 14);
+  const rows = withPinned(g.items.filter((x: any) => x.sales && x.windowDays && !x.reported).map((x: any) => ({ slug: x.slug, name: x.label, value: +((x.sales / x.windowDays) * 7).toFixed(1), color: KIND_C[x.kind] })), 14, true);
   body(el).innerHTML = '<div class="chart"></div>';
   hbar($('.chart', el), rows, { fmt: (v) => v.toFixed(0) });
-  foot(el, [{ status: 'live', asOf: g.asOf, src: 'GPU Sold sale counts (US eBay)', url: g.sourceUrl }], 'Tracked AI-relevant cards only; normalised from each card\'s 14/30-day window.');
+  foot(el, [{ status: 'live', asOf: g.asOf, src: 'GPU Sold sale counts (US eBay)', url: g.sourceUrl }], 'Tracked AI-relevant cards only; normalised from each card\'s 14/30-day window. CMP 170HX left out: no eBay sold counts, only community reports.');
 }
 
 function boxesPanel() {
@@ -415,8 +430,15 @@ function clock() {
 async function boot() {
   clock(); setInterval(clock, 15000);
   const files: Record<string, string> = { stocks: 'stocks.json', news: 'news.json', hfTrending: 'hf-trending.json', hfAblit: 'hf-abliterated.json', aa: 'aa-leaderboard.json', or: 'openrouter.json', dc: 'datacenters.json', gpus: 'gpus-used.json', ram: 'ram.json', ssd: 'ssd.json', meta: 'meta.json',
-    lmarena: 'static/lmarena.json', gpusNew: 'static/gpus-new.json', specs: 'static/gpu-specs.json', boxes: 'static/local-boxes.json', serverMem: 'static/server-memory.json', serverAsks: 'static/server-gpu-asks.json', dcNotes: 'static/datacenter-notes.json', rig: 'static/my-rig.json' };
+    lmarena: 'static/lmarena.json', gpusNew: 'static/gpus-new.json', specs: 'static/gpu-specs.json', boxes: 'static/local-boxes.json', serverMem: 'static/server-memory.json', serverAsks: 'static/server-gpu-asks.json', dcNotes: 'static/datacenter-notes.json', rig: 'static/my-rig.json', cmp: 'cmp170hx.json', cmpSnap: 'static/cmp-170hx.json' };
   await Promise.all(Object.entries(files).map(async ([k, f]) => (D[k] = await load(f))));
+  // CMP 170HX is not tracked by GPU Sold: graft the cmp.wiki report-based series in as a 'mining' card
+  if (D.gpus?.items && D.cmp?.items && !gpuBy('cmp-170hx')) {
+    const c = D.cmp.items;
+    D.gpus.items.push({ slug: 'cmp-170hx', label: 'CMP 170HX', kind: 'mining', vram: 64, vramNote: '64 GB after the cmpunlocker driver patch (8 GB SKU); 8 GB stock. The 10 GB SKU unlocks to 40 GB.', reported: true,
+      median: c.median30d, lastTape: null, lastDate: D.cmp.asOf, range: c.p25 != null ? [c.p25, c.p75] : null, sales: c.n30d, windowDays: 30, change7d: null,
+      history: c.weekly, url: D.cmp.sourceUrl });
+  }
   const lr = D.meta?.lastRefresh;
   $('#refresh').innerHTML = `<span class="dot"></span>data refreshed ${lr ? esc(fmtDate(lr)) + ` (${ago(lr)} ago)` : '—'}`;
   $('#foot-meta').textContent = lr ? `last fetch ${fmtDate(lr)}` : '';

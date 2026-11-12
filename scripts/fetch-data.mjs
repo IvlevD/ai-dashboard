@@ -248,10 +248,34 @@ async function ssdIndex() {
   return { asOf: items.at(-1).date, fetchedAt: now(), status: 'live', source: 'RAMList SSD Price Index (median $/TB, new drives, US retail; 100 = Sep 2 2026)', sourceUrl: 'https://ramlist.com/ssd-price-index', items };
 }
 
+// ---------------- NVIDIA CMP 170HX (not tracked by GPU Sold) — community price log on cmp.wiki ----------------
+// Uses only rows a member reported as an actual transaction (kind "paid" or "sold"), single USD price, any variant.
+async function cmp170hx() {
+  const html = await get('https://cmp.wiki/prices/', { timeout: 45000 });
+  const un = (x) => x.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&#0?39;|&rsquo;/g, "'").replace(/&nbsp;/g, ' ').trim();
+  const rows = [];
+  for (const m of html.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/g)) {
+    const c = [...m[1].matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)].map((x) => un(x[1]));
+    if (c.length >= 6 && /^\d{4}-\d{2}-\d{2}$/.test(c[0])) rows.push({ date: c[0], variant: c[1], price: c[2], cur: c[3], kind: c[4], market: c[5] });
+  }
+  if (rows.length < 50) throw new Error('cmp.wiki parse failed');
+  const tx = rows.filter((r) => r.cur === 'USD' && (r.kind === 'paid' || r.kind === 'sold') && /^[\d,]+$/.test(r.price)).map((r) => ({ ...r, usd: +r.price.replace(/,/g, '') }));
+  const med = (a) => { const b = [...a].sort((x, y) => x - y); const n = b.length; return n ? (n % 2 ? b[(n - 1) / 2] : (b[n / 2 - 1] + b[n / 2]) / 2) : null; };
+  const q = (a, p) => { const b = [...a].sort((x, y) => x - y); return b.length ? b[Math.min(b.length - 1, Math.floor(p * (b.length - 1)))] : null; };
+  const weeks = new Map();
+  for (const r of tx) { const d = new Date(r.date + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7)); const k = d.toISOString().slice(0, 10); (weeks.get(k) || weeks.set(k, []).get(k)).push(r.usd); }
+  const weekly = [...weeks.entries()].sort().map(([w, a]) => [w, med(a), a.length]);
+  const cutoff = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10);
+  const recent = tx.filter((r) => r.date >= cutoff).map((r) => r.usd);
+  return { asOf: rows.map((r) => r.date).sort().at(-1), fetchedAt: now(), status: 'live', source: 'cmp.wiki price log — member-reported USD paid/sold prices (all variants)', sourceUrl: 'https://cmp.wiki/prices/',
+    note: 'Community reports, not an eBay sold median: thin, noisy, mixes 8 GB and 10 GB cards.',
+    items: { median30d: med(recent), p25: q(recent, 0.25), p75: q(recent, 0.75), n30d: recent.length, nTotal: tx.length, weekly } };
+}
+
 const only = process.argv.slice(2);
 const jobs = { 'stocks.json': stocks, 'news.json': news, 'hf-trending.json': hfTrending, 'hf-abliterated.json': hfAbliterated,
   'aa-leaderboard.json': artificialAnalysis, 'openrouter.json': openrouter, 'datacenters.json': datacenters,
-  'gpus-used.json': usedGpus, 'ram.json': ramIndex, 'ssd.json': ssdIndex };
+  'gpus-used.json': usedGpus, 'cmp170hx.json': cmp170hx, 'ram.json': ramIndex, 'ssd.json': ssdIndex };
 await fs.mkdir(OUT, { recursive: true });
 await Promise.all(Object.entries(jobs).filter(([k]) => !only.length || only.some((o) => k.startsWith(o))).map(([k, fn]) => job(k, fn)));
 await fs.writeFile(path.join(OUT, 'meta.json'), JSON.stringify({ lastRefresh: now() }, null, 1));

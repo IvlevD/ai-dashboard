@@ -190,3 +190,9 @@ h1 .slash { color: var(--lime); text-shadow: 0 0 12px rgba(163,230,53,.6); }
   .kpis { grid-template-columns: repeat(2, 1fr); }
   .top { flex-wrap: wrap; }
 }
+.pill.notable { background: rgba(244,114,182,.14); color: var(--pink, #f472b6); text-decoration: none; }
+.tbl tr.pin td.name a:first-child { color: #fff; font-weight: 700; }
+.tbl tr.pin td.name::before { content: '◆'; color: var(--lime, #a3e635); font-size: 8px; margin-right: 5px; vertical-align: 1px; }
+.tbl tr.callout td { white-space: normal; font-size: 11px; line-height: 1.45; color: var(--mut); padding: 8px 6px; border-top: 1px dashed rgba(244,114,182,.35); }
+.tbl tr.callout b { color: var(--pink, #f472b6); }
+.tbl tr.callout a { color: var(--cyan, #22d3ee); }
