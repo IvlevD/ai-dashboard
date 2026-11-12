@@ -1,6 +1,6 @@
 {
- "asOf": "2026-11-10",
- "fetchedAt": "2026-11-12T17:37:01.121Z",
+ "asOf": "2026-11-12",
+ "fetchedAt": "2026-11-12T23:39:47.798Z",
  "status": "live",
  "source": "GPU Sold — US eBay sold-listing medians, shipping included",
  "sourceUrl": "https://gpusold.com/",
@@ -12,14 +12,14 @@
    "vram": 12,
    "median": 340,
    "lastTape": 340,
-   "lastDate": "2026-11-10",
+   "lastDate": "2026-11-12",
    "range": [
-    316,
-    355
+    317,
+    356
    ],
-   "sales": 296,
+   "sales": 254,
    "windowDays": 14,
-   "change7d": 1.2,
+   "change7d": 0.9,
    "history": [
     [
      "2026-03-29",
@@ -590,6 +590,16 @@
      "2026-11-10",
      340,
      296
+    ],
+    [
+     "2026-11-11",
+     340,
+     279
+    ],
+    [
+     "2026-11-12",
+     340,
+     254
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-3060-12"
@@ -599,16 +609,16 @@
    "label": "RTX 3090",
    "kind": "consumer",
    "vram": 24,
-   "median": 1618,
-   "lastTape": 1618,
-   "lastDate": "2026-11-10",
+   "median": 1629,
+   "lastTape": 1629,
+   "lastDate": "2026-11-12",
    "range": [
-    1551,
+    1555,
     1699
    ],
-   "sales": 284,
+   "sales": 249,
    "windowDays": 14,
-   "change7d": 2.5,
+   "change7d": 1.9,
    "history": [
     [
      "2026-04-03",
@@ -1239,6 +1249,16 @@
      "2026-11-10",
      1618,
      284
+    ],
+    [
+     "2026-11-11",
+     1625,
+     264
+    ],
+    [
+     "2026-11-12",
+     1629,
+     249
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-3090-24"
@@ -1250,14 +1270,14 @@
    "vram": 24,
    "median": 1725,
    "lastTape": 1725,
-   "lastDate": "2026-11-10",
+   "lastDate": "2026-11-12",
    "range": [
-    1651,
-    1828
+    1663,
+    1834
    ],
-   "sales": 57,
+   "sales": 47,
    "windowDays": 14,
-   "change7d": 0.9,
+   "change7d": 0.5,
    "history": [
     [
      "2026-08-20",
@@ -1673,6 +1693,16 @@
      "2026-11-10",
      1725,
      57
+    ],
+    [
+     "2026-11-11",
+     1701,
+     50
+    ],
+    [
+     "2026-11-12",
+     1725,
+     47
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-3090-ti"
@@ -1682,16 +1712,16 @@
    "label": "RTX 4060 Ti 16GB",
    "kind": "consumer",
    "vram": 16,
-   "median": 660,
-   "lastTape": 660,
-   "lastDate": "2026-11-10",
+   "median": 661,
+   "lastTape": 661,
+   "lastDate": "2026-11-12",
    "range": [
-    573,
-    699
+    584,
+    700
    ],
-   "sales": 32,
+   "sales": 30,
    "windowDays": 14,
-   "change7d": 7.1,
+   "change7d": 1.7,
    "history": [
     [
      "2026-04-17",
@@ -2307,6 +2337,16 @@
      "2026-11-10",
      660,
      32
+    ],
+    [
+     "2026-11-11",
+     660,
+     33
+    ],
+    [
+     "2026-11-12",
+     661,
+     30
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-4060-ti-16"
@@ -2316,16 +2356,16 @@
    "label": "RTX 4070 Ti Super",
    "kind": "consumer",
    "vram": 16,
-   "median": 970,
-   "lastTape": 970,
-   "lastDate": "2026-11-10",
+   "median": 983,
+   "lastTape": 983,
+   "lastDate": "2026-11-12",
    "range": [
     882,
-    1001
+    1011
    ],
-   "sales": 52,
+   "sales": 48,
    "windowDays": 14,
-   "change7d": 4.9,
+   "change7d": 3.5,
    "history": [
     [
      "2026-04-21",
@@ -2891,6 +2931,16 @@
      "2026-11-10",
      970,
      52
+    ],
+    [
+     "2026-11-11",
+     975,
+     49
+    ],
+    [
+     "2026-11-12",
+     983,
+     48
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-4070-ti-super"
@@ -2900,16 +2950,16 @@
    "label": "RTX 4080 Super",
    "kind": "consumer",
    "vram": 16,
-   "median": 1240,
-   "lastTape": 1240,
-   "lastDate": "2026-11-10",
+   "median": 1239,
+   "lastTape": 1239,
+   "lastDate": "2026-11-12",
    "range": [
     1200,
-    1318
+    1312
    ],
-   "sales": 48,
+   "sales": 43,
    "windowDays": 14,
-   "change7d": 1.8,
+   "change7d": 1.1,
    "history": [
     [
      "2026-08-15",
@@ -3350,6 +3400,16 @@
      "2026-11-10",
      1240,
      48
+    ],
+    [
+     "2026-11-11",
+     1239,
+     47
+    ],
+    [
+     "2026-11-12",
+     1239,
+     43
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-4080-super"
@@ -3359,16 +3419,16 @@
    "label": "RTX 4090",
    "kind": "consumer",
    "vram": 24,
-   "median": 3066,
-   "lastTape": 3066,
-   "lastDate": "2026-11-10",
+   "median": 3060,
+   "lastTape": 3060,
+   "lastDate": "2026-11-12",
    "range": [
-    2863,
-    3319
+    2876,
+    3300
    ],
-   "sales": 105,
+   "sales": 86,
    "windowDays": 14,
-   "change7d": -1.3,
+   "change7d": -2.9,
    "history": [
     [
      "2026-04-14",
@@ -3694,6 +3754,16 @@
      "2026-11-10",
      3066,
      105
+    ],
+    [
+     "2026-11-11",
+     3082,
+     96
+    ],
+    [
+     "2026-11-12",
+     3060,
+     86
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-4090-24"
@@ -3705,14 +3775,14 @@
    "vram": 16,
    "median": 720,
    "lastTape": 720,
-   "lastDate": "2026-11-10",
+   "lastDate": "2026-11-12",
    "range": [
-    699,
-    742
+    700,
+    745
    ],
-   "sales": 72,
+   "sales": 65,
    "windowDays": 14,
-   "change7d": 1.6,
+   "change7d": 1.4,
    "history": [
     [
      "2026-09-08",
@@ -4033,6 +4103,16 @@
      "2026-11-10",
      720,
      72
+    ],
+    [
+     "2026-11-11",
+     721,
+     69
+    ],
+    [
+     "2026-11-12",
+     720,
+     65
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-5060-ti-16"
@@ -4042,16 +4122,16 @@
    "label": "RTX 5070",
    "kind": "consumer",
    "vram": 12,
-   "median": 800,
-   "lastTape": 800,
-   "lastDate": "2026-11-10",
+   "median": 807,
+   "lastTape": 807,
+   "lastDate": "2026-11-12",
    "range": [
-    757,
-    877
+    762,
+    888
    ],
-   "sales": 134,
+   "sales": 121,
    "windowDays": 14,
-   "change7d": 3.9,
+   "change7d": 2.7,
    "history": [
     [
      "2026-04-23",
@@ -4397,6 +4477,16 @@
      "2026-11-10",
      800,
      134
+    ],
+    [
+     "2026-11-11",
+     801,
+     128
+    ],
+    [
+     "2026-11-12",
+     807,
+     121
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-5070"
@@ -4406,16 +4496,16 @@
    "label": "RTX 5070 Ti",
    "kind": "consumer",
    "vram": 16,
-   "median": 1320,
-   "lastTape": 1320,
-   "lastDate": "2026-11-10",
+   "median": 1327,
+   "lastTape": 1327,
+   "lastDate": "2026-11-12",
    "range": [
     1200,
-    1508
+    1515
    ],
-   "sales": 104,
+   "sales": 96,
    "windowDays": 14,
-   "change7d": 10,
+   "change7d": 7,
    "history": [
     [
      "2026-03-28",
@@ -4946,6 +5036,16 @@
      "2026-11-10",
      1320,
      104
+    ],
+    [
+     "2026-11-11",
+     1333,
+     101
+    ],
+    [
+     "2026-11-12",
+     1327,
+     96
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-5070-ti"
@@ -4955,16 +5055,16 @@
    "label": "RTX 5080",
    "kind": "consumer",
    "vram": 16,
-   "median": 1879,
-   "lastTape": 1879,
-   "lastDate": "2026-11-10",
+   "median": 1890,
+   "lastTape": 1890,
+   "lastDate": "2026-11-12",
    "range": [
-    1750,
-    2011
+    1751,
+    2013
    ],
-   "sales": 90,
+   "sales": 72,
    "windowDays": 14,
-   "change7d": 3.8,
+   "change7d": 2.7,
    "history": [
     [
      "2026-04-01",
@@ -5450,6 +5550,16 @@
      "2026-11-10",
      1879,
      90
+    ],
+    [
+     "2026-11-11",
+     1884,
+     81
+    ],
+    [
+     "2026-11-12",
+     1890,
+     72
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-5080"
@@ -5459,16 +5569,16 @@
    "label": "RTX 5090",
    "kind": "consumer",
    "vram": 32,
-   "median": 6247,
-   "lastTape": 6247,
-   "lastDate": "2026-11-10",
+   "median": 6215,
+   "lastTape": 6215,
+   "lastDate": "2026-11-12",
    "range": [
-    5023,
-    6495
+    5021,
+    6444
    ],
-   "sales": 130,
+   "sales": 109,
    "windowDays": 14,
-   "change7d": -0.9,
+   "change7d": -1.5,
    "history": [
     [
      "2026-08-30",
@@ -5804,6 +5914,16 @@
      "2026-11-10",
      6247,
      130
+    ],
+    [
+     "2026-11-11",
+     6224,
+     121
+    ],
+    [
+     "2026-11-12",
+     6215,
+     109
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-5090"
@@ -5815,14 +5935,14 @@
    "vram": 24,
    "median": 1200,
    "lastTape": 1200,
-   "lastDate": "2026-11-10",
+   "lastDate": "2026-11-12",
    "range": [
-    1118,
+    1120,
     1250
    ],
-   "sales": 72,
+   "sales": 64,
    "windowDays": 14,
-   "change7d": 6.7,
+   "change7d": 4.3,
    "history": [
     [
      "2026-03-24",
@@ -6203,6 +6323,16 @@
      "2026-11-10",
      1200,
      72
+    ],
+    [
+     "2026-11-11",
+     1200,
+     69
+    ],
+    [
+     "2026-11-12",
+     1200,
+     64
     ]
    ],
    "url": "https://gpusold.com/gpu/rx-7900-xtx"
@@ -6212,16 +6342,16 @@
    "label": "RX 9070 XT",
    "kind": "consumer",
    "vram": 16,
-   "median": 846,
-   "lastTape": 846,
-   "lastDate": "2026-11-10",
+   "median": 847,
+   "lastTape": 847,
+   "lastDate": "2026-11-12",
    "range": [
-    787,
+    788,
     900
    ],
-   "sales": 72,
+   "sales": 60,
    "windowDays": 14,
-   "change7d": 4.4,
+   "change7d": 2.8,
    "history": [
     [
      "2026-09-13",
@@ -6517,6 +6647,16 @@
      "2026-11-10",
      846,
      72
+    ],
+    [
+     "2026-11-11",
+     848,
+     64
+    ],
+    [
+     "2026-11-12",
+     847,
+     60
     ]
    ],
    "url": "https://gpusold.com/gpu/rx-9070-xt"
@@ -6526,14 +6666,14 @@
    "label": "Arc B580",
    "kind": "consumer",
    "vram": 12,
-   "median": 362,
-   "lastTape": 362,
-   "lastDate": "2026-11-10",
+   "median": 364,
+   "lastTape": 364,
+   "lastDate": "2026-11-12",
    "range": [
-    339,
+    347,
     389
    ],
-   "sales": 36,
+   "sales": 28,
    "windowDays": 14,
    "change7d": 4,
    "history": [
@@ -7156,6 +7296,16 @@
      "2026-11-10",
      362,
      36
+    ],
+    [
+     "2026-11-11",
+     363,
+     33
+    ],
+    [
+     "2026-11-12",
+     364,
+     28
     ]
    ],
    "url": "https://gpusold.com/gpu/arc-b580"
@@ -7165,16 +7315,16 @@
    "label": "Arc A770 16GB",
    "kind": "consumer",
    "vram": 16,
-   "median": 342,
-   "lastTape": 342,
-   "lastDate": "2026-11-10",
+   "median": 340,
+   "lastTape": 340,
+   "lastDate": "2026-11-12",
    "range": [
-    326,
-    350
+    313,
+    365
    ],
-   "sales": 16,
+   "sales": 14,
    "windowDays": 14,
-   "change7d": 7.9,
+   "change7d": 3,
    "history": [
     [
      "2026-07-11",
@@ -7790,6 +7940,16 @@
      "2026-11-10",
      342,
      16
+    ],
+    [
+     "2026-11-11",
+     349,
+     14
+    ],
+    [
+     "2026-11-12",
+     340,
+     14
     ]
    ],
    "url": "https://gpusold.com/gpu/arc-a770-16"
@@ -7801,14 +7961,14 @@
    "vram": 24,
    "median": 293,
    "lastTape": 293,
-   "lastDate": "2026-11-10",
+   "lastDate": "2026-11-12",
    "range": [
-    279,
+    275,
     339
    ],
-   "sales": 17,
+   "sales": 16,
    "windowDays": 14,
-   "change7d": 0,
+   "change7d": -3,
    "history": [
     [
      "2026-07-20",
@@ -8379,6 +8539,16 @@
      "2026-11-10",
      293,
      17
+    ],
+    [
+     "2026-11-11",
+     293,
+     17
+    ],
+    [
+     "2026-11-12",
+     293,
+     16
     ]
    ],
    "url": "https://gpusold.com/gpu/tesla-p40"
@@ -8390,14 +8560,14 @@
    "vram": 16,
    "median": 159,
    "lastTape": 159,
-   "lastDate": "2026-11-10",
+   "lastDate": "2026-11-12",
    "range": [
     146,
-    174
+    175
    ],
-   "sales": 46,
+   "sales": 44,
    "windowDays": 14,
-   "change7d": 9.7,
+   "change7d": 5.3,
    "history": [
     [
      "2026-08-04",
@@ -8673,6 +8843,16 @@
      "2026-11-10",
      159,
      46
+    ],
+    [
+     "2026-11-11",
+     159,
+     45
+    ],
+    [
+     "2026-11-12",
+     159,
+     44
     ]
    ],
    "url": "https://gpusold.com/gpu/tesla-p100-16"
@@ -8682,16 +8862,16 @@
    "label": "Tesla V100 16GB",
    "kind": "server",
    "vram": 16,
-   "median": 330,
-   "lastTape": 330,
-   "lastDate": "2026-11-10",
+   "median": 327,
+   "lastTape": 327,
+   "lastDate": "2026-11-12",
    "range": [
-    307,
-    354
+    309,
+    356
    ],
-   "sales": 17,
+   "sales": 14,
    "windowDays": 14,
-   "change7d": 3.8,
+   "change7d": 2.8,
    "history": [
     [
      "2026-08-19",
@@ -9007,6 +9187,16 @@
      "2026-11-10",
      330,
      17
+    ],
+    [
+     "2026-11-11",
+     325,
+     15
+    ],
+    [
+     "2026-11-12",
+     327,
+     14
     ]
    ],
    "url": "https://gpusold.com/gpu/tesla-v100-16"
@@ -9016,16 +9206,16 @@
    "label": "Tesla V100 32GB",
    "kind": "server",
    "vram": 32,
-   "median": 850,
-   "lastTape": 850,
-   "lastDate": "2026-11-10",
+   "median": 858,
+   "lastTape": 858,
+   "lastDate": "2026-11-12",
    "range": [
-    739,
-    887
+    733,
+    888
    ],
-   "sales": 17,
+   "sales": 14,
    "windowDays": 14,
-   "change7d": -0.6,
+   "change7d": -0.2,
    "history": [
     [
      "2026-08-29",
@@ -9316,6 +9506,16 @@
      "2026-11-10",
      850,
      17
+    ],
+    [
+     "2026-11-11",
+     855,
+     15
+    ],
+    [
+     "2026-11-12",
+     858,
+     14
     ]
    ],
    "url": "https://gpusold.com/gpu/tesla-v100-32"
@@ -9325,16 +9525,16 @@
    "label": "Tesla T4",
    "kind": "server",
    "vram": 16,
-   "median": 449,
-   "lastTape": 449,
-   "lastDate": "2026-11-10",
+   "median": 450,
+   "lastTape": 450,
+   "lastDate": "2026-11-12",
    "range": [
     419,
     470
    ],
-   "sales": 19,
+   "sales": 17,
    "windowDays": 14,
-   "change7d": -0.2,
+   "change7d": 3.4,
    "history": [
     [
      "2026-08-04",
@@ -9830,6 +10030,16 @@
      "2026-11-10",
      449,
      19
+    ],
+    [
+     "2026-11-11",
+     450,
+     17
+    ],
+    [
+     "2026-11-12",
+     450,
+     17
     ]
    ],
    "url": "https://gpusold.com/gpu/tesla-t4"
@@ -9839,16 +10049,16 @@
    "label": "Instinct MI50 16GB",
    "kind": "server",
    "vram": 16,
-   "median": 253,
-   "lastTape": 253,
-   "lastDate": "2026-11-10",
+   "median": 255,
+   "lastTape": 255,
+   "lastDate": "2026-11-12",
    "range": [
-    225,
-    265
+    237,
+    268
    ],
-   "sales": 14,
+   "sales": 11,
    "windowDays": 30,
-   "change7d": 13.5,
+   "change7d": 11.4,
    "history": [
     [
      "2026-08-23",
@@ -10194,6 +10404,16 @@
      "2026-11-10",
      253,
      14
+    ],
+    [
+     "2026-11-11",
+     255,
+     11
+    ],
+    [
+     "2026-11-12",
+     255,
+     11
     ]
    ],
    "url": "https://gpusold.com/gpu/instinct-mi50-16"
@@ -10203,13 +10423,16 @@
    "label": "Instinct MI50 32GB",
    "kind": "server",
    "vram": 32,
-   "median": null,
-   "lastTape": 662,
-   "lastDate": "2026-11-09",
-   "range": null,
-   "sales": null,
-   "windowDays": null,
-   "change7d": 3.6,
+   "median": 629,
+   "lastTape": 629,
+   "lastDate": "2026-11-12",
+   "range": [
+    582,
+    700
+   ],
+   "sales": 15,
+   "windowDays": 30,
+   "change7d": -4.1,
    "history": [
     [
      "2026-08-23",
@@ -10540,6 +10763,16 @@
      "2026-11-09",
      662,
      9
+    ],
+    [
+     "2026-11-11",
+     629,
+     15
+    ],
+    [
+     "2026-11-12",
+     629,
+     15
     ]
    ],
    "url": "https://gpusold.com/gpu/instinct-mi50-32"
@@ -10780,15 +11013,12 @@
    "label": "A40 48GB",
    "kind": "server",
    "vram": 48,
-   "median": 3999,
+   "median": null,
    "lastTape": 3999,
-   "lastDate": "2026-11-10",
-   "range": [
-    3425,
-    4699
-   ],
-   "sales": 10,
-   "windowDays": 30,
+   "lastDate": "2026-11-11",
+   "range": null,
+   "sales": null,
+   "windowDays": null,
    "change7d": -4.8,
    "history": [
     [
@@ -11045,6 +11275,11 @@
      "2026-11-10",
      3999,
      10
+    ],
+    [
+     "2026-11-11",
+     3999,
+     10
     ]
    ],
    "url": "https://gpusold.com/gpu/a40"
@@ -11056,12 +11291,12 @@
    "vram": 48,
    "median": 2000,
    "lastTape": 2000,
-   "lastDate": "2026-11-10",
+   "lastDate": "2026-11-12",
    "range": [
-    1918,
-    2130
+    1881,
+    2137
    ],
-   "sales": 17,
+   "sales": 14,
    "windowDays": 14,
    "change7d": -4.7,
    "history": [
@@ -11584,6 +11819,16 @@
      "2026-11-10",
      2000,
      17
+    ],
+    [
+     "2026-11-11",
+     2000,
+     16
+    ],
+    [
+     "2026-11-12",
+     2000,
+     14
     ]
    ],
    "url": "https://gpusold.com/gpu/quadro-rtx-8000"
@@ -11593,16 +11838,16 @@
    "label": "RTX A6000",
    "kind": "workstation",
    "vram": 48,
-   "median": 4470,
-   "lastTape": 4470,
-   "lastDate": "2026-11-10",
+   "median": 4400,
+   "lastTape": 4400,
+   "lastDate": "2026-11-12",
    "range": [
-    4299,
-    4799
+    3736,
+    4600
    ],
-   "sales": 13,
+   "sales": 9,
    "windowDays": 14,
-   "change7d": 0,
+   "change7d": -1.2,
    "history": [
     [
      "2026-07-09",
@@ -12228,6 +12473,16 @@
      "2026-11-10",
      4470,
      13
+    ],
+    [
+     "2026-11-11",
+     4440,
+     11
+    ],
+    [
+     "2026-11-12",
+     4400,
+     9
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-a6000"
@@ -12237,16 +12492,16 @@
    "label": "RTX A5000",
    "kind": "workstation",
    "vram": 24,
-   "median": 2132,
-   "lastTape": 2132,
-   "lastDate": "2026-11-10",
+   "median": 2209,
+   "lastTape": 2209,
+   "lastDate": "2026-11-12",
    "range": [
-    2012,
-    2223
+    2050,
+    2249
    ],
-   "sales": 14,
+   "sales": 13,
    "windowDays": 14,
-   "change7d": -4.1,
+   "change7d": -0.5,
    "history": [
     [
      "2026-07-09",
@@ -12847,6 +13102,16 @@
      "2026-11-10",
      2132,
      14
+    ],
+    [
+     "2026-11-11",
+     2132,
+     14
+    ],
+    [
+     "2026-11-12",
+     2209,
+     13
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-a5000"
@@ -12856,16 +13121,16 @@
    "label": "RTX 6000 Ada",
    "kind": "workstation",
    "vram": 48,
-   "median": 7721,
-   "lastTape": 7721,
-   "lastDate": "2026-11-10",
+   "median": 7611,
+   "lastTape": 7611,
+   "lastDate": "2026-11-12",
    "range": [
-    7150,
-    7900
+    7142,
+    7908
    ],
-   "sales": 13,
+   "sales": 12,
    "windowDays": 30,
-   "change7d": 5.1,
+   "change7d": 1.5,
    "history": [
     [
      "2026-07-27",
@@ -13401,6 +13666,16 @@
      "2026-11-10",
      7721,
      13
+    ],
+    [
+     "2026-11-11",
+     7721,
+     13
+    ],
+    [
+     "2026-11-12",
+     7611,
+     12
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-6000-ada"
