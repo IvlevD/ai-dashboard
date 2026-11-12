@@ -196,3 +196,21 @@ h1 .slash { color: var(--lime); text-shadow: 0 0 12px rgba(163,230,53,.6); }
 .tbl tr.callout td { white-space: normal; font-size: 11px; line-height: 1.45; color: var(--mut); padding: 8px 6px; border-top: 1px dashed rgba(244,114,182,.35); }
 .tbl tr.callout b { color: var(--pink, #f472b6); }
 .tbl tr.callout a { color: var(--cyan, #22d3ee); }
+/* ---------- trending videos ---------- */
+.yt { --yt-rows: 2; display: grid; grid-template-columns: repeat(auto-fill, minmax(232px, 1fr)); column-gap: 12px; row-gap: 0; }
+.yt-card { display: flex; flex-direction: column; gap: 6px; min-width: 0; overflow: hidden; margin-bottom: 12px; text-decoration: none; color: var(--txt); border-radius: 10px; padding: 6px; border: 1px solid transparent; transition: border-color .15s, background .15s; }
+.yt-card:hover { border-color: var(--line2, rgba(148,163,184,.3)); background: rgba(255,255,255,.03); }
+.yt-th { position: relative; aspect-ratio: 16 / 9; border-radius: 8px; overflow: hidden; background: rgba(0,0,0,.4); }
+.yt-th img { width: 100%; height: 100%; object-fit: cover; display: block; filter: saturate(.9); }
+.yt-rank { position: absolute; top: 6px; left: 6px; font: 700 11px var(--mono); padding: 2px 6px; border-radius: 6px; background: rgba(10,12,17,.85); color: var(--txt); }
+.yt-card:nth-child(-n+3) .yt-rank { background: var(--red); color: #0b0d12; }
+.yt-vph { position: absolute; bottom: 6px; right: 6px; font: 700 11px var(--mono); padding: 2px 6px; border-radius: 6px; background: rgba(10,12,17,.85); color: var(--lime); }
+.yt-t { font: 600 12.5px/1.3 var(--disp); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 2.6em; }
+.yt-m { display: flex; flex-wrap: wrap; gap: 2px 8px; font: 10.5px var(--mono); color: var(--mut); }
+.yt-ch { color: var(--cyan); }
+.yt-now { color: var(--lime); }
+@media (min-width: 2400px) { .yt { grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); } }
+@media (min-width: 4200px) { .yt { --yt-rows: 1; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); } }
+@media (max-width: 1299px) and (max-height: 500px) { .yt { --yt-rows: 1; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); } .yt-t { font-size: 11.5px; } }
+@media (max-width: 899px) { .yt { grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); --yt-rows: 2; } }
+@media (max-width: 599px) { .yt { grid-template-columns: 1fr 1fr; --yt-rows: 3; } }

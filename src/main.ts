@@ -327,6 +327,28 @@ function popularityPanel() {
   foot(el, [{ status: 'live', asOf: g.asOf, src: 'GPU Sold sale counts (US eBay)', url: g.sourceUrl }], 'Tracked AI-relevant cards only; normalised from each card\'s 14/30-day window. CMP 170HX left out: no eBay sold counts, only community reports.');
 }
 
+function videosPanel() {
+  const el = panel({ id: 'videos', title: 'Trending AI videos — known creators, last 7 days', idx: '16', accent: C.red, span: [12, 8, 6, 4, 18] });
+  const y = D.yt; if (!y?.items?.length) return missing(el, 'YouTube');
+  const fmtAge = (iso: string) => { const h = (Date.now() - +new Date(iso)) / 36e5; return h < 24 ? `${Math.max(1, Math.round(h))}h` : `${Math.round(h / 24)}d`; };
+  body(el).innerHTML = `<div class="yt">${y.items.map((v: any, i: number) => `<a class="yt-card" href="${esc(v.url)}" target="_blank" rel="noopener" title="${esc(v.title)}">
+    <div class="yt-th"><img loading="lazy" src="${esc(v.thumb)}" alt=""/><span class="yt-rank">${i + 1}</span><span class="yt-vph">${compact(v.vph)}/h</span></div>
+    <div class="yt-t">${esc(v.title)}</div>
+    <div class="yt-m"><span class="yt-ch">${esc(v.channel)}</span><span>${compact(v.views)} views</span><span>${fmtAge(v.published)}</span>${v.recentVph != null ? `<span class="yt-now" title="views/hour since the previous fetch">now ${compact(v.recentVph)}/h</span>` : ''}</div></a>`).join('')}</div>`;
+  // show only complete rows so the strip never ends ragged
+  const grid = $('.yt', el) as HTMLElement;
+  const fit = () => {
+    const cols = getComputedStyle(grid).gridTemplateColumns.split(' ').filter(Boolean).length || 1;
+    const want = +getComputedStyle(grid).getPropertyValue('--yt-rows') || 2;
+    const rows = Math.max(1, Math.min(want, Math.floor(y.items.length / cols)));
+    grid.style.gridTemplateRows = `repeat(${rows}, auto)`;
+    [...grid.children].forEach((c, i) => ((c as HTMLElement).style.display = i < cols * rows ? '' : 'none'));
+  };
+  fit(); new ResizeObserver(fit).observe(el);
+  foot(el, [{ status: 'live', asOf: y.asOf, src: y.source, url: 'https://github.com/IvlevD/ai-dashboard/blob/main/public/data/static/youtube-channels.json' }],
+    `Ranked by views per hour since publish (badge). Allowlist of 12 verified channels; Fireship & Lex Fridman kept only when the title matches AI keywords. Shorts excluded best-effort (RSS /shorts/ link, #shorts title, /shorts/ URL check), so a Short can occasionally slip through. RSS view counts can lag YouTube by hours. "now" = views/h since the previous 3-hourly fetch.`);
+}
+
 function boxesPanel() {
   const el = panel({ id: 'boxes', title: 'Local AI boxes', idx: '10', accent: C.violet, span: [5, 4, 3, 4, 5], tabs: ['$ / GB memory', 'Table'] });
   const bx = D.boxes;
@@ -430,7 +452,7 @@ function clock() {
 async function boot() {
   clock(); setInterval(clock, 15000);
   const files: Record<string, string> = { stocks: 'stocks.json', news: 'news.json', hfTrending: 'hf-trending.json', hfAblit: 'hf-abliterated.json', aa: 'aa-leaderboard.json', or: 'openrouter.json', dc: 'datacenters.json', gpus: 'gpus-used.json', ram: 'ram.json', ssd: 'ssd.json', meta: 'meta.json',
-    lmarena: 'static/lmarena.json', gpusNew: 'static/gpus-new.json', specs: 'static/gpu-specs.json', boxes: 'static/local-boxes.json', serverMem: 'static/server-memory.json', serverAsks: 'static/server-gpu-asks.json', dcNotes: 'static/datacenter-notes.json', rig: 'static/my-rig.json', cmp: 'cmp170hx.json', cmpSnap: 'static/cmp-170hx.json' };
+    lmarena: 'static/lmarena.json', gpusNew: 'static/gpus-new.json', specs: 'static/gpu-specs.json', boxes: 'static/local-boxes.json', serverMem: 'static/server-memory.json', serverAsks: 'static/server-gpu-asks.json', dcNotes: 'static/datacenter-notes.json', yt: 'youtube.json', rig: 'static/my-rig.json', cmp: 'cmp170hx.json', cmpSnap: 'static/cmp-170hx.json' };
   await Promise.all(Object.entries(files).map(async ([k, f]) => (D[k] = await load(f))));
   // CMP 170HX is not tracked by GPU Sold: graft the cmp.wiki report-based series in as a 'mining' card
   if (D.gpus?.items && D.cmp?.items && !gpuBy('cmp-170hx')) {
@@ -443,7 +465,7 @@ async function boot() {
   $('#refresh').innerHTML = `<span class="dot"></span>data refreshed ${lr ? esc(fmtDate(lr)) + ` (${ago(lr)} ago)` : '—'}`;
   $('#foot-meta').textContent = lr ? `last fetch ${fmtDate(lr)}` : '';
   renderTickers();
-  kpiPanel(); frontierPanel(); openModelsPanel(); ablitPanel();
+  kpiPanel(); frontierPanel(); openModelsPanel(); ablitPanel(); videosPanel();
   dcPanel(); usedGpuPanel(); valuePanel();
   serverTrendPanel(); newVsUsedPanel(); popularityPanel(); rigPanel();
   boxesPanel(); ramPanel(); ssdPanel(); serverRamPanel(); headlinesPanel();

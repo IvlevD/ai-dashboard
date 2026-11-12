@@ -272,8 +272,50 @@ async function cmp170hx() {
     items: { median30d: med(recent), p25: q(recent, 0.25), p75: q(recent, 0.75), n30d: recent.length, nTotal: tx.length, weekly } };
 }
 
+// ---------------- Trending AI videos — keyless YouTube channel RSS, allowlisted channels only ----------------
+async function youtube() {
+  const cfg = JSON.parse(await fs.readFile(path.join(OUT, 'static', 'youtube-channels.json'), 'utf8'));
+  let prev = null; try { prev = JSON.parse(await fs.readFile(path.join(OUT, 'youtube.json'), 'utf8')); } catch {}
+  const prevBy = new Map((prev?.items || []).map((v) => [v.id, v]));
+  const kw = new RegExp(`\\b(${cfg.keywords.join('|')})`, 'i');
+  const xp = new XMLParser({ ignoreAttributes: false, attributeNamePrefix: '@' });
+  const nowMs = Date.now(), since = nowMs - (cfg.windowDays || 7) * 864e5;
+  const items = []; let ok = 0, shortsSkipped = 0, filtered = 0;
+  for (const ch of cfg.channels) {
+    try {
+      const x = xp.parse(await get(`https://www.youtube.com/feeds/videos.xml?channel_id=${ch.id}`));
+      ok++;
+      for (const e of [].concat(x.feed?.entry ?? [])) {
+        const id = e['yt:videoId']; const title = String(e.title ?? '').trim(); const pub = Date.parse(e.published);
+        if (!id || !(pub >= since)) continue;
+        const link = [].concat(e.link ?? []).map((l) => l['@href']).find(Boolean) || `https://www.youtube.com/watch?v=${id}`;
+        if (/\/shorts\//.test(link) || /#shorts?\b/i.test(title)) { shortsSkipped++; continue; }
+        if (ch.aiFilter && !kw.test(title)) { filtered++; continue; }
+        const views = +(e['media:group']?.['media:community']?.['media:statistics']?.['@views'] ?? NaN);
+        if (!Number.isFinite(views)) continue;
+        const likes = +(e['media:group']?.['media:community']?.['media:starRating']?.['@count'] ?? NaN);
+        const hours = Math.max(1, (nowMs - pub) / 36e5);
+        const p = prevBy.get(id); let recentVph = null;
+        if (p?.views != null && p.fetchedAt) { const dh = (nowMs - Date.parse(p.fetchedAt)) / 36e5; if (dh >= 1) recentVph = Math.max(0, Math.round((views - p.views) / dh)); }
+        items.push({ id, title, url: `https://www.youtube.com/watch?v=${id}`, channel: ch.name, channelId: ch.id, published: new Date(pub).toISOString(),
+          views, likes: Number.isFinite(likes) ? likes : null, vph: Math.round(views / hours), recentVph, fetchedAt: now(), thumb: `https://i.ytimg.com/vi/${id}/mqdefault.jpg` });
+      }
+    } catch (e) { console.warn('  yt', ch.name, e.message); }
+  }
+  if (!ok) throw new Error('no YouTube feeds');
+  // best-effort Shorts check for what is left: youtube.com/shorts/<id> answers 200 for a Short, 303 for a normal video
+  const keep = [];
+  for (const v of items) {
+    try { const r = await fetch(`https://www.youtube.com/shorts/${v.id}`, { method: 'HEAD', redirect: 'manual', headers: { 'user-agent': UA }, signal: AbortSignal.timeout(8000) }); if (r.status === 200) { shortsSkipped++; continue; } } catch {}
+    keep.push(v);
+  }
+  keep.sort((a, b) => b.vph - a.vph);
+  return { asOf: now(), fetchedAt: now(), status: 'live', source: `YouTube channel RSS — ${ok}/${cfg.channels.length} allowlisted channels`, sourceUrl: 'https://www.youtube.com/feeds/videos.xml',
+    windowDays: cfg.windowDays || 7, shortsSkipped, filtered, items: keep.slice(0, cfg.maxItems || 24) };
+}
+
 const only = process.argv.slice(2);
-const jobs = { 'stocks.json': stocks, 'news.json': news, 'hf-trending.json': hfTrending, 'hf-abliterated.json': hfAbliterated,
+const jobs = { 'stocks.json': stocks, 'news.json': news, 'youtube.json': youtube, 'hf-trending.json': hfTrending, 'hf-abliterated.json': hfAbliterated,
   'aa-leaderboard.json': artificialAnalysis, 'openrouter.json': openrouter, 'datacenters.json': datacenters,
   'gpus-used.json': usedGpus, 'cmp170hx.json': cmp170hx, 'ram.json': ramIndex, 'ssd.json': ssdIndex };
 await fs.mkdir(OUT, { recursive: true });
