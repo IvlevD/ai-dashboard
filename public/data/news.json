@@ -1,15 +1,57 @@
 {
- "asOf": "2026-11-11T22:03:58.000Z",
- "fetchedAt": "2026-11-11T22:20:10.583Z",
+ "asOf": "2026-11-12T03:13:10.000Z",
+ "fetchedAt": "2026-11-12T07:12:29.459Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
+   "source": "TechCrunch AI",
+   "title": "Who could replace Jensen Huang? A highly unscientific list of possible successors",
+   "url": "https://techcrunch.com/2026/11/11/who-could-replace-jensen-huang-a-highly-unscientific-list-of-possible-successors/",
+   "date": "2026-11-12T03:13:10.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "url": "https://techcrunch.com/2026/11/11/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "date": "2026-11-11T23:50:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Nvidia’s Board reportedly preparing to oust CEO Jensen Huang as second extra-marital affair emerges",
+   "url": "https://www.tomshardware.com/pc-components/gpus/nvidias-board-reportedly-preparing-to-oust-ceo-jensen-huang-as-second-extra-marital-affair-emerges-stock-has-plunged-20-percent-since-scandals-began-huang-has-been-first-and-only-ceo-for-33-years",
+   "date": "2026-11-11T23:45:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Nvidia’s stock drops as board reportedly preps to oust CEO Jensen Huang",
+   "url": "https://techcrunch.com/2026/11/11/nvidias-stock-drops-as-board-reportedly-preps-to-oust-ceo-jensen-huang/",
+   "date": "2026-11-11T23:28:45.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Jensen Huang accused of having another affair — with an Nvidia exec",
+   "url": "https://techcrunch.com/2026/11/11/jensen-huang-accused-of-having-another-affair-with-a-nvidia-exec/",
+   "date": "2026-11-11T23:17:05.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Nvidia is reportedly preparing to fire Jensen Huang",
+   "url": "https://www.theverge.com/tech/1031652/jensen-huang-rumor",
+   "date": "2026-11-11T22:44:36.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Jensen Huang now accused of affair with Nvidia executive who reported to him, alleged cover-up attempt",
+   "url": "https://www.tomshardware.com/tech-industry/jensen-huang-now-accused-of-affair-with-nvidia-executive-who-reported-to-him-alleged-cover-up-attempt-new-indiscretion-comes-in-wake-of-admitted-affair-with-alleged-chinese-spy",
+   "date": "2026-11-11T22:31:39.000Z"
+  },
+  {
    "source": "Hacker News",
-   "title": "Jensen Huang Said to Have Had Relationship with Nvidia Executive",
-   "url": "https://www.nytimes.com/2026/11/11/technology/jensen-huang-nvidia-affair.html",
-   "date": "2026-11-11T22:03:58.000Z"
+   "title": "Nvidia is preparing to oust Jensen Huang",
+   "url": "https://www.wsj.com/business/nvidia-is-preparing-to-oust-nvidia-ceo-jensen-huang-30f421ad",
+   "date": "2026-11-11T22:31:06.000Z"
   },
   {
    "source": "The Verge AI",
@@ -73,12 +115,6 @@
   },
   {
    "source": "Hacker News",
-   "title": "Retirement Savings Are Fueling the AI Bubble",
-   "url": "https://lpeproject.org/blog/your-retirement-savings-are-fueling-the-ai-bubble/",
-   "date": "2026-11-11T19:06:43.000Z"
-  },
-  {
-   "source": "Hacker News",
    "title": "Gemini Decisions API",
    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
    "date": "2026-11-11T18:32:42.000Z"
@@ -138,12 +174,6 @@
    "date": "2026-11-11T14:29:43.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Atuin Threads: All your agent sessions on every machine",
-   "url": "https://blog.atuin.sh/threads-agent-sessions/",
-   "date": "2026-11-11T14:10:46.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "Adobe’s AI experiments let you walk around in photos and interview your characters",
    "url": "https://www.theverge.com/tech/1031505/adobe-max-2026-sneaks-experiments-ai",
@@ -181,15 +211,9 @@
   },
   {
    "source": "Hacker News",
-   "title": "My AI agents found an unmapped Maya site",
+   "title": "My AI agents found an unmapped Maya site?",
    "url": "https://pietromiotti.com/latest/maya-site",
    "date": "2026-11-11T12:05:22.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Tinfoil (YC P25) is hiring an applied AI security engineer in San Francisco",
-   "url": "https://news.ycombinator.com/item?id=50452404",
-   "date": "2026-11-11T12:00:35.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -270,12 +294,6 @@
    "date": "2026-11-10T19:03:52.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "OpenAI rolls out new business profiles, making ChatGPT just a little bit more like Google",
-   "url": "https://techcrunch.com/2026/11/10/openai-rolls-out-new-business-profiles-making-chatgpt-just-a-little-bit-more-like-google/",
-   "date": "2026-11-10T18:49:52.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "ChatGPT is getting verified AI ‘Business Agents’",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1030552/openai-chatgpt-business-agents-hub",
@@ -300,22 +318,10 @@
    "date": "2026-11-10T17:30:00.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "Anthropic launches Claude Meetings to turn workplace discussions into plans and tasks",
-   "url": "https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/",
-   "date": "2026-11-10T17:30:00.000Z"
-  },
-  {
    "source": "Tom's Hardware",
    "title": "AMD VP and chief Zen architect rebuke claims that Nvidia and Arm made CPUs for agentic AI — ‘We didn’t magically know four years ago that agentic was going to be a thing’",
    "url": "https://www.tomshardware.com/pc-components/cpus/amd-vp-and-chief-zen-architect-rebuke-claims-that-nvidia-and-arm-made-cpus-for-agentic-ai-we-didnt-magically-know-four-years-ago-that-agentic-was-going-to-be-a-thing",
    "date": "2026-11-10T17:20:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Nvidia CEO Jensen Huang&#8217;s affair with alleged Chinese spy: a timeline",
-   "url": "https://techcrunch.com/2026/11/10/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-   "date": "2026-11-10T17:04:19.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -324,28 +330,10 @@
    "date": "2026-11-10T17:00:00.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Alice Huang reportedly instrumental in securing over $7.5 billion of Nvidia AI GPU imports during three-year relationship with Jensen Huang",
-   "url": "https://www.tomshardware.com/tech-industry/policy/alice-huang-reportedly-instrumental-in-securing-over-usd7-5-billion-of-nvidia-ai-gpu-imports-during-three-year-relationship-with-jensen-huang-helped-move-240-000-banned-chips-into-china-mostly-h100-and-h200",
-   "date": "2026-11-10T16:50:02.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "eBay appears to have shut the door on third-party AI agents",
    "url": "https://www.theverge.com/tech/1030838/ebay-ai-agents-meta-muse-agentic-shopping",
    "date": "2026-11-10T16:20:30.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Google releases Gemini 4 Carbon with agent ‘swarm’ feature",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1030787/google-gemini-4-carbon-public-rollout",
-   "date": "2026-11-10T16:00:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Google broadens its AI hardware portfolio with two new specialized chips",
-   "url": "https://techcrunch.com/2026/11/10/google-broadens-its-ai-hardware-portfolio-with-two-new-specialized-chips/",
-   "date": "2026-11-10T15:54:08.000Z"
   },
   {
    "source": "Ars Technica",
@@ -364,6 +352,18 @@
    "title": "Nancy Pelosi’s replacement is ready to regulate AI",
    "url": "https://www.technologyreview.com/2026/11/09/1148182/nancy-pelosis-replacement-is-ready-to-regulate-ai/",
    "date": "2026-11-09T17:05:43.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Innovating with AI in the special chemicals industry",
+   "url": "https://www.technologyreview.com/2026/11/09/1147654/innovating-with-ai-in-the-special-chemicals-industry/",
+   "date": "2026-11-09T13:00:00.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Chainalysis says hackers stole credentials and tokens for all of its customers",
+   "url": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
+   "date": "2026-11-06T20:56:41.000Z"
   }
  ]
 }
