@@ -1,6 +1,7 @@
 name: Refresh data & publish
 # Fetches fresh JSON, builds the static site, commits the data snapshot to main,
-# and publishes dist/ to the `deploy` branch root — which Porkbun Static Hosting (GitHub Connect) watches.
+# publishes dist/ into IvlevD/sites ai/ (hub repo served by Porkbun; ai.<domain> -> /ai),
+# and (for now) also to this repo's `deploy` branch root.
 on:
   push:
     branches: [main]
@@ -29,6 +30,25 @@ jobs:
           git config user.email "dashboard-bot@users.noreply.github.com"
           git add public/data
           git diff --cached --quiet || (git commit -m "data: refresh $(date -u +%Y-%m-%dT%H:%MZ)" && git push)
+      - name: Publish dist/ into IvlevD/sites ai/ (replaces only that folder)
+        env:
+          SITES_DEPLOY_KEY: ${{ secrets.SITES_DEPLOY_KEY }}
+          SITES_DIR: ai
+        run: |
+          mkdir -p ~/.ssh && printf '%s\n' "$SITES_DEPLOY_KEY" > ~/.ssh/sites_key && chmod 600 ~/.ssh/sites_key
+          ssh-keyscan -t ed25519 github.com >> ~/.ssh/known_hosts 2>/dev/null
+          export GIT_SSH_COMMAND="ssh -i $HOME/.ssh/sites_key -o IdentitiesOnly=yes"
+          git clone --depth 1 git@github.com:IvlevD/sites.git "$RUNNER_TEMP/sites"
+          rm -rf "$RUNNER_TEMP/sites/$SITES_DIR" && mkdir -p "$RUNNER_TEMP/sites/$SITES_DIR"
+          cp -r dist/. "$RUNNER_TEMP/sites/$SITES_DIR/"
+          cd "$RUNNER_TEMP/sites"
+          git config user.name  "dashboard-bot"
+          git config user.email "dashboard-bot@users.noreply.github.com"
+          git add -A "$SITES_DIR"
+          if git diff --cached --quiet; then echo "no changes in $SITES_DIR/"; exit 0; fi
+          git commit -m "$SITES_DIR: publish IvlevD/ai-dashboard@${GITHUB_SHA::7}"
+          for i in 1 2 3 4; do git push origin main && exit 0; sleep $((i*3)); git pull --rebase origin main; done
+          exit 1
       - name: Publish dist/ to the deploy branch
         uses: peaceiris/actions-gh-pages@v4
         with:
