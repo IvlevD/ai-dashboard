@@ -1,15 +1,123 @@
 {
- "asOf": "2026-11-13T02:16:24.000Z",
- "fetchedAt": "2026-11-13T06:47:15.267Z",
+ "asOf": "2026-11-13T16:30:00.000Z",
+ "fetchedAt": "2026-11-13T17:14:03.924Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
+   "source": "Tom's Hardware",
+   "title": "Unannounced Intel Core Ultra 7 260K CPU surfaces in Newegg prebuilt gaming PCs",
+   "url": "https://www.tomshardware.com/pc-components/cpus/unannounced-intel-core-ultra-7-260k-cpu-surfaces-in-newegg-prebuilt-gaming-pcs-intel-doesnt-have-official-specs-list-available-for-exclusive-arrow-lake-chip",
+   "date": "2026-11-13T16:30:00.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Windows 0-day dropped by disgruntled researcher hands hackers System rights",
+   "url": "https://arstechnica.com/security/2026/11/windows-0-day-dropped-by-disgruntled-researcher-hands-hackers-system-rights/",
+   "date": "2026-11-13T16:26:32.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Malaysia and Singapore step up Nvidia AI chip probes amidst Jensen Huang controversy",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/malaysia-and-singapore-step-up-nvidia-ai-chip-probes-as-charges-brought-against-chinese-national-over-917-smuggled-servers-firm-at-center-of-jensen-huang-controversy-announces-inventory-audit-to-account-for-all-restricted-gpus",
+   "date": "2026-11-13T16:15:28.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "ChatGPT&#8217;s new Wallet lets AI agents shop and check out for you",
+   "url": "https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/",
+   "date": "2026-11-13T16:00:12.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "url": "https://techcrunch.com/2026/11/13/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "date": "2026-11-13T15:58:00.000Z"
+  },
+  {
    "source": "Hacker News",
-   "title": "Nvidia employees petition to bring back Jensen Huang",
-   "url": "https://www.wired.com/story/nvidia-employees-petition-for-jensen-huangs-return/",
-   "date": "2026-11-13T02:16:24.000Z"
+   "title": "Why is Google cutting off Search from AI-free schools? Here are some theories",
+   "url": "https://text.npr.org/nx-s1-6029408",
+   "date": "2026-11-13T15:29:10.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Jonathan Blow – If AI Solved Coding, Why Is My Software Still the Same? [video]",
+   "url": "https://www.youtube.com/watch?v=IRK8h67ol7Q",
+   "date": "2026-11-13T15:08:44.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "What&#8217;s really at stake in the Jensen Huang saga",
+   "url": "https://www.theverge.com/podcast/1032866/jensen-huang-nvidia-china-trump-vergecast",
+   "date": "2026-11-13T14:47:16.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "ElevenLabs&#8217; new app combines meeting note-taking and dictation for teams",
+   "url": "https://techcrunch.com/2026/11/13/elevenlabs-new-app-combines-meeting-note-taking-and-dictation-for-teams/",
+   "date": "2026-11-13T14:44:48.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Claude’s Duet agent is a little neurotic and surprisingly helpful",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1032518/claude-duet-ai-agent-hands-on",
+   "date": "2026-11-13T14:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "‘Broken and shattered’ Nvidia CEO Jensen Huang surrendered during resignation meeting, report claims",
+   "url": "https://www.tomshardware.com/tech-industry/broken-and-shattered-nvidia-ceo-jensen-huang-surrendered-during-resignation-meeting-report-claims-thousands-of-employees-rally-calling-for-reinstatement-on-internal-forum",
+   "date": "2026-11-13T13:16:16.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Israel&#8217;s VCs see opportunity for challengers in Nvidia&#8217;s turmoil",
+   "url": "https://techcrunch.com/2026/11/13/israels-vcs-see-opportunity-for-challengers-in-nvidias-turmoil/",
+   "date": "2026-11-13T12:52:19.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Jensen Huang didn&#8217;t show confidence in his successor, report says",
+   "url": "https://techcrunch.com/2026/11/13/jensen-huang-didnt-show-confidence-in-his-successor-report-says/",
+   "date": "2026-11-13T12:28:23.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Let’s talk about Jensen Huang’s many affairs!",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1032339/lets-talk-about-the-nvidia-shitshow",
+   "date": "2026-11-13T12:00:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "AI Is Destroying the Trust Between Writers and Readers",
+   "url": "https://www.theatlantic.com/books/2026/11/ai-literary-scams-amazon/689391/",
+   "date": "2026-11-13T11:13:46.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Mass smuggling of up to 1.5 million Nvidia AI GPUs could be the underlying cause of Jensen Huang's departure, analysts claim",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/mass-smuggling-of-nvidia-ai-gpus-could-be-the-underlying-cause-of-jensen-huangs-departure-analysts-claim-more-than-1-5-gigawatts-of-banned-chips-tracked-to-china-despite-export-controls",
+   "date": "2026-11-13T11:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "How Shanghai fund manager Kang Wei introduced his wife Alice Huang to Jensen and built $7.5 billion Nvidia AI GPU smuggling operation",
+   "url": "https://www.tomshardware.com/tech-industry/how-shanghai-fund-manager-kang-wei-introduced-his-wife-alice-huang-to-jensen-and-built-usd7-5-billion-nvidia-ai-gpu-smuggling-operation-mistresss-husband-joked-she-was-the-ceos-personal-assistant",
+   "date": "2026-11-13T11:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "1994 Jeep Cherokee owner hacks 32-year-old car with Claude AI to pass California smog tests",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/1994-jeep-cherokee-owner-hacks-32-year-old-car-with-claude-ai-to-pass-california-smog-tests-enthusiast-reverse-engineered-the-ancient-ecu-for-diagnostics-and-control",
+   "date": "2026-11-13T10:30:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
+   "url": "https://status.claude.com/incidents/nn11wk485zfn",
+   "date": "2026-11-13T10:18:13.000Z"
   },
   {
    "source": "Hacker News",
@@ -30,12 +138,6 @@
    "date": "2026-11-12T22:22:28.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Chinese frontier AI models carry the fingerprint of export-controlled GPUs",
-   "url": "https://unemploymentlabs.com/checkpoint-forensics",
-   "date": "2026-11-12T21:56:11.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "Google’s new Gemini model is better at understanding complicated questions",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1032505/google-search-ai-mode-gemini-4-hydrogen",
@@ -43,21 +145,9 @@
   },
   {
    "source": "TechCrunch AI",
-   "title": "The unfolding Jensen Huang scandal: a timeline",
-   "url": "https://techcrunch.com/2026/11/12/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-   "date": "2026-11-12T21:35:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
    "title": "Nebius tests the neocloud playbook with $40 billion in planned spending",
    "url": "https://techcrunch.com/2026/11/12/nebius-tests-the-neocloud-playbook-with-40-billion-in-planned-spending/",
    "date": "2026-11-12T21:27:10.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "AI is turning Apple's app review process into a nightmare for synth developers",
-   "url": "https://synthanatomy.com/2026/11/ai-is-turning-apples-app-review-process-into-a-nightmare-for-developers.html",
-   "date": "2026-11-12T21:09:49.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -112,12 +202,6 @@
    "title": "Oh, Palantir is ‘progressive’ now, is it?",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1032126/alex-baby-you-were-recorded-on-video",
    "date": "2026-11-12T18:06:54.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Gemini 4 Hydrogen",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
-   "date": "2026-11-12T18:01:48.000Z"
   },
   {
    "source": "The Verge AI",
@@ -192,12 +276,6 @@
    "date": "2026-11-12T16:12:44.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "Read Nvidia’s internal emails about the ‘extraordinarily difficult period’ amid CEO shakeup",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1032028/read-nvidias-internal-emails-jensen-huang",
-   "date": "2026-11-12T15:48:12.000Z"
-  },
-  {
    "source": "Tom's Hardware",
    "title": "Elon Musk says it ‘would be an honor’ to hire ousted Nvidia CEO Jensen Huang",
    "url": "https://www.tomshardware.com/tech-industry/semiconductors/elon-musk-says-it-would-be-an-honor-to-hire-ousted-nvidia-ceo-jensen-huang-possible-projects-could-include-terafab-spacexs-planned-gpu-manufacturing-or-teslas-ai-accelerators",
@@ -210,46 +288,10 @@
    "date": "2026-11-12T15:37:29.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "Norwest pushes deeper into AI with new $4B fund",
-   "url": "https://techcrunch.com/2026/11/12/norwest-pushes-deeper-into-ai-with-new-4b-fund/",
-   "date": "2026-11-12T15:18:14.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Cyberattack on Fireworks AI allowed hackers to access Notion customers&#8217; chat transcripts",
-   "url": "https://techcrunch.com/2026/11/12/cyberattack-on-fireworks-ai-allowed-hackers-to-access-notion-customers-chat-transcripts/",
-   "date": "2026-11-12T15:02:28.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Nvidia CEO Jensen Huang has resigned. What happens next?",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
-   "date": "2026-11-12T15:01:31.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Talking Zen 6 with Mike Clark at AMD In-Depth",
-   "url": "https://chipsandcheese.com/p/talking-zen-6-with-mike-clark-at",
-   "date": "2026-11-12T14:12:37.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "I reviewed the Apple HomeView, ask me anything",
-   "url": "https://www.theverge.com/tech/1031868/i-reviewed-the-apple-homeview-ask-me-anything",
-   "date": "2026-11-12T14:10:00.000Z"
-  },
-  {
    "source": "Tom's Hardware",
    "title": "Nvidia CEO Jensen Huang resigns in the wake of multiple affairs, Chinese spy allegations",
    "url": "https://www.tomshardware.com/tech-industry/nvidia-confirms-jensen-huang-has-resigned-as-ceo-colette-kress-executive-vice-president-and-chief-financial-officer-appointed-interim-ceo",
    "date": "2026-11-12T13:58:41.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Nine Korean startups vie for a spot in Disrupt 2027&#8217;s Startup Battlefield 200 competition",
-   "url": "https://techcrunch.com/2026/11/12/nine-korean-startups-vie-for-a-spot-in-disrupt-2027s-startup-battlefield-200-competition/",
-   "date": "2026-11-12T13:26:25.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -268,54 +310,6 @@
    "title": "Struggling marijuana farms pivot to becoming AI data center sites to escape falling weed revenue",
    "url": "https://www.tomshardware.com/tech-industry/data-centers/cannabis-farmers-consider-joining-ai-bandwagon-due-to-falling-weed-revenue-existing-sites-could-house-mini-data-center-nodes-but-still-face-serious-challenges-during-conversion",
    "date": "2026-11-12T10:00:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Who could replace Jensen Huang? A highly unscientific list of possible successors",
-   "url": "https://techcrunch.com/2026/11/11/who-could-replace-jensen-huang-a-highly-unscientific-list-of-possible-successors/",
-   "date": "2026-11-12T03:13:10.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Nvidia’s Board reportedly preparing to oust CEO Jensen Huang as second extra-marital affair emerges",
-   "url": "https://www.tomshardware.com/pc-components/gpus/nvidias-board-reportedly-preparing-to-oust-ceo-jensen-huang-as-second-extra-marital-affair-emerges-stock-has-plunged-20-percent-since-scandals-began-huang-has-been-first-and-only-ceo-for-33-years",
-   "date": "2026-11-11T23:45:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Jensen Huang now accused of affair with Nvidia executive who reported to him, alleged cover-up attempt",
-   "url": "https://www.tomshardware.com/tech-industry/jensen-huang-now-accused-of-affair-with-nvidia-executive-who-reported-to-him-alleged-cover-up-attempt-new-indiscretion-comes-in-wake-of-admitted-affair-with-alleged-chinese-spy",
-   "date": "2026-11-11T22:31:39.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "AMD’s Venice-X maxes out family at 5.3 GHz, returning 3D V-Cache to data center after four years",
-   "url": "https://www.tomshardware.com/pc-components/cpus/amds-venice-x-maxes-out-family-at-5-3-ghz-returning-3d-v-cache-to-data-center-after-four-years-chips-target-hpc-workloads-with-pcie-6-0-and-1-6-tb-s-memory-bandwidth",
-   "date": "2026-11-11T21:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "OpenAI and Georgia county leaders hit with Mafia-style RICO racketeering lawsuit over $30 billion AI data center",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/georgia-politicians-openai-slapped-with-racketeering-lawsuit-over-3-2-gigawatt-ai-data-centers-plaintiffs-allege-multiple-violations-were-part-of-a-coordinated-scheme-to-get-project-camellia-approved",
-   "date": "2026-11-11T16:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "SpaceX develops its own ‘Kessel’ rack-scale system featuring 72 Nvidia Rubin GPUs for data centers in space, report claims",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/spacex-develops-its-own-kessel-rack-scale-system-featuring-72-nvidia-rubin-gpus-for-data-centers-in-space-report-claims-replaces-conventional-nvlink-cable-assemblies-with-a-massive-84-layer-printed-circuit-board",
-   "date": "2026-11-11T15:03:08.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Softbank loses $3.7 billion on canceled AI data center gas turbine orders days after denying Elon Musk’s claim it was defaulting",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/softbank-loses-usd3-7-billion-on-canceled-ai-data-center-gas-turbine-orders-days-after-denying-elon-musks-claim-it-was-defaulting-company-kills-reserved-13-gigawatts-of-power-more-than-six-hoover-dams-worth-of-capacity",
-   "date": "2026-11-11T14:29:43.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Cognichip reveals how its new AI-assisted program can slash chip design times from months to days — automating labor-intensive tasks cuts design time down, Chief Product Officer explains",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/cognichip-reveals-how-its-new-ai-assisted-program-can-slash-chip-design-times-from-months-to-days-automating-labor-intensive-tasks-cuts-design-time-down-chief-product-officer-explains",
-   "date": "2026-11-11T13:30:00.000Z"
   },
   {
    "source": "Ars Technica",
@@ -364,6 +358,12 @@
    "title": "Meet *sshole, the vulnerability that lets hackers SSH into Linux devices",
    "url": "https://arstechnica.com/security/2026/11/vulnerability-allows-attackers-to-log-into-some-linux-devices-sans-password/",
    "date": "2026-11-05T23:09:36.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Hackers exploited iOS and Android flaws to infect phones",
+   "url": "https://arstechnica.com/security/2026/11/hackers-exploited-ios-and-android-flaws-to-infect-phones/",
+   "date": "2026-11-04T22:26:49.000Z"
   }
  ]
 }
