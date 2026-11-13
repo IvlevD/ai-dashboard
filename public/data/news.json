@@ -1,15 +1,21 @@
 {
- "asOf": "2026-11-12T23:08:31.000Z",
- "fetchedAt": "2026-11-12T23:39:31.476Z",
+ "asOf": "2026-11-13T02:16:24.000Z",
+ "fetchedAt": "2026-11-13T06:47:15.267Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
    "source": "Hacker News",
-   "title": "Why You Should Expect an AI Crash",
-   "url": "https://www.economist.com/leaders/2026/11/12/why-you-should-expect-an-ai-crash",
-   "date": "2026-11-12T23:08:31.000Z"
+   "title": "Nvidia employees petition to bring back Jensen Huang",
+   "url": "https://www.wired.com/story/nvidia-employees-petition-for-jensen-huangs-return/",
+   "date": "2026-11-13T02:16:24.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Edge0-145B: Frontier AI Capabilities on Your Own Computer",
+   "url": "https://edge0.ai/blog/introducing-edge0-145b-frontier-ai-capabilities-on-your-own-computer",
+   "date": "2026-11-12T23:06:17.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -19,7 +25,7 @@
   },
   {
    "source": "TechCrunch AI",
-   "title": "Muse can now place calls to U.S. businesses — if you pay",
+   "title": "Muse can now place calls to US businesses — if you pay",
    "url": "https://techcrunch.com/2026/11/12/muse-can-now-place-calls-to-u-s-businesses-if-you-pay/",
    "date": "2026-11-12T22:22:28.000Z"
   },
@@ -64,6 +70,12 @@
    "title": "Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility",
    "url": "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/",
    "date": "2026-11-12T20:16:24.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Former Nvidia CEO Huang had a relationship with a second employee, sources say",
+   "url": "https://www.reuters.com/technology/former-nvidia-ceo-huang-had-relationship-with-second-employee-sources-say-2026-11-12/",
+   "date": "2026-11-12T19:51:33.000Z"
   },
   {
    "source": "The Verge AI",
@@ -246,12 +258,6 @@
    "date": "2026-11-12T13:04:13.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Anthropic IPO",
-   "url": "https://ipo.anthropic.com/us/",
-   "date": "2026-11-12T11:46:41.000Z"
-  },
-  {
    "source": "Tom's Hardware",
    "title": "Techie uses voltage glitching hack to turn $2,500 Nvidia 8GB cryptomining GPU into a full-fat $20,000 A100 with 80GB of VRAM",
    "url": "https://www.tomshardware.com/pc-components/gpus/techie-turns-usd2-500-cmp-170hx-8gb-mining-card-into-a-full-fat-a100-80gb-with-voltage-glitching-carefully-blowing-onboard-fuses-to-unlock-entire-vram-and-shader-modules",
@@ -358,12 +364,6 @@
    "title": "Meet *sshole, the vulnerability that lets hackers SSH into Linux devices",
    "url": "https://arstechnica.com/security/2026/11/vulnerability-allows-attackers-to-log-into-some-linux-devices-sans-password/",
    "date": "2026-11-05T23:09:36.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Hackers exploited iOS and Android flaws to infect phones",
-   "url": "https://arstechnica.com/security/2026/11/hackers-exploited-ios-and-android-flaws-to-infect-phones/",
-   "date": "2026-11-04T22:26:49.000Z"
   }
  ]
 }

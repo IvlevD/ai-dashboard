@@ -1,6 +1,6 @@
 {
- "asOf": "2026-11-12T23:39:30.716Z",
- "fetchedAt": "2026-11-12T23:39:30.716Z",
+ "asOf": "2026-11-13T06:47:14.456Z",
+ "fetchedAt": "2026-11-13T06:47:14.456Z",
  "status": "live",
  "source": "Artificial Analysis Intelligence Index (public leaderboard page)",
  "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
@@ -15,7 +15,7 @@
    "index": 64.6,
    "priceIn": 8,
    "priceOut": 40,
-   "speed": 98,
+   "speed": 97,
    "context": 1000000
   },
   {
@@ -54,7 +54,7 @@
    "index": 60,
    "priceIn": 2,
    "priceOut": 10,
-   "speed": 75,
+   "speed": 72,
    "context": 1000000
   },
   {
@@ -80,7 +80,7 @@
    "index": 58.3,
    "priceIn": 2,
    "priceOut": 10,
-   "speed": 72,
+   "speed": 71,
    "context": 1000000
   },
   {
@@ -132,7 +132,7 @@
    "index": 55.3,
    "priceIn": 10,
    "priceOut": 50,
-   "speed": 39,
+   "speed": 38,
    "context": 1000000
   },
   {
@@ -145,7 +145,7 @@
    "index": 54.8,
    "priceIn": 10,
    "priceOut": 50,
-   "speed": 41,
+   "speed": 40,
    "context": 1000000
   },
   {
@@ -158,7 +158,7 @@
    "index": 54.6,
    "priceIn": 2,
    "priceOut": 10,
-   "speed": 51,
+   "speed": 49,
    "context": 1000000
   },
   {
@@ -171,7 +171,7 @@
    "index": 54.5,
    "priceIn": 2,
    "priceOut": 10,
-   "speed": 144,
+   "speed": 139,
    "context": 1000000
   },
   {
@@ -184,7 +184,7 @@
    "index": 54.2,
    "priceIn": 2,
    "priceOut": 10,
-   "speed": 60,
+   "speed": 58,
    "context": 1000000
   },
   {
@@ -197,7 +197,7 @@
    "index": 53.9,
    "priceIn": 8,
    "priceOut": 40,
-   "speed": 98,
+   "speed": 99,
    "context": 1000000
   },
   {
@@ -210,7 +210,7 @@
    "index": 53.9,
    "priceIn": 1.5,
    "priceOut": 7.5,
-   "speed": 190,
+   "speed": 188,
    "context": 1000000
   },
   {
@@ -223,7 +223,7 @@
    "index": 52.5,
    "priceIn": 2,
    "priceOut": 10,
-   "speed": 51,
+   "speed": 48,
    "context": 1000000
   },
   {
@@ -249,7 +249,7 @@
    "index": 51.6,
    "priceIn": 10,
    "priceOut": 50,
-   "speed": 41,
+   "speed": 40,
    "context": 1000000
   },
   {
@@ -262,7 +262,7 @@
    "index": 51.3,
    "priceIn": 1,
    "priceOut": 5,
-   "speed": 70,
+   "speed": 68,
    "context": 1000000
   },
   {
@@ -275,7 +275,7 @@
    "index": 50.8,
    "priceIn": 1.5,
    "priceOut": 7.5,
-   "speed": 170,
+   "speed": 179,
    "context": 1000000
   },
   {
@@ -288,7 +288,7 @@
    "index": 50.4,
    "priceIn": 2,
    "priceOut": 10,
-   "speed": 64,
+   "speed": 65,
    "context": 1000000
   },
   {
@@ -301,7 +301,7 @@
    "index": 50.3,
    "priceIn": 2,
    "priceOut": 10,
-   "speed": 51,
+   "speed": 49,
    "context": 1000000
   },
   {
@@ -340,7 +340,7 @@
    "index": 48.2,
    "priceIn": 4,
    "priceOut": 20,
-   "speed": 102,
+   "speed": 103,
    "context": 1000000
   },
   {
@@ -366,7 +366,7 @@
    "index": 46.3,
    "priceIn": 2,
    "priceOut": 10,
-   "speed": 53,
+   "speed": 50,
    "context": 1000000
   },
   {
@@ -379,7 +379,7 @@
    "index": 45.3,
    "priceIn": 1,
    "priceOut": 5,
-   "speed": 68,
+   "speed": 66,
    "context": 1000000
   },
   {
@@ -392,7 +392,7 @@
    "index": 43.6,
    "priceIn": 4,
    "priceOut": 20,
-   "speed": 112,
+   "speed": 108,
    "context": 1048576
   },
   {
@@ -418,7 +418,7 @@
    "index": 42.4,
    "priceIn": 1,
    "priceOut": 5,
-   "speed": 66,
+   "speed": 65,
    "context": 1000000
   },
   {
@@ -431,7 +431,7 @@
    "index": 41.5,
    "priceIn": 2,
    "priceOut": 10,
-   "speed": 139,
+   "speed": 142,
    "context": 1000000
   },
   {
@@ -457,7 +457,7 @@
    "index": 40.5,
    "priceIn": 4,
    "priceOut": 20,
-   "speed": 110,
+   "speed": 102,
    "context": 1048576
   },
   {
@@ -470,7 +470,7 @@
    "index": 38.2,
    "priceIn": 1,
    "priceOut": 5,
-   "speed": 65,
+   "speed": 63,
    "context": 1000000
   },
   {
@@ -483,7 +483,7 @@
    "index": 36.5,
    "priceIn": 0.1,
    "priceOut": 0.5,
-   "speed": 255,
+   "speed": 256,
    "context": 1000000
   },
   {
@@ -496,7 +496,7 @@
    "index": 36,
    "priceIn": 0.1,
    "priceOut": 0.5,
-   "speed": 443,
+   "speed": 440,
    "context": 1048576
   },
   {
@@ -509,7 +509,7 @@
    "index": 35.5,
    "priceIn": 2,
    "priceOut": 6,
-   "speed": 63,
+   "speed": 65,
    "context": 500000
   },
   {
@@ -522,7 +522,7 @@
    "index": 35.2,
    "priceIn": 2,
    "priceOut": 6,
-   "speed": 65,
+   "speed": 68,
    "context": 500000
   },
   {
@@ -548,7 +548,7 @@
    "index": 34.8,
    "priceIn": 2,
    "priceOut": 10,
-   "speed": 52,
+   "speed": 49,
    "context": 1000000
   },
   {
@@ -600,7 +600,7 @@
    "index": 33.7,
    "priceIn": 2,
    "priceOut": 6,
-   "speed": 54,
+   "speed": 56,
    "context": 983616
   },
   {
@@ -613,7 +613,7 @@
    "index": 32.6,
    "priceIn": 0.3,
    "priceOut": 1.2,
-   "speed": 153,
+   "speed": 156,
    "context": 1000000
   },
   {
@@ -639,7 +639,7 @@
    "index": 31.1,
    "priceIn": 2,
    "priceOut": 6,
-   "speed": 63,
+   "speed": 64,
    "context": 500000
   },
   {
@@ -652,7 +652,7 @@
    "index": 30.8,
    "priceIn": 2,
    "priceOut": 10,
-   "speed": 135,
+   "speed": 136,
    "context": 1000000
   },
   {
@@ -678,7 +678,7 @@
    "index": 30.6,
    "priceIn": 0.3,
    "priceOut": 1,
-   "speed": 90,
+   "speed": 84,
    "context": 1024000
   },
   {
@@ -691,7 +691,7 @@
    "index": 30.5,
    "priceIn": 1,
    "priceOut": 5,
-   "speed": 66,
+   "speed": 65,
    "context": 1000000
   },
   {
@@ -704,7 +704,7 @@
    "index": 30.1,
    "priceIn": 0.75,
    "priceOut": 3.75,
-   "speed": 107,
+   "speed": 105,
    "context": 1000000
   },
   {
@@ -756,7 +756,7 @@
    "index": 29.4,
    "priceIn": 1,
    "priceOut": 5,
-   "speed": 64,
+   "speed": 63,
    "context": 1000000
   },
   {
@@ -769,7 +769,7 @@
    "index": 29.1,
    "priceIn": 0.15,
    "priceOut": 0.6,
-   "speed": 147,
+   "speed": 139,
    "context": 1000000
   },
   {
@@ -782,7 +782,7 @@
    "index": 28.6,
    "priceIn": 0.15,
    "priceOut": 0.47,
-   "speed": 73,
+   "speed": 69,
    "context": 256000
   },
   {
@@ -795,7 +795,7 @@
    "index": 28.6,
    "priceIn": 0.3,
    "priceOut": 1.2,
-   "speed": 155,
+   "speed": 157,
    "context": 1000000
   },
   {
@@ -808,7 +808,7 @@
    "index": 28.5,
    "priceIn": 1,
    "priceOut": 2.7,
-   "speed": 144,
+   "speed": 139,
    "context": 1000000
   },
   {
@@ -821,7 +821,7 @@
    "index": 27.9,
    "priceIn": 0.1,
    "priceOut": 0.5,
-   "speed": 108,
+   "speed": 107,
    "context": 1000000
   },
   {
@@ -834,7 +834,7 @@
    "index": 27.8,
    "priceIn": 0.15,
    "priceOut": 0.5,
-   "speed": 47,
+   "speed": 46,
    "context": 1000000
   },
   {
@@ -847,7 +847,7 @@
    "index": 26.9,
    "priceIn": 1.5,
    "priceOut": 7.5,
-   "speed": 181,
+   "speed": 178,
    "context": 1000000
   },
   {
@@ -860,7 +860,7 @@
    "index": 26.7,
    "priceIn": 0.14,
    "priceOut": 0.28,
-   "speed": 39,
+   "speed": 40,
    "context": 1000000
   },
   {
@@ -873,7 +873,7 @@
    "index": 26.1,
    "priceIn": 0.7,
    "priceOut": 2.1,
-   "speed": 116,
+   "speed": 113,
    "context": 1000000
   },
   {
@@ -886,7 +886,7 @@
    "index": 25.6,
    "priceIn": 2,
    "priceOut": 10,
-   "speed": 137,
+   "speed": 138,
    "context": 1000000
   },
   {
@@ -899,7 +899,7 @@
    "index": 24.9,
    "priceIn": 1.25,
    "priceOut": 4.25,
-   "speed": 142,
+   "speed": 139,
    "context": 1048576
   },
   {
@@ -912,7 +912,7 @@
    "index": 24.6,
    "priceIn": 0.1,
    "priceOut": 0.5,
-   "speed": 221,
+   "speed": 220,
    "context": 1000000
   },
   {
@@ -925,7 +925,7 @@
    "index": 24,
    "priceIn": 0.1,
    "priceOut": 0.3,
-   "speed": 201,
+   "speed": 175,
    "context": 1000000
   },
   {
@@ -938,7 +938,7 @@
    "index": 23.5,
    "priceIn": 0.1,
    "priceOut": 0.5,
-   "speed": 99,
+   "speed": 100,
    "context": 1000000
   },
   {
@@ -951,7 +951,7 @@
    "index": 23.1,
    "priceIn": 0.7,
    "priceOut": 2.1,
-   "speed": 103,
+   "speed": 96,
    "context": 1000000
   },
   {
@@ -964,7 +964,7 @@
    "index": 23.1,
    "priceIn": 1.32,
    "priceOut": 3.96,
-   "speed": 76,
+   "speed": 77,
    "context": 1000000
   },
   {
@@ -977,7 +977,7 @@
    "index": 23.1,
    "priceIn": 1.4,
    "priceOut": 4.4,
-   "speed": 60,
+   "speed": 58,
    "context": 1000000
   },
   {
@@ -1003,7 +1003,7 @@
    "index": 21.4,
    "priceIn": 0.1,
    "priceOut": 0.5,
-   "speed": 96,
+   "speed": 97,
    "context": 1000000
   },
   {
@@ -1029,7 +1029,7 @@
    "index": 20.1,
    "priceIn": 0.5,
    "priceOut": 3,
-   "speed": 44,
+   "speed": 41,
    "context": 256000
   },
   {
