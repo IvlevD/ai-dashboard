@@ -1,10 +1,82 @@
 {
- "asOf": "2026-11-13T16:30:00.000Z",
- "fetchedAt": "2026-11-13T17:14:03.924Z",
+ "asOf": "2026-11-13T22:43:00.000Z",
+ "fetchedAt": "2026-11-13T23:35:27.947Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "TechCrunch AI",
+   "title": "Jensen Huang’s departure blasts big hole in AI startup funding, VCs and founders say",
+   "url": "https://techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say/",
+   "date": "2026-11-13T22:43:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Claude Meetings",
+   "url": "https://claude.com/resources/articles/claude-meetings",
+   "date": "2026-11-13T22:39:15.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Autonomous (YC F25) is hiring MTS to build AI agents that manage your wealth",
+   "url": "https://atg.science/careers",
+   "date": "2026-11-13T21:01:11.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Nvidia board reportedly approached Arm CEO Rene Haas during replacement search",
+   "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-board-reportedly-approached-arm-ceo-rene-haas-during-replacement-search-jensen-huangs-transgressions-leave-nvidia-scrambling-to-fill-a-massive-void",
+   "date": "2026-11-13T21:00:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "ChatGPT Wallet lets OpenAI’s Dots agents make purchases for you",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1033425/openai-chatgpt-wallet",
+   "date": "2026-11-13T20:45:10.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "No AI Slop: A Manifesto",
+   "url": "https://www.slopmanifesto.com/",
+   "date": "2026-11-13T19:51:56.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "AI agent startup LangChain hits $3B valuation",
+   "url": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/",
+   "date": "2026-11-13T19:37:57.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Perplexity Decider v1.3: Training, eval, and use cases",
+   "url": "https://www.perplexity.ai/hub/blog/perplexity-decider",
+   "date": "2026-11-13T19:24:47.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "$11.4M in Nvidia hardware vanishes during shipment from CA to TX",
+   "url": "https://www.freightwaves.com/news/11-4-million-in-nvidia-hardware-vanishes-during-shipment-from-california-to-texas",
+   "date": "2026-11-13T18:40:44.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Export-banned Nvidia chips are behind China&#8217;s most powerful AI models — uh-oh, Jensen!",
+   "url": "https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/",
+   "date": "2026-11-13T18:40:30.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "OpenAI disbands its robotics team as its general models start running robots",
+   "url": "https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots/",
+   "date": "2026-11-13T17:55:23.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "AI unlocks Gödel's notebooks, said to contain hundreds of proved theorems",
+   "url": "https://www.theguardian.com/science/2026/nov/13/kurt-godel-notebooks-ai-helps-unlock-hidden-discoveries-man-who-transformed-maths",
+   "date": "2026-11-13T17:30:10.000Z"
+  },
   {
    "source": "Tom's Hardware",
    "title": "Unannounced Intel Core Ultra 7 260K CPU surfaces in Newegg prebuilt gaming PCs",
@@ -34,18 +106,6 @@
    "title": "The unfolding Jensen Huang scandal: a timeline",
    "url": "https://techcrunch.com/2026/11/13/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
    "date": "2026-11-13T15:58:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Why is Google cutting off Search from AI-free schools? Here are some theories",
-   "url": "https://text.npr.org/nx-s1-6029408",
-   "date": "2026-11-13T15:29:10.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Jonathan Blow – If AI Solved Coding, Why Is My Software Still the Same? [video]",
-   "url": "https://www.youtube.com/watch?v=IRK8h67ol7Q",
-   "date": "2026-11-13T15:08:44.000Z"
   },
   {
    "source": "The Verge AI",
@@ -90,12 +150,6 @@
    "date": "2026-11-13T12:00:00.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "AI Is Destroying the Trust Between Writers and Readers",
-   "url": "https://www.theatlantic.com/books/2026/11/ai-literary-scams-amazon/689391/",
-   "date": "2026-11-13T11:13:46.000Z"
-  },
-  {
    "source": "Tom's Hardware",
    "title": "Mass smuggling of up to 1.5 million Nvidia AI GPUs could be the underlying cause of Jensen Huang's departure, analysts claim",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/mass-smuggling-of-nvidia-ai-gpus-could-be-the-underlying-cause-of-jensen-huangs-departure-analysts-claim-more-than-1-5-gigawatts-of-banned-chips-tracked-to-china-despite-export-controls",
@@ -112,18 +166,6 @@
    "title": "1994 Jeep Cherokee owner hacks 32-year-old car with Claude AI to pass California smog tests",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/1994-jeep-cherokee-owner-hacks-32-year-old-car-with-claude-ai-to-pass-california-smog-tests-enthusiast-reverse-engineered-the-ancient-ecu-for-diagnostics-and-control",
    "date": "2026-11-13T10:30:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
-   "url": "https://status.claude.com/incidents/nn11wk485zfn",
-   "date": "2026-11-13T10:18:13.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Edge0-145B: Frontier AI Capabilities on Your Own Computer",
-   "url": "https://edge0.ai/blog/introducing-edge0-145b-frontier-ai-capabilities-on-your-own-computer",
-   "date": "2026-11-12T23:06:17.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -162,12 +204,6 @@
    "date": "2026-11-12T20:16:24.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Former Nvidia CEO Huang had a relationship with a second employee, sources say",
-   "url": "https://www.reuters.com/technology/former-nvidia-ceo-huang-had-relationship-with-second-employee-sources-say-2026-11-12/",
-   "date": "2026-11-12T19:51:33.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "No, AI agents did not discover a previously unknown Maya site",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1032125/ai-agents-maya-site-archeology-discovery",
@@ -184,12 +220,6 @@
    "title": "Nectar launches an AI agent to automate creator discovery and outreach for brands",
    "url": "https://techcrunch.com/2026/11/12/nectar-launches-an-ai-agent-to-automate-creator-discovery-and-outreach-for-brands/",
    "date": "2026-11-12T19:11:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Gemini 4 Hydrogen and Orchestrator",
-   "url": "https://antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity/",
-   "date": "2026-11-12T18:52:01.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -252,40 +282,16 @@
    "date": "2026-11-12T16:36:37.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "Five ways Jensen Huang’s ouster from Nvidia could damage the AI industry",
-   "url": "https://techcrunch.com/2026/11/12/five-ways-jensen-huangs-ouster-from-nvidia-could-damage-the-ai-industry/",
-   "date": "2026-11-12T16:32:33.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Jensen Huang is out. What did China want from him?",
-   "url": "https://www.theverge.com/podcast/1031260/nvidia-jensen-huang-resign-china-spy-scandal-ai-chips-trump",
-   "date": "2026-11-12T16:30:00.000Z"
-  },
-  {
    "source": "Tom's Hardware",
    "title": "President Trump says Apple’s Tim Cook is the only man to replace Jensen Huang as Nvidia CEO",
    "url": "https://www.tomshardware.com/tech-industry/president-trump-says-apples-tim-cook-is-the-only-man-to-replace-jensen-huang-as-nvidia-ceo-proposes-a-legend-replaces-a-legend-in-call-for-apples-executive-chairman-of-its-board",
    "date": "2026-11-12T16:16:54.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "Trump floats Apple chairman Tim Cook as Jensen Huang&#8217;s successor",
-   "url": "https://techcrunch.com/2026/11/12/trump-floats-apple-chairman-tim-cook-as-jensen-huangs-successor/",
-   "date": "2026-11-12T16:12:44.000Z"
-  },
-  {
    "source": "Tom's Hardware",
    "title": "Elon Musk says it ‘would be an honor’ to hire ousted Nvidia CEO Jensen Huang",
    "url": "https://www.tomshardware.com/tech-industry/semiconductors/elon-musk-says-it-would-be-an-honor-to-hire-ousted-nvidia-ceo-jensen-huang-possible-projects-could-include-terafab-spacexs-planned-gpu-manufacturing-or-teslas-ai-accelerators",
    "date": "2026-11-12T15:46:04.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Jensen Huang is out at Nvidia — who is Colette Kress, his interim replacement?",
-   "url": "https://techcrunch.com/2026/11/12/jensen-huang-is-out-at-nvidia-who-is-colette-kress-his-interim-replacement/",
-   "date": "2026-11-12T15:37:29.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -304,12 +310,6 @@
    "title": "Techie uses voltage glitching hack to turn $2,500 Nvidia 8GB cryptomining GPU into a full-fat $20,000 A100 with 80GB of VRAM",
    "url": "https://www.tomshardware.com/pc-components/gpus/techie-turns-usd2-500-cmp-170hx-8gb-mining-card-into-a-full-fat-a100-80gb-with-voltage-glitching-carefully-blowing-onboard-fuses-to-unlock-entire-vram-and-shader-modules",
    "date": "2026-11-12T10:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Struggling marijuana farms pivot to becoming AI data center sites to escape falling weed revenue",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/cannabis-farmers-consider-joining-ai-bandwagon-due-to-falling-weed-revenue-existing-sites-could-house-mini-data-center-nodes-but-still-face-serious-challenges-during-conversion",
-   "date": "2026-11-12T10:00:00.000Z"
   },
   {
    "source": "Ars Technica",
