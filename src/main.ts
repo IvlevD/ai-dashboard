@@ -218,6 +218,7 @@ function dcPanel() {
   });
 }
 
+const owned = (slug: string) => !!D.rig?.items?.some((r: any) => r.slug === slug);
 const gpuBy = (slug: string) => D.gpus?.items?.find((x: any) => x.slug === slug);
 const priceOf = (g: any) => g?.median ?? g?.lastTape ?? null;
 
@@ -231,7 +232,7 @@ function usedGpuPanel() {
   body(el).innerHTML = `<div class="scroll"><table class="tbl"><thead><tr><th>GPU</th><th class="num">VRAM</th><th class="num">Median</th><th class="num">Typical range</th><th class="num">7d</th><th>Trend (≈90d)</th><th class="num">$/GB</th><th class="num">Sold</th></tr></thead><tbody>${groups.map(([k, label]) => `<tr class="grp"><td colspan="8">${label}</td></tr>` + g.items.filter((x: any) => x.kind === k).map((x: any) => {
     const p = priceOf(x); const thin = x.median == null;
     const tag = x.slug === 'cmp-170hx' ? `<a class="pill notable" href="https://cmp.wiki/wiki/Unlocks" target="_blank" rel="noopener" title="${esc(cs?.verdict || '8 GB SKU unlocks to 64 GB via the cmpunlocker driver patch')}">8→64GB unlock ↗</a>` : '';
-    return `<tr class="${PINNED.includes(x.slug) ? 'pin' : ''}"><td class="name"><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a>${tag}</td><td class="num">${x.vramNote ? `<span title="${esc(x.vramNote)}">${x.vram}GB*</span>` : x.vram + 'GB'}</td><td class="num bar-cell"><div class="bar" style="width:${((p || 0) / max) * 100}%"></div><span>${usd(p)}${thin ? '<span class="pill" title="Too few recent sales for a typical price; last tape median shown">thin</span>' : ''}${x.reported ? '<span class="pill" title="Median of member-reported USD paid/sold prices on cmp.wiki, last 30 days; not an eBay sold median">rep</span>' : ''}</span></td><td class="num" style="color:var(--dim)">${x.range ? `${usd(x.range[0])}–${usd(x.range[1])}` : '—'}</td><td class="num ${cls(x.change7d)}">${pct(x.change7d)}</td><td>${spark(x.history.map((h: any) => h[1]).slice(-90), 90, 20)}</td><td class="num">${p ? '$' + Math.round(p / x.vram) : '—'}</td><td class="num" style="color:var(--mut)">${x.sales ?? '—'}${x.windowDays ? `<span style="color:var(--dim)">/${x.windowDays}d</span>` : ''}</td></tr>`;
+    return `<tr class="${PINNED.includes(x.slug) ? 'pin' : ''}"><td class="name"><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a>${tag}${owned(x.slug) ? '<span class="pill own" title="In your fleet (my-rig.json)">yours</span>' : ''}</td><td class="num">${x.vramNote ? `<span title="${esc(x.vramNote)}">${x.vram}GB*</span>` : x.vram + 'GB'}</td><td class="num bar-cell"><div class="bar" style="width:${((p || 0) / max) * 100}%"></div><span>${usd(p)}${thin ? '<span class="pill" title="Too few recent sales for a typical price; last tape median shown">thin</span>' : ''}${x.reported ? '<span class="pill" title="Median of member-reported USD paid/sold prices on cmp.wiki, last 30 days; not an eBay sold median">rep</span>' : ''}</span></td><td class="num" style="color:var(--dim)">${x.range ? `${usd(x.range[0])}–${usd(x.range[1])}` : '—'}</td><td class="num ${cls(x.change7d)}">${pct(x.change7d)}</td><td>${spark(x.history.map((h: any) => h[1]).slice(-90), 90, 20)}</td><td class="num">${p ? '$' + Math.round(p / x.vram) : '—'}</td><td class="num" style="color:var(--mut)">${x.sales ?? '—'}${x.windowDays ? `<span style="color:var(--dim)">/${x.windowDays}d</span>` : ''}</td></tr>`;
   }).join('')).join('')}${cs ? `<tr class="callout"><td colspan="8"><b>Notable: CMP 170HX.</b> ${esc(cs.verdict)} ${cs.links.map((l: any) => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join(' · ')}</td></tr>` : ''}</tbody></table></div>`;
   foot(el, [{ status: 'live', asOf: g.asOf, src: 'GPU Sold — US eBay sold medians incl. shipping', url: g.sourceUrl }, ...(D.cmp ? [{ status: 'live' as Status, asOf: D.cmp.asOf, src: 'CMP 170HX: cmp.wiki price log', url: D.cmp.sourceUrl }] : [])], '* CMP 170HX VRAM = 64 GB unlocked (8 GB SKU, 8 GB stock); range = 30-day IQR of reports.');
 }
@@ -268,7 +269,7 @@ function valuePanel() {
         grid: { left: 6, right: 20, top: 28, bottom: 6, containLabel: true },
         xAxis: { type: 'log', ...AX, axisLabel: { ...AX.axisLabel, formatter: (v: number) => '$' + compact(v) } },
         yAxis: { type: 'value', name: 'GB/s', nameTextStyle: { color: C.dim, fontSize: 10 }, ...AX },
-        tooltip: { ...TT, formatter: (p: any) => { const x = p.data.x; return `<b>${esc(x.label)}</b><br/>${usd(x.p)} ${x.reported ? 'reported paid (cmp.wiki)' : 'used'} · ${x.vram} GB${x.vramNote ? ' (unlocked; 8 GB stock)' : ''}<br/>${x.bw} GB/s → <b>${Math.round((x.bw / x.p) * 1000)}</b> GB/s per $1k<br/>$${Math.round(x.p / x.vram)}/GB VRAM`; } },
+        tooltip: { ...TT, formatter: (p: any) => { const x = p.data.x; return `<b>${esc(x.label)}</b>${owned(x.slug) ? ' <span style="color:#a3e635">· you own this</span>' : ''}<br/>${usd(x.p)} ${x.reported ? 'reported paid (cmp.wiki)' : 'used'} · ${x.vram} GB${x.vramNote ? ' (unlocked; 8 GB stock)' : ''}<br/>${x.bw} GB/s → <b>${Math.round((x.bw / x.p) * 1000)}</b> GB/s per $1k<br/>$${Math.round(x.p / x.vram)}/GB VRAM`; } },
         series: ['consumer', 'workstation', 'server', 'mining'].map((k) => ({ name: k, type: 'scatter', data: rows.filter((x: any) => x.kind === k).map((x: any) => ({ value: [x.p, x.bw], x, symbolSize: 6 + Math.sqrt(x.vram) * 3.2 })),
           itemStyle: { color: KIND_C[k] + 'cc', borderColor: KIND_C[k], borderWidth: 1, shadowBlur: 12, shadowColor: KIND_C[k] },
           label: { show: ch.clientWidth > 480, position: 'top', color: '#c9d1d9', fontSize: 9.5, formatter: (p: any) => p.data.x.label.replace('Tesla ', '').replace('Instinct ', '').replace('RTX ', '').replace('Quadro ', '') },
@@ -417,13 +418,20 @@ function ssdPanel() {
 function rigPanel() {
   const el = panel({ id: 'rig', title: 'Your fleet', idx: '14', accent: C.lime, span: [3, 4, 3, 4, 4] });
   const r = D.rig; if (!r) return missing(el, 'rig');
-  let total = 0;
+  let total = 0, priced = 0;
+  const gpus = r.items.filter((x: any) => x.vramGB);
+  const vram = gpus.reduce((a: number, x: any) => a + x.vramGB, 0);
+  const uni = r.items.reduce((a: number, x: any) => a + (x.unifiedGB || 0), 0);
+  const sysRam = r.items.reduce((a: number, x: any) => a + (x.ramGB || 0), 0);
   body(el).innerHTML = `<div class="rig">${r.items.map((x: any) => {
-    const g = x.slug ? gpuBy(x.slug) : null; const p = priceOf(g); if (p) total += p;
-    const nw = D.gpusNew?.items?.find((n: any) => n.slug === x.slug);
-    return `<div class="rig-card"><div><div class="r-n">${esc(x.name)}</div><div class="r-r">${esc(x.gpu)} · ${esc(x.mem)} · ${esc(x.role)}</div></div><div><div class="r-v">${p ? usd(p) : '<span style="color:var(--dim);font-size:13px">not tracked</span>'}</div><div class="r-c ${cls(g?.change7d)}">${g ? `${pct(g.change7d)} 7d` : ''}${nw ? ` <span style="color:var(--dim)">· new ${usd(nw.newLow)}</span>` : ''}</div></div>${g ? `<div style="grid-column:1/-1">${spark(g.history.map((h: any) => h[1]), 300, 22, C.lime).replace('width="300"', 'width="100%" preserveAspectRatio="none"')}</div>` : ''}</div>`;
-  }).join('')}<div class="rig-card"><div><div class="r-n">GPU resale value</div><div class="r-r">tracked cards only</div></div><div class="r-v" style="color:var(--cyan)">${usd(total)}</div></div></div>`;
-  foot(el, [{ status: 'config', src: 'my-rig.json' }, { status: 'live', asOf: D.gpus?.asOf, src: 'used values: GPU Sold', url: 'https://gpusold.com/' }]);
+    const g = x.slug ? gpuBy(x.slug) : null; const p = priceOf(g); if (p) { total += p; priced++; }
+    const mem = x.unifiedGB ? `${x.unifiedGB} GB unified` : `${x.ramGB} GB${x.ramNote ? ' ' + x.ramNote : ''} RAM`;
+    const spec = [x.cpu, x.kind === 'mac' && x.gpu ? x.gpu : null, mem, x.storage ? x.storage + ' SSD' : null].filter(Boolean).join(' · ');
+    const right = g ? `<div class="r-v">${p ? usd(p) : '—'}</div><div class="r-c ${cls(g.change7d)}">${pct(g.change7d)} 7d</div>`
+      : `<div class="r-v r-u">${x.unifiedGB ? x.unifiedGB + ' GB' : '—'}</div><div class="r-c" style="color:var(--dim)">${x.unifiedGB ? 'unified' : ''}</div>`;
+    return `<div class="rig-card"><div class="r-l"><div class="r-n">${esc(x.name)}${x.role ? `<span class="pill">${esc(x.role)}</span>` : ''}</div><div class="r-r" title="${esc(spec)}">${esc(spec)}</div>${x.vramGB ? `<div class="r-g">${esc(x.gpu)} · ${x.vramGB} GB</div>` : ''}</div><div>${right}</div></div>`;
+  }).join('')}<div class="rig-card rig-sum"><div><div class="r-n">Fleet totals</div><div class="r-r">${gpus.length} GPUs · ${vram} GB VRAM · ${uni} GB unified · ${sysRam} GB system RAM</div></div><div><div class="r-v" style="color:var(--cyan)">${usd(total)}</div><div class="r-c" style="color:var(--dim)">GPU resale (${priced})</div></div></div></div>`;
+  foot(el, [{ status: 'config', asOf: r.asOf, src: 'my-rig.json' }, { status: 'live', asOf: D.gpus?.asOf, src: 'used values: GPU Sold', url: 'https://gpusold.com/' }], 'GPU resale = used eBay sold median per discrete card; Macs shown by unified memory.');
 }
 
 function headlinesPanel() {
