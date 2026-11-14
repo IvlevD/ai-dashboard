@@ -1,13 +1,43 @@
 {
- "asOf": "2026-11-14T15:35:48.000Z",
- "fetchedAt": "2026-11-14T15:49:11.557Z",
+ "asOf": "2026-11-14T21:41:22.000Z",
+ "fetchedAt": "2026-11-14T22:25:21.186Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
+   "source": "TechCrunch AI",
+   "title": "Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang",
+   "url": "https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang/",
+   "date": "2026-11-14T21:41:22.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "The AI graveyard: a running list of projects and startups that didn&#8217;t make it",
+   "url": "https://techcrunch.com/2026/11/14/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "date": "2026-11-14T17:30:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Asian governments react to Nvidia CEO Jensen Huang’s exit",
+   "url": "https://techcrunch.com/2026/11/14/asian-governments-react-to-nvidia-ceo-jensen-huangs-exit/",
+   "date": "2026-11-14T16:34:15.000Z"
+  },
+  {
    "source": "Tom's Hardware",
-   "title": "U.S. Treasury Secretary questions whether Nvidia knowingly sold AI GPUs to shell companies, says company itself is responsible — ‘I think it is important that anyone at the company there be held accountable for that’",
+   "title": "Samsung's 1TB 990 SSD drops to 19 cents per GB amid the memory crisis — grab it for $40 off",
+   "url": "https://www.tomshardware.com/pc-components/samsungs-1tb-990-ssd-drops-to-19-cents-per-gb-amid-the-memory-crisis-grab-it-for-usd40-off",
+   "date": "2026-11-14T16:32:48.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "This week in Tom's Hardware Premium: November 14, 2026 — Mac Studio versus DGX Spark, AMD's MEXT cuts DRAM requirements in half, and the Huang saga reaches critical mass",
+   "url": "https://www.tomshardware.com/tech-industry/this-week-in-toms-hardware-premium-november-14-2026-mac-studio-versus-dgx-spark-amds-mext-cuts-dram-requirements-in-half-and-the-huang-saga-reaches-critical-mass",
+   "date": "2026-11-14T16:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "U.S. Treasury Secretary questions whether Nvidia knowingly sold AI GPUs to shell companies, says company itself is responsible",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/u-s-treasury-secretary-questions-whether-nvidia-knowingly-sold-ai-gpus-to-shell-companies-says-company-itself-is-responsible-i-think-it-is-important-that-anyone-at-the-company-there-be-held-accountable-for-that",
    "date": "2026-11-14T15:35:48.000Z"
   },
@@ -18,6 +48,12 @@
    "date": "2026-11-14T15:10:00.000Z"
   },
   {
+   "source": "Hacker News",
+   "title": "Show HN: DeepSeek V3 in ~200 lines of pure Jax",
+   "url": "https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax",
+   "date": "2026-11-14T15:04:15.000Z"
+  },
+  {
    "source": "The Verge AI",
    "title": "The OpenAI board member who fired Sam Altman says we still can&#8217;t trust AI CEOs",
    "url": "https://www.theverge.com/podcast/1032907/helen-toner-openai-cset-ai-safety-policy-interview",
@@ -25,7 +61,7 @@
   },
   {
    "source": "Tom's Hardware",
-   "title": "AMD's fastest gaming CPU and the Radeon RX 9070 just hit a massive $550 discount — 32GB DDR5 RAM and 1TB SSD round off $1,749.99 gaming rig",
+   "title": "AMD's fastest gaming CPU and the Radeon RX 9070 just hit a massive $550 discount",
    "url": "https://www.tomshardware.com/desktops/gaming-pcs/amds-fastest-gaming-cpu-and-the-radeon-rx-9070-just-hit-a-massive-usd550-discount-32gb-ddr5-ram-and-1tb-ssd-round-off-usd1-749-99-gaming-rig",
    "date": "2026-11-14T15:00:00.000Z"
   },
@@ -34,12 +70,6 @@
    "title": "Researchers allege DeepSeek, Kimi, and other Chinese AI models were trained using banned Nvidia Blackwell GPUs",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-allege-deepseek-kimi-and-other-chinese-ai-models-were-trained-on-export-controlled-nvidia-blackwell-chips-statistical-analysis-on-model-weights-reveals-high-correlation-to-nvidia-hardware",
    "date": "2026-11-14T14:50:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Serving GLM-5.3 at 607.8 tok/s across two Nvidia DGX stations with vLLM",
-   "url": "https://developer.nvidia.com/blog/when-one-gpu-isnt-enough-serving-glm-5-3-across-two-nvidia-dgx-stations-with-vllm/",
-   "date": "2026-11-14T14:09:25.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -64,12 +94,6 @@
    "title": "Nearly 20 years after launch, ancient AMD Radeon HD 2000 and 3000 GPUs finally get a Linux fix for corrupted video playback",
    "url": "https://www.tomshardware.com/software/linux/nearly-20-years-after-launch-ancient-radeon-hd-2000-and-3000-gpus-finally-get-a-linux-fix-for-corrupted-video-playback-ai-helps-squash-a-decades-old-uvd-bug",
    "date": "2026-11-14T11:00:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Nvidia allegedly engineered scarcity by funding AI startups to buy its GPUs",
-   "url": "https://www.techpowerup.com/354814/nvidia-allegedly-engineered-scarcity-by-funding-ai-startups-to-buy-its-gpus",
-   "date": "2026-11-14T02:52:59.000Z"
   },
   {
    "source": "The Verge AI",
@@ -138,12 +162,6 @@
    "date": "2026-11-13T15:58:00.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Jonathan Blow – If AI solved coding, why is my software still the same? [video]",
-   "url": "https://www.youtube.com/watch?v=IRK8h67ol7Q",
-   "date": "2026-11-13T15:08:44.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "What&#8217;s really at stake in the Jensen Huang saga",
    "url": "https://www.theverge.com/podcast/1032866/jensen-huang-nvidia-china-trump-vergecast",
@@ -184,18 +202,6 @@
    "title": "Let’s talk about Jensen Huang’s many affairs!",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1032339/lets-talk-about-the-nvidia-shitshow",
    "date": "2026-11-13T12:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Mass smuggling of up to 1.5 million Nvidia AI GPUs could be the underlying cause of Jensen Huang's departure, analysts claim",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/mass-smuggling-of-nvidia-ai-gpus-could-be-the-underlying-cause-of-jensen-huangs-departure-analysts-claim-more-than-1-5-gigawatts-of-banned-chips-tracked-to-china-despite-export-controls",
-   "date": "2026-11-13T11:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "How Shanghai fund manager Kang Wei introduced his wife Alice Huang to Jensen and built $7.5 billion Nvidia AI GPU smuggling operation",
-   "url": "https://www.tomshardware.com/tech-industry/how-shanghai-fund-manager-kang-wei-introduced-his-wife-alice-huang-to-jensen-and-built-usd7-5-billion-nvidia-ai-gpu-smuggling-operation-mistresss-husband-joked-she-was-the-ceos-personal-assistant",
-   "date": "2026-11-13T11:00:00.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -276,24 +282,6 @@
    "date": "2026-11-12T17:17:58.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "SoftBank’s billion-dollar loss may have put a cap on AI&#8217;s natural gas ambitions",
-   "url": "https://techcrunch.com/2026/11/12/softbanks-billion-dollar-loss-may-have-put-a-cap-on-ais-natural-gas-ambitions/",
-   "date": "2026-11-12T17:00:52.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Phota Labs uses AI to turn everyday photos into professional-looking shots",
-   "url": "https://techcrunch.com/2026/11/12/phota-labs-uses-ai-to-turn-everyday-photos-into-professional-looking-shots/",
-   "date": "2026-11-12T17:00:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Jensen Huang agrees to testify before Congress",
-   "url": "https://techcrunch.com/2026/11/12/jensen-huang-agrees-to-testify-before-congress/",
-   "date": "2026-11-12T16:36:37.000Z"
-  },
-  {
    "source": "Ars Technica",
    "title": "Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI",
    "url": "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/",
@@ -364,6 +352,18 @@
    "title": "Binance says hackers who stole billions in crypto spent months planning heist",
    "url": "https://arstechnica.com/information-technology/2026/11/binance-says-hackers-who-stole-billions-in-crypto-spent-months-planning-heist/",
    "date": "2026-11-04T16:06:03.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Securing the agentic enterprise with data lineage",
+   "url": "https://www.technologyreview.com/2026/11/04/1147596/securing-the-agentic-enterprise-with-data-lineage/",
+   "date": "2026-11-04T13:00:00.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "UEFI bootkit infected fully patched Windows machines. Is Microsoft to blame?",
+   "url": "https://arstechnica.com/security/2026/11/uefi-bootkit-infected-fully-patched-windows-machines-is-microsoft-to-blame/",
+   "date": "2026-11-03T16:03:13.000Z"
   }
  ]
 }
