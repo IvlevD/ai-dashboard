@@ -1,6 +1,6 @@
 {
- "asOf": "2026-11-13",
- "fetchedAt": "2026-11-14T06:24:33.409Z",
+ "asOf": "2026-11-14",
+ "fetchedAt": "2026-11-14T15:49:03.720Z",
  "status": "live",
  "source": "RAMList RAM Price Index (consumer DDR4/DDR5, new, US retail; 100 = Jun 1 2026)",
  "sourceUrl": "https://ramlist.com/ram-price-index",
@@ -1664,6 +1664,16 @@
    "ddr5_64": 1269.99,
    "ddr4_32": 229.99,
    "ddr4_64": 459.52
+  },
+  {
+   "date": "2026-11-14",
+   "index": 147.62,
+   "ddr5PerGB": 20.8743,
+   "ddr4PerGB": 7.36,
+   "ddr5_32": 635.99,
+   "ddr5_64": 1269.99,
+   "ddr4_32": 229.99,
+   "ddr4_64": 458.99
   }
  ]
 }
