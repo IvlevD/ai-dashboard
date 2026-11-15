@@ -1,10 +1,52 @@
 {
- "asOf": "2026-11-15T01:18:36.000Z",
- "fetchedAt": "2026-11-15T06:34:08.909Z",
+ "asOf": "2026-11-15T15:09:50.000Z",
+ "fetchedAt": "2026-11-15T16:22:56.315Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "Tom's Hardware",
+   "title": "Judge denies motion to dismiss DRAM price-fixing lawsuit against Micron, Samsung, and SK hynix, finds evidence of DRAM collusion plausible after 500% price surge",
+   "url": "https://www.tomshardware.com/tech-industry/big-tech/judge-denies-motion-to-dismiss-dram-price-fixing-lawsuit-against-micron-samsung-and-sk-hynix-says-chipmakers-acted-like-hawks-flying-in-formation-finds-evidence-of-dram-collusion-plausible-after-500-percent-price-surge",
+   "date": "2026-11-15T15:09:50.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "All AI-generated code should be Open Source",
+   "url": "https://jakub.jankiewicz.org/blog/ai-code-open-source/",
+   "date": "2026-11-15T14:46:58.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Nvidia board director cashed out $1 billion in stock before Jensen Huang scandal",
+   "url": "https://www.tomshardware.com/tech-industry/nvidia-board-director-cashed-out-usd1-billion-in-stock-before-jensen-huang-scandal-mark-stevens-sold-4-2-million-shares-without-a-trading-plan",
+   "date": "2026-11-15T14:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Intel reclaims overall CPU market share for the first time since 2025",
+   "url": "https://www.tomshardware.com/pc-components/cpus/intel-reclaims-overall-cpu-market-share-for-the-first-time-since-2025-massive-desktop-gains-offset-amds-record-server-and-mobile-growth",
+   "date": "2026-11-15T13:30:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "An overview of Jensen Huang’s messy days",
+   "url": "https://www.theverge.com/column/1033943/jensen-huang-nvidia-china-spying-scandal-resignation",
+   "date": "2026-11-15T13:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Elon Musk signs petition to reinstate Jensen Huang as Nvidia CEO",
+   "url": "https://www.tomshardware.com/tech-industry/elon-musk-signs-petition-to-reinstate-jensen-huang-as-nvidia-ceo-over-130-000-sign-online-petition-but-not-all-nvidians-support-jensens-return",
+   "date": "2026-11-15T12:00:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Lutnick Pushed to Weaken Chip Rules That Overlap with His Family Business",
+   "url": "https://www.nytimes.com/2026/11/15/us/politics/lutnick-pushed-to-weaken-chip-rules-that-overlap-with-his-family-business.html",
+   "date": "2026-11-15T11:40:51.000Z"
+  },
   {
    "source": "Hacker News",
    "title": "Court denies motion to dismiss DRAM price fixing case",
@@ -16,12 +58,6 @@
    "title": "Where was Nvidia&#8217;s security team?",
    "url": "https://techcrunch.com/2026/11/14/where-was-nvidias-security-team/",
    "date": "2026-11-15T00:08:07.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Nvidia deliberately kept GPU prices high through circular financing deals",
-   "url": "https://www.techspot.com/news/114558-nvidia-deliberately-kept-gpu-prices-high-through-circular.html",
-   "date": "2026-11-14T22:26:30.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -43,15 +79,9 @@
   },
   {
    "source": "Tom's Hardware",
-   "title": "Samsung's 1TB 990 SSD drops to 19 cents per GB amid the memory crisis — grab it for $40 off",
+   "title": "Samsung's 1TB 990 SSD drops to 19 cents per GB amid the memory crisis",
    "url": "https://www.tomshardware.com/pc-components/samsungs-1tb-990-ssd-drops-to-19-cents-per-gb-amid-the-memory-crisis-grab-it-for-usd40-off",
    "date": "2026-11-14T16:32:48.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "This week in Tom's Hardware Premium: November 14, 2026 — Mac Studio versus DGX Spark, AMD's MEXT cuts DRAM requirements in half, and the Huang saga reaches critical mass",
-   "url": "https://www.tomshardware.com/tech-industry/this-week-in-toms-hardware-premium-november-14-2026-mac-studio-versus-dgx-spark-amds-mext-cuts-dram-requirements-in-half-and-the-huang-saga-reaches-critical-mass",
-   "date": "2026-11-14T16:00:00.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -64,12 +94,6 @@
    "title": "Malaysia plans new law using data center power consumption to catch AI GPU smugglers",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/malaysia-plans-new-law-using-data-center-power-consumption-to-catch-ai-gpu-smugglers-but-real-world-tdp-variance-and-lack-of-physical-audits-could-undermine-it-new-law-also-forces-operators-to-pay-for-unused-electricity-capacity",
    "date": "2026-11-14T15:10:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Show HN: DeepSeek V3 in ~200 lines of pure Jax",
-   "url": "https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax",
-   "date": "2026-11-14T15:04:15.000Z"
   },
   {
    "source": "The Verge AI",
@@ -90,28 +114,10 @@
    "date": "2026-11-14T14:50:00.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Lawyer’s eight-V100 AI server moves DeepSeek from 2-bit to near-NVFP4 precision",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/lawyer-upgrades-eight-v100-private-ai-server-to-run-80-percent-of-deepseek-v4-1-flash-at-4-bit-nvfp4-precision-adds-1tb-of-ram-an-nvidia-rtx-3090-and-fixes-crashes-caused-by-a-bad-psu",
-   "date": "2026-11-14T12:50:00.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "Jensen Huang and the decline of the visionary showman founder CEO",
    "url": "https://www.theverge.com/tech/1033781/nvidia-jensen-huang-last-visionary-showman-founder-ceo",
    "date": "2026-11-14T12:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Commemorative plaque at Denny’s booth where Nvidia was born has been removed in wake of Jensen Huang scandals",
-   "url": "https://www.tomshardware.com/tech-industry/commemorative-plaque-at-dennys-booth-where-nvidia-was-born-has-been-removed-sign-removed-in-wake-of-jensens-scandals-marked-the-booth-that-launched-a-usd1-trillion-company",
-   "date": "2026-11-14T12:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Nearly 20 years after launch, ancient AMD Radeon HD 2000 and 3000 GPUs finally get a Linux fix for corrupted video playback",
-   "url": "https://www.tomshardware.com/software/linux/nearly-20-years-after-launch-ancient-radeon-hd-2000-and-3000-gpus-finally-get-a-linux-fix-for-corrupted-video-playback-ai-helps-squash-a-decades-old-uvd-bug",
-   "date": "2026-11-14T11:00:00.000Z"
   },
   {
    "source": "The Verge AI",
@@ -124,12 +130,6 @@
    "title": "Jensen Huang’s departure blasts big hole in AI startup funding, VCs and founders say",
    "url": "https://techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say/",
    "date": "2026-11-13T22:43:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Nvidia board reportedly approached Arm CEO Rene Haas during replacement search",
-   "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-board-reportedly-approached-arm-ceo-rene-haas-during-replacement-search-jensen-huangs-transgressions-leave-nvidia-scrambling-to-fill-a-massive-void",
-   "date": "2026-11-13T21:00:00.000Z"
   },
   {
    "source": "The Verge AI",
@@ -150,22 +150,10 @@
    "date": "2026-11-13T18:40:30.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Unannounced Intel Core Ultra 7 260K CPU surfaces in Newegg prebuilt gaming PCs",
-   "url": "https://www.tomshardware.com/pc-components/cpus/unannounced-intel-core-ultra-7-260k-cpu-surfaces-in-newegg-prebuilt-gaming-pcs-intel-doesnt-have-official-specs-list-available-for-exclusive-arrow-lake-chip",
-   "date": "2026-11-13T16:30:00.000Z"
-  },
-  {
    "source": "Ars Technica",
    "title": "Windows 0-day dropped by disgruntled researcher hands hackers System rights",
    "url": "https://arstechnica.com/security/2026/11/windows-0-day-dropped-by-disgruntled-researcher-hands-hackers-system-rights/",
    "date": "2026-11-13T16:26:32.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Malaysia and Singapore step up Nvidia AI chip probes amidst Jensen Huang controversy",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/malaysia-and-singapore-step-up-nvidia-ai-chip-probes-as-charges-brought-against-chinese-national-over-917-smuggled-servers-firm-at-center-of-jensen-huang-controversy-announces-inventory-audit-to-account-for-all-restricted-gpus",
-   "date": "2026-11-13T16:15:28.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -198,12 +186,6 @@
    "date": "2026-11-13T14:00:00.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "‘Broken and shattered’ Nvidia CEO Jensen Huang surrendered during resignation meeting, report claims",
-   "url": "https://www.tomshardware.com/tech-industry/broken-and-shattered-nvidia-ceo-jensen-huang-surrendered-during-resignation-meeting-report-claims-thousands-of-employees-rally-calling-for-reinstatement-on-internal-forum",
-   "date": "2026-11-13T13:16:16.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Israel&#8217;s VCs see opportunity for challengers in Nvidia&#8217;s turmoil",
    "url": "https://techcrunch.com/2026/11/13/israels-vcs-see-opportunity-for-challengers-in-nvidias-turmoil/",
@@ -223,9 +205,9 @@
   },
   {
    "source": "Hacker News",
-   "title": "Memory Safety Bugs in Rust Standard Library",
-   "url": "https://forge-blog.github.io/posts/rust-std-memory-safety/",
-   "date": "2026-11-13T05:22:08.000Z"
+   "title": "What thousands of conversations look like inside a language model",
+   "url": "https://operator0x.com/field-notes/qwen-conversation-state-space/",
+   "date": "2026-11-13T10:26:01.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -286,12 +268,6 @@
    "title": "Jensen Huang’s exit puts Nvidia’s support for open source in question",
    "url": "https://techcrunch.com/2026/11/12/jensen-huangs-exit-puts-nvidias-support-for-open-source-in-question/",
    "date": "2026-11-12T18:39:23.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Oh, Palantir is ‘progressive’ now, is it?",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1032126/alex-baby-you-were-recorded-on-video",
-   "date": "2026-11-12T18:06:54.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -364,6 +340,30 @@
    "title": "Texas was the new epicenter of the AI data center buildout. That might be kaput.",
    "url": "https://www.technologyreview.com/2026/11/04/1148043/texas-was-the-new-epicenter-of-the-ai-data-center-buildout-that-might-be-kaput/",
    "date": "2026-11-04T18:50:55.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Binance says hackers who stole billions in crypto spent months planning heist",
+   "url": "https://arstechnica.com/information-technology/2026/11/binance-says-hackers-who-stole-billions-in-crypto-spent-months-planning-heist/",
+   "date": "2026-11-04T16:06:03.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Securing the agentic enterprise with data lineage",
+   "url": "https://www.technologyreview.com/2026/11/04/1147596/securing-the-agentic-enterprise-with-data-lineage/",
+   "date": "2026-11-04T13:00:00.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "UEFI bootkit infected fully patched Windows machines. Is Microsoft to blame?",
+   "url": "https://arstechnica.com/security/2026/11/uefi-bootkit-infected-fully-patched-windows-machines-is-microsoft-to-blame/",
+   "date": "2026-11-03T16:03:13.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "How “reverse game theory” could keep AI agents in check",
+   "url": "https://www.technologyreview.com/2026/11/03/1147934/reverse-game-theory-mechanism-design-ai-alignment/",
+   "date": "2026-11-03T10:43:41.000Z"
   }
  ]
 }
