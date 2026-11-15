@@ -1,10 +1,28 @@
 {
- "asOf": "2026-11-14T21:41:22.000Z",
- "fetchedAt": "2026-11-14T22:25:21.186Z",
+ "asOf": "2026-11-15T01:18:36.000Z",
+ "fetchedAt": "2026-11-15T06:34:08.909Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "Hacker News",
+   "title": "Court denies motion to dismiss DRAM price fixing case",
+   "url": "https://litnews.ai/articles/garciaguirre-samsung-sk-hynix-micron-dram-conspiracy-suit-survives-dismissal",
+   "date": "2026-11-15T01:18:36.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Where was Nvidia&#8217;s security team?",
+   "url": "https://techcrunch.com/2026/11/14/where-was-nvidias-security-team/",
+   "date": "2026-11-15T00:08:07.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Nvidia deliberately kept GPU prices high through circular financing deals",
+   "url": "https://www.techspot.com/news/114558-nvidia-deliberately-kept-gpu-prices-high-through-circular.html",
+   "date": "2026-11-14T22:26:30.000Z"
+  },
   {
    "source": "TechCrunch AI",
    "title": "Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang",
@@ -204,6 +222,12 @@
    "date": "2026-11-13T12:00:00.000Z"
   },
   {
+   "source": "Hacker News",
+   "title": "Memory Safety Bugs in Rust Standard Library",
+   "url": "https://forge-blog.github.io/posts/rust-std-memory-safety/",
+   "date": "2026-11-13T05:22:08.000Z"
+  },
+  {
    "source": "TechCrunch AI",
    "title": "Democrats launch Nvidia investigation, write scathing letter on Huang&#8217;s &#8216;scheme&#8217; with Trump",
    "url": "https://techcrunch.com/2026/11/12/democrats-launch-nvidia-investigation-write-scathing-letter-on-huangs-scheme-with-trump/",
@@ -276,12 +300,6 @@
    "date": "2026-11-12T17:36:40.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "United Airlines blocks AI agents from booking flights, citing cybersecurity risks",
-   "url": "https://techcrunch.com/2026/11/12/united-airlines-blocks-ai-agents-from-booking-flights-citing-cybersecurity-risks/",
-   "date": "2026-11-12T17:17:58.000Z"
-  },
-  {
    "source": "Ars Technica",
    "title": "Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI",
    "url": "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/",
@@ -346,24 +364,6 @@
    "title": "Texas was the new epicenter of the AI data center buildout. That might be kaput.",
    "url": "https://www.technologyreview.com/2026/11/04/1148043/texas-was-the-new-epicenter-of-the-ai-data-center-buildout-that-might-be-kaput/",
    "date": "2026-11-04T18:50:55.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Binance says hackers who stole billions in crypto spent months planning heist",
-   "url": "https://arstechnica.com/information-technology/2026/11/binance-says-hackers-who-stole-billions-in-crypto-spent-months-planning-heist/",
-   "date": "2026-11-04T16:06:03.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Securing the agentic enterprise with data lineage",
-   "url": "https://www.technologyreview.com/2026/11/04/1147596/securing-the-agentic-enterprise-with-data-lineage/",
-   "date": "2026-11-04T13:00:00.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "UEFI bootkit infected fully patched Windows machines. Is Microsoft to blame?",
-   "url": "https://arstechnica.com/security/2026/11/uefi-bootkit-infected-fully-patched-windows-machines-is-microsoft-to-blame/",
-   "date": "2026-11-03T16:03:13.000Z"
   }
  ]
 }
