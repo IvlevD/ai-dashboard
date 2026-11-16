@@ -1,21 +1,39 @@
 {
- "asOf": "2026-11-15T21:56:35.000Z",
- "fetchedAt": "2026-11-15T22:49:41.581Z",
+ "asOf": "2026-11-16T01:30:00.000Z",
+ "fetchedAt": "2026-11-16T06:30:59.595Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
    "source": "TechCrunch AI",
-   "title": "Is bad news for Jensen Huang also bad news for the AI industry?",
-   "url": "https://techcrunch.com/2026/11/15/is-bad-news-for-jensen-huang-also-bad-news-for-the-ai-industry/",
-   "date": "2026-11-15T21:56:35.000Z"
+   "title": "Apple launches new app to study how people use AI for health",
+   "url": "https://techcrunch.com/2026/11/15/apple-launches-new-app-to-study-how-people-use-ai-for-health/",
+   "date": "2026-11-16T01:30:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Apple’s new study looks to improve the effectiveness of AI health tools",
+   "url": "https://www.theverge.com/tech/1033355/apples-new-study-looks-to-improve-the-effectiveness-of-ai-health-tools",
+   "date": "2026-11-16T01:26:56.000Z"
   },
   {
    "source": "Hacker News",
-   "title": "Your Agent Will Pick the Hackable One",
-   "url": "https://geoffstearns.com/blog/your-agent-will-pick-the-hackable-one/",
-   "date": "2026-11-15T21:10:39.000Z"
+   "title": "What's Next for Nvidia?",
+   "url": "https://steveblank.com/2026/11/15/whats-next-for-nvidia/",
+   "date": "2026-11-15T23:55:55.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Indian chip startup Bharat Semi lands $24M seed round as it eyes global AI sensor market",
+   "url": "https://techcrunch.com/2026/11/15/indian-chip-startup-bharat-semi-lands-24m-seed-round-as-it-eyes-global-ai-sensor-market/",
+   "date": "2026-11-15T23:30:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Is bad news for Jensen Huang also bad news for the AI industry?",
+   "url": "https://techcrunch.com/2026/11/15/is-bad-news-for-jensen-huang-also-bad-news-for-the-ai-industry/",
+   "date": "2026-11-15T21:56:35.000Z"
   },
   {
    "source": "The Verge AI",
@@ -54,12 +72,6 @@
    "date": "2026-11-15T15:09:50.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "All AI-generated code should be Open Source",
-   "url": "https://jakub.jankiewicz.org/blog/ai-code-open-source/",
-   "date": "2026-11-15T14:46:58.000Z"
-  },
-  {
    "source": "Tom's Hardware",
    "title": "Nvidia board director cashed out $1 billion in stock before Jensen Huang scandal",
    "url": "https://www.tomshardware.com/tech-industry/nvidia-board-director-cashed-out-usd1-billion-in-stock-before-jensen-huang-scandal-mark-stevens-sold-4-2-million-shares-without-a-trading-plan",
@@ -82,12 +94,6 @@
    "title": "Elon Musk signs petition to reinstate Jensen Huang as Nvidia CEO",
    "url": "https://www.tomshardware.com/tech-industry/elon-musk-signs-petition-to-reinstate-jensen-huang-as-nvidia-ceo-over-130-000-sign-online-petition-but-not-all-nvidians-support-jensens-return",
    "date": "2026-11-15T12:00:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Lutnick Pushed to Weaken Chip Rules That Overlap with His Family Business",
-   "url": "https://www.nytimes.com/2026/11/15/us/politics/lutnick-pushed-to-weaken-chip-rules-that-overlap-with-his-family-business.html",
-   "date": "2026-11-15T11:40:51.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -222,18 +228,6 @@
    "date": "2026-11-13T12:28:23.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "Let’s talk about Jensen Huang’s many affairs!",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1032339/lets-talk-about-the-nvidia-shitshow",
-   "date": "2026-11-13T12:00:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "What thousands of conversations look like inside a language model",
-   "url": "https://operator0x.com/field-notes/qwen-conversation-state-space/",
-   "date": "2026-11-13T10:26:01.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Democrats launch Nvidia investigation, write scathing letter on Huang&#8217;s &#8216;scheme&#8217; with Trump",
    "url": "https://techcrunch.com/2026/11/12/democrats-launch-nvidia-investigation-write-scathing-letter-on-huangs-scheme-with-trump/",
@@ -262,18 +256,6 @@
    "title": "Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility",
    "url": "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/",
    "date": "2026-11-12T20:16:24.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Google&#8217;s latest Search upgrade promises better answers to your most complicated questions",
-   "url": "https://techcrunch.com/2026/11/12/googles-latest-search-upgrade-promises-better-answers-to-your-most-complicated-questions/",
-   "date": "2026-11-12T19:27:45.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Nectar launches an AI agent to automate creator discovery and outreach for brands",
-   "url": "https://techcrunch.com/2026/11/12/nectar-launches-an-ai-agent-to-automate-creator-discovery-and-outreach-for-brands/",
-   "date": "2026-11-12T19:11:00.000Z"
   },
   {
    "source": "Ars Technica",
@@ -364,6 +346,24 @@
    "title": "How “reverse game theory” could keep AI agents in check",
    "url": "https://www.technologyreview.com/2026/11/03/1147934/reverse-game-theory-mechanism-design-ai-alignment/",
    "date": "2026-11-03T10:43:41.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Here’s who is falling in line for Trump’s “Super Intelligence” loyalty test",
+   "url": "https://www.technologyreview.com/2026/11/02/1147932/heres-who-is-falling-in-line-for-trumps-super-intelligence-loyalty-test/",
+   "date": "2026-11-03T04:18:47.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Raising the quality of insights in agentic analytics",
+   "url": "https://www.technologyreview.com/2026/11/02/1147660/raising-the-quality-of-insights-in-agentic-analytics/",
+   "date": "2026-11-02T17:00:00.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Anthropic VS code extension on Cursor backdoored for nearly 12 hours",
+   "url": "https://arstechnica.com/security/2026/10/anthropic-vs-code-extension-on-cursor-backdoored-for-nearly-12-hours/",
+   "date": "2026-10-30T21:09:54.000Z"
   }
  ]
 }
