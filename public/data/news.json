@@ -1,21 +1,87 @@
 {
- "asOf": "2026-11-17T02:23:34.000Z",
- "fetchedAt": "2026-11-17T03:54:43.962Z",
+ "asOf": "2026-11-17T15:50:51.000Z",
+ "fetchedAt": "2026-11-17T16:00:32.776Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
-   "source": "Hacker News",
-   "title": "The most expensive bargaining chip in history",
-   "url": "https://unrelatedfindings.com/essays/the-most-expensive-bargaining-chip-in-history/",
-   "date": "2026-11-17T02:23:34.000Z"
+   "source": "Tom's Hardware",
+   "title": "Former Nvidia CEO Jensen Huang will appear before a House Foreign Affairs panel amid concerns over his affair with a suspected Chinese spy",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/former-nvidia-ceo-jensen-huang-will-appear-before-a-house-foreign-affairs-panel-amid-concerns-over-his-affair-with-a-suspected-chinese-spy-will-testify-behind-closed-doors-december-1-nvidia-lawyer-will-also-appear",
+   "date": "2026-11-17T15:50:51.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Show HN: A free interactive course on AI agent governance",
-   "url": "https://studio.sinapsdata.com.br",
-   "date": "2026-11-17T02:12:13.000Z"
+   "source": "TechCrunch AI",
+   "title": "Voyage Labs raises $12 million for a specialized AI travel assistant",
+   "url": "https://techcrunch.com/2026/11/17/voyage-labs-raises-12-million-for-a-specialized-ai-travel-assistant/",
+   "date": "2026-11-17T15:00:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Isomorphic Labs raises $5B as it looks to take drug candidates to clinical trials",
+   "url": "https://techcrunch.com/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials/",
+   "date": "2026-11-17T14:50:58.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Research Reports",
+   "url": "https://www.technologyreview.com/2026/11/17/1148203/research-reports/",
+   "date": "2026-11-17T14:39:46.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "AMD attacks Nvidia's FP64 emulation at SC26, touts native double-precision on Instinct MI430X — says Ozaki schemes fit less than 10% of HPC workloads and triple memory use and emulated FP64 is a poor fit for many HPC workloads",
+   "url": "https://www.tomshardware.com/pc-components/gpus/amd-attacks-nvidias-fp64-emulation-at-sc26-touts-native-double-precision-on-instinct-mi430x-says-ozaki-schemes-fit-less-than-10-percent-of-hpc-workloads-and-triple-memory-use-and-emulated-fp64-is-a-poor-fit-for-many-hpc-workloads",
+   "date": "2026-11-17T14:30:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Science Corporation&#8217;s brain tech is worth $3.5 billion after new funding",
+   "url": "https://techcrunch.com/2026/11/17/science-corporations-brain-tech-is-worth-3-5-billion-after-new-funding/",
+   "date": "2026-11-17T14:26:46.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Nvidia&#8217;s first big move after Jensen Huang&#8217;s exit targets national security",
+   "url": "https://techcrunch.com/2026/11/17/nvidias-first-big-move-after-jensen-huangs-exit-targets-national-security/",
+   "date": "2026-11-17T14:05:30.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Grok Bot took unapproved actions, ignored orders to stop, and then denied it",
+   "url": "https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/",
+   "date": "2026-11-17T14:00:29.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Spotify&#8217;s new tool aims to stop deepfakes from being attributed to real artists",
+   "url": "https://techcrunch.com/2026/11/17/spotifys-new-tool-aims-to-stop-deepfakes-from-being-attributed-to-real-artists/",
+   "date": "2026-11-17T14:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Nvidia warns customers of new US rule that could expose them to lawsuits for serving Chinese clients",
+   "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-warns-customers-of-new-us-rule-that-could-expose-them-to-lawsuits-for-serving-chinese-clients-commerce-department-releases-interim-regulations-preventing-foreign-actors-from-using-advanced-compute-based-on-american-tech",
+   "date": "2026-11-17T14:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Phison Pascari X201P 15.36TB SSD Review: Fast PCIe 5.0 write performance for AI and ingest servers",
+   "url": "https://www.tomshardware.com/pc-components/ssds/phison-pascari-x201p-15-36tb-ssd-review",
+   "date": "2026-11-17T13:13:48.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Samsung, SK hynix, and Micron form unlikely alliance to standardize robot charging as chipmakers push toward unmanned fabs",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/samsung-sk-hynix-and-micron-form-unlikely-alliance-to-standardize-robot-charging-as-chipmakers-push-toward-unmanned-chip-fabs-standard-specs-would-allow-manufacturer-agnostic-charging-equipment",
+   "date": "2026-11-17T11:30:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Nvidia board establishes National Security and Export Control Oversight Committee in wake of Jensen Huang scandal",
+   "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-board-establishes-national-security-and-export-control-oversight-committee-in-wake-of-jensen-huang-scandal-group-to-work-with-independent-law-national-security-and-trade-compliance-experts",
+   "date": "2026-11-17T11:21:39.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -168,12 +234,6 @@
    "date": "2026-11-16T17:00:00.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Intel bets on Classiq acquisition to turn Quantum efforts into commercially viable business",
-   "url": "https://www.tomshardware.com/tech-industry/quantum-computing/intel-bets-on-classiq-acquisition-to-turn-quantum-efforts-into-commercially-viable-business-deal-positions-company-as-leading-vendor-of-qubit-chips-acquisition-to-close-by-the-first-half-of-2027",
-   "date": "2026-11-16T16:30:00.000Z"
-  },
-  {
    "source": "MIT Tech Review AI",
    "title": "Building trustworthy AI by fencing it in, not predicting it",
    "url": "https://www.technologyreview.com/2026/11/16/1148565/building-trustworthy-ai-by-fencing-it-in-not-predicting-it/",
@@ -190,18 +250,6 @@
    "title": "US tightens AI chip export controls to deter Chinese companies from accessing compute remotely",
    "url": "https://techcrunch.com/2026/11/16/us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-compute-remotely/",
    "date": "2026-11-16T15:02:34.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Anthropic says Claude Mythos Preview cut AMD MI355X onboarding from up to 12 months to around three days",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-says-claude-mythos-slashed-software-work-to-onboard-amd-gpus-from-up-to-12-months-to-around-three-days-writing-almost-100-percent-of-kernels-autonomously-chips-away-at-nvidias-cuda-moat",
-   "date": "2026-11-16T15:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Overlocker uses vibecoded BIOS modification to target Intel's non-K overclocking restrictions",
-   "url": "https://www.tomshardware.com/pc-components/cpus/overlocker-uses-vibecoded-bios-modification-to-target-intels-non-k-overclocking-restrictions-attempts-to-revive-asrocks-discontinued-skyoc-technology",
-   "date": "2026-11-16T14:54:10.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -228,40 +276,10 @@
    "date": "2026-11-16T13:00:00.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Jailbroken PS4 runs 9-billion-parameter AI model at up to 43 tokens per second",
-   "url": "https://www.tomshardware.com/video-games/playstation/jailbroken-ps4-runs-9-billion-parameter-ai-model-at-up-to-43-tokens-per-second-open-source-garlic-llm-bypasses-drivers-to-talk-directly-to-the-2013-era-gpu",
-   "date": "2026-11-16T13:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Intel sued by shareholders for misleading investors after stock plunges 29%",
-   "url": "https://www.tomshardware.com/pc-components/cpus/intel-sued-by-shareholders-for-misleading-investors-after-stock-plunges-29-percent-class-action-claims-the-company-downplayed-the-severity-of-pc-market-headwinds",
-   "date": "2026-11-16T12:50:08.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Jensen Huang could be plotting return as Nvidia CEO, report claims",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/jensen-huang-could-be-plotting-return-as-nvidia-ceo-report-claims-allies-have-formed-a-war-room-to-drive-reinstatement-days-after-resignation-scandal",
-   "date": "2026-11-16T12:37:39.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Freshworks alums raise $53M to take on Salesforce, HubSpot with AI-native CRM",
    "url": "https://techcrunch.com/2026/11/16/freshworks-alums-raise-53m-to-take-on-salesforce-hubspot-with-ai-native-crm/",
    "date": "2026-11-16T12:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Grab a DDR5 gaming PC with a 10GB GPU for only $949",
-   "url": "https://www.tomshardware.com/desktops/gaming-pcs/grab-a-ddr5-gaming-pc-with-a-10gb-gpu-for-only-usd949-ibuypowers-slate-gaming-rig-features-an-intel-b570-graphics-card-and-16gb-of-ram",
-   "date": "2026-11-16T11:15:25.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Nvidia amassed $530 billion in financial guarantees to corner the AI market",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-amassed-usd530-billion-in-financial-guarantees-to-corner-the-ai-market-supply-commitments-rose-by-nearly-a-quarter-of-a-trillion-dollars-in-a-single-quarter",
-   "date": "2026-11-16T11:00:00.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -274,36 +292,6 @@
    "title": "Indian chip startup Bharat Semi lands $24M seed round as it eyes global AI sensor market",
    "url": "https://techcrunch.com/2026/11/15/indian-chip-startup-bharat-semi-lands-24m-seed-round-as-it-eyes-global-ai-sensor-market/",
    "date": "2026-11-15T23:30:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Is bad news for Jensen Huang also bad news for the AI industry?",
-   "url": "https://techcrunch.com/2026/11/15/is-bad-news-for-jensen-huang-also-bad-news-for-the-ai-industry/",
-   "date": "2026-11-15T21:56:35.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "&#8216;SNL&#8217; gathers all the tech tycoons for a lesson in dating and spycraft",
-   "url": "https://techcrunch.com/2026/11/15/snl-gathers-all-the-tech-tycoons-for-a-lesson-in-dating-and-spycraft/",
-   "date": "2026-11-15T20:20:57.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Where was Nvidia&#8217;s security team?",
-   "url": "https://techcrunch.com/2026/11/14/where-was-nvidias-security-team/",
-   "date": "2026-11-15T00:08:07.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang",
-   "url": "https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang/",
-   "date": "2026-11-14T21:41:22.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "The AI graveyard: a running list of projects and startups that didn&#8217;t make it",
-   "url": "https://techcrunch.com/2026/11/14/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-   "date": "2026-11-14T17:30:00.000Z"
   },
   {
    "source": "Ars Technica",
@@ -364,6 +352,18 @@
    "title": "Meet *sshole, the vulnerability that lets hackers SSH into Linux devices",
    "url": "https://arstechnica.com/security/2026/11/vulnerability-allows-attackers-to-log-into-some-linux-devices-sans-password/",
    "date": "2026-11-05T23:09:36.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Hackers exploited iOS and Android flaws to infect phones",
+   "url": "https://arstechnica.com/security/2026/11/hackers-exploited-ios-and-android-flaws-to-infect-phones/",
+   "date": "2026-11-04T22:26:49.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "VMware releases vSphere Express for virtualization on up to 128 cores",
+   "url": "https://arstechnica.com/information-technology/2026/11/vmware-releases-vsphere-express-for-virtualization-on-up-to-128-cores/",
+   "date": "2026-11-04T21:38:49.000Z"
   }
  ]
 }
