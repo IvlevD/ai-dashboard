@@ -1,10 +1,82 @@
 {
- "asOf": "2026-11-18T00:17:58.000Z",
- "fetchedAt": "2026-11-18T00:58:00.844Z",
+ "asOf": "2026-11-18T11:30:00.000Z",
+ "fetchedAt": "2026-11-18T11:43:21.047Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "TechCrunch AI",
+   "title": "India’s Humyn Labs raises $47M to feed U.S. robotics companies the data they need",
+   "url": "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/",
+   "date": "2026-11-18T11:30:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Suno now lets you make AI videos for your AI music",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1036415/suno-visuals-ai-generated-video-images-feature",
+   "date": "2026-11-18T11:16:53.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "China threatens 'countermeasures' in the face of new AI GPU rental and export restrictions — Beijing threatens retaliation ahead of Thursday's Xi Jinping meeting, Sino-American trade war may be renewed for a new season",
+   "url": "https://www.tomshardware.com/pc-components/gpus/china-threatens-countermeasures-on-the-face-of-new-ai-gpu-rental-and-export-restrictions-beijing-threatens-retaliation-ahead-of-thursdays-xi-jinping-meeting-sino-american-trade-war-may-be-renewed-for-a-new-season",
+   "date": "2026-11-18T11:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "The Downfall of Jensen Huang — a timeline of allegations and scandals that brought down the king of AI infrastructure",
+   "url": "https://www.tomshardware.com/tech-industry/the-downfall-of-jensen-huang-a-timeline-of-allegations-and-scandals-that-brought-down-the-king-of-ai-infrastructure",
+   "date": "2026-11-18T10:30:00.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "This smell startup says its AI nose is as good as a human’s",
+   "url": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/",
+   "date": "2026-11-18T10:20:30.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "$3.26 million in SpaceX AI data center revenue will be pumped back into the City of Memphis",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/usd3-26-million-in-spacex-ai-data-center-revenue-will-be-pumped-back-into-the-city-of-memphis-up-to-usd25-000-on-offer-to-low-income-residents-for-repairs-and-home-improvements",
+   "date": "2026-11-18T10:00:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Energy-Based Reasoners: 385x more efficient inference",
+   "url": "https://energy-based-reasoners.github.io/",
+   "date": "2026-11-18T09:29:32.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "AI is killing All About Berlin",
+   "url": "https://nicolasbouliane.com/blog/death-by-ai",
+   "date": "2026-11-18T06:47:26.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Why is Gemini 4 Carbon taking so long?",
+   "url": "https://kernel.dev/blog/why-is-gemini-4-carbon-taking-so-long/",
+   "date": "2026-11-18T04:14:04.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Claude was trained on protein sequences at scale",
+   "url": "http://xinmingtu.cn/blog/2026/claude-opus-5-5-protein-sequences/",
+   "date": "2026-11-18T03:47:43.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Nvidia’s startup stakes ballooned to $65B, but Huang’s exit puts future deals in doubt",
+   "url": "https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/",
+   "date": "2026-11-18T01:44:21.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Cerebras Disaggregated Inference",
+   "url": "https://www.cerebras.ai/blog/cerebras-launches-disaggregated-inference",
+   "date": "2026-11-18T00:56:23.000Z"
+  },
   {
    "source": "Hacker News",
    "title": "Google's AI answers reducing search traffic by 40%",
@@ -104,7 +176,7 @@
   {
    "source": "Hacker News",
    "title": "Launch HN: StarSling (YC P25) – Self-improving CI for agent-volume repos",
-   "url": "https://starsling.dev",
+   "url": "https://news.ycombinator.com/item?id=50536468",
    "date": "2026-11-17T19:01:43.000Z"
   },
   {
@@ -118,12 +190,6 @@
    "title": "Google to keep Gemini chats for 2 months, up from 72 hours, even with history off",
    "url": "https://techcrunch.com/2026/11/17/google-to-keep-gemini-chats-for-two-months-up-from-72-hours-even-with-history-off/",
    "date": "2026-11-17T18:48:23.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Not Everything Needs an LLM",
-   "url": "https://newsletter.posthog.com/p/decision-models",
-   "date": "2026-11-17T18:16:18.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -234,18 +300,6 @@
    "date": "2026-11-17T14:30:00.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "Science Corporation&#8217;s brain tech is worth $3.5 billion after new funding",
-   "url": "https://techcrunch.com/2026/11/17/science-corporations-brain-tech-is-worth-3-5-billion-after-new-funding/",
-   "date": "2026-11-17T14:26:46.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Nvidia&#8217;s first big move after Jensen Huang&#8217;s exit targets national security",
-   "url": "https://techcrunch.com/2026/11/17/nvidias-first-big-move-after-jensen-huangs-exit-targets-national-security/",
-   "date": "2026-11-17T14:05:30.000Z"
-  },
-  {
    "source": "Ars Technica",
    "title": "Grok Bot took unapproved actions, ignored orders to stop, and then denied it",
    "url": "https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/",
@@ -300,12 +354,6 @@
    "date": "2026-11-16T20:37:47.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "Big Nuclear isn’t worried about the Democrats stopping data centers",
-   "url": "https://www.theverge.com/science/1034694/nuclear-energy-constellation-earnings-data-centers-democrats",
-   "date": "2026-11-16T20:29:37.000Z"
-  },
-  {
    "source": "MIT Tech Review AI",
    "title": "The open-source movement wants Jensen Huang back",
    "url": "https://www.technologyreview.com/2026/11/16/1148624/the-open-source-movement-wants-jensen-huang-back/",
@@ -316,54 +364,6 @@
    "title": "Building trustworthy AI by fencing it in, not predicting it",
    "url": "https://www.technologyreview.com/2026/11/16/1148565/building-trustworthy-ai-by-fencing-it-in-not-predicting-it/",
    "date": "2026-11-16T16:04:28.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Building AI that can work across the enterprise",
-   "url": "https://www.technologyreview.com/2026/11/16/1146070/building-ai-that-can-work-across-the-enterprise/",
-   "date": "2026-11-16T13:00:00.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Windows 0-day dropped by disgruntled researcher hands hackers System rights",
-   "url": "https://arstechnica.com/security/2026/11/windows-0-day-dropped-by-disgruntled-researcher-hands-hackers-system-rights/",
-   "date": "2026-11-13T16:26:32.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility",
-   "url": "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/",
-   "date": "2026-11-12T20:16:24.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI",
-   "url": "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/",
-   "date": "2026-11-10T21:12:59.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Vulnerability that lets hackers SSH into Linux devices is under active exploitation",
-   "url": "https://arstechnica.com/security/2026/11/vulnerability-that-lets-hackers-ssh-into-linux-devices-is-under-active-exploitation/",
-   "date": "2026-11-09T19:41:34.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "The backlash about data centers might really just be about electricity",
-   "url": "https://www.technologyreview.com/2026/11/09/1148194/the-backlash-about-data-centers-might-really-just-be-about-electricity/",
-   "date": "2026-11-09T19:35:33.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Nancy Pelosi’s replacement is ready to regulate AI",
-   "url": "https://www.technologyreview.com/2026/11/09/1148182/nancy-pelosis-replacement-is-ready-to-regulate-ai/",
-   "date": "2026-11-09T17:05:43.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Innovating with AI in the specialty chemicals industry",
-   "url": "https://www.technologyreview.com/2026/11/09/1147654/innovating-with-ai-in-the-special-chemicals-industry/",
-   "date": "2026-11-09T13:00:00.000Z"
   }
  ]
 }
