@@ -1,14 +1,128 @@
 {
- "asOf": "2026-11-18T20:07:01.000Z",
- "fetchedAt": "2026-11-18T20:31:47.965Z",
+ "asOf": "2026-11-19T01:51:28.000Z",
+ "fetchedAt": "2026-11-19T02:34:48.913Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
+   "source": "Hacker News",
+   "title": "AI Will Not Make You Rich (2025)",
+   "url": "https://colossus.com/article/ai-will-not-make-you-rich/",
+   "date": "2026-11-19T01:51:28.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Previous-Token Prediction Based LLM Inversion for Prompt Reconstruction",
+   "url": "https://arxiv.org/abs/2607.29378",
+   "date": "2026-11-19T01:27:02.000Z"
+  },
+  {
    "source": "TechCrunch AI",
-   "title": "Sam Altman says his life is so weird that he&#8217;s unphased by Andrew Garfield portraying him in upcoming movie",
-   "url": "https://techcrunch.com/2026/11/18/sam-altman-says-his-life-is-so-weird-that-hes-unphased-by-andrew-garfield-portraying-him-in-upcoming-movie/",
+   "title": "Microsoft CEO Satya Nadella explains why he asked 60K employees to quit",
+   "url": "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-explains-why-he-asked-60k-employees-to-quit/",
+   "date": "2026-11-19T00:42:56.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Gemini 4 Neon looks like an Opus 5.5 competitor",
+   "url": "https://micjm.com/blog/gemini-4-neon-looks-like-a-top-model/",
+   "date": "2026-11-19T00:29:45.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Fable: Written, painted and directed by Claude Fable 5.2",
+   "url": "https://claudia.gallery/fable/",
+   "date": "2026-11-19T00:18:18.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Amidst fears of AI cyberattacks, Satya Nadella says lots of critical infrastructure is &#8216;unpatchable&#8217;",
+   "url": "https://techcrunch.com/2026/11/18/amidst-fears-of-ai-cyberattacks-satya-nadella-says-lots-of-critical-infrastructure-is-unpatchable/",
+   "date": "2026-11-18T23:45:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Anthropic prices initial public offering",
+   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+   "date": "2026-11-18T23:30:09.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Elon Musk says ousting Jensen Huang is like &#8216;kicking Michael Jordan off your team&#8217;",
+   "url": "https://techcrunch.com/2026/11/18/elon-musk-says-ousting-jensen-huang-is-like-kicking-michael-jordan-off-your-team/",
+   "date": "2026-11-18T23:25:17.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "The nation’s largest school districts consider ditching Google Search",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1037151/school-districts-ditching-google",
+   "date": "2026-11-18T23:18:35.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Microsoft CEO Satya Nadella remains confident in Nvidia after Huang’s exit",
+   "url": "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-remains-confident-in-nvidia-after-huangs-exit/",
+   "date": "2026-11-18T23:17:28.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Satya Nadella predicts AI agents will reshuffle the economics of the web",
+   "url": "https://techcrunch.com/2026/11/18/satya-nadella-predicts-ai-agents-will-reshuffle-the-economics-of-the-web/",
+   "date": "2026-11-18T22:58:11.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "LLM assisted reverse engineering",
+   "url": "https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering",
+   "date": "2026-11-18T22:29:13.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Anthropic reportedly prices IPO at $83 a share, above projected range",
+   "url": "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/",
+   "date": "2026-11-18T22:11:15.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Nvidia created a weird bit of intrigue by not filing a routine SEC report",
+   "url": "https://techcrunch.com/2026/11/18/nvidia-created-a-weird-bit-of-intrigue-by-not-filing-a-routine-sec-report/",
+   "date": "2026-11-18T21:57:40.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Palmer Luckey warns AI-powered cyberattacks are outpacing defenses: &#8216;It&#8217;s time to start running&#8217;",
+   "url": "https://techcrunch.com/2026/11/18/palmer-luckey-warns-ai-powered-cyberattacks-are-outpacing-defenses-its-time-to-start-running/",
+   "date": "2026-11-18T21:34:13.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Gemini 4 Neon",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+   "date": "2026-11-18T21:34:07.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Palmer Luckey thinks China is &#8216;thrilled to have Jensen out,&#8217; so he wants the ousted Nvidia CEO reinstated",
+   "url": "https://techcrunch.com/2026/11/18/palmer-luckey-thinks-china-is-thrilled-to-have-jensen-out-so-he-wants-the-ousted-nvidia-ceo-reinstated/",
+   "date": "2026-11-18T21:31:21.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "AMD’s Twitter brag that it ‘loves gamers’ met with savage Community Note",
+   "url": "https://www.tomshardware.com/pc-components/amds-twitter-brag-that-it-loves-gamers-met-with-savage-community-note-post-met-with-backlash-over-the-companys-pivot-to-ai",
+   "date": "2026-11-18T21:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Nvidia GeForce driver bug reportedly hammers SSDs with up to 30GB of writes per hour",
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-geforce-driver-bug-reportedly-hammers-ssds-with-up-to-30gb-of-writes-per-hour-users-trace-massive-idle-wear-to-background-service-newer-driver-reportedly-still-affected",
+   "date": "2026-11-18T21:00:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Sam Altman says his life is so weird that he&#8217;s unfazed by Andrew Garfield portraying him in upcoming movie",
+   "url": "https://techcrunch.com/2026/11/18/sam-altman-says-his-life-is-so-weird-that-hes-unfazed-by-andrew-garfield-portraying-him-in-upcoming-movie/",
    "date": "2026-11-18T20:07:01.000Z"
   },
   {
@@ -25,7 +139,7 @@
   },
   {
    "source": "The Verge AI",
-   "title": "What’s next for Nvidia? Whatever doesn’t rock the mind-bogglingly profitable boat",
+   "title": "Nvidia’s rise, visualized",
    "url": "https://www.theverge.com/tech/1035924/nvidia-visualized-revenue-profit-earnings-after-huang",
    "date": "2026-11-18T19:30:00.000Z"
   },
@@ -216,76 +330,16 @@
    "date": "2026-11-18T00:16:50.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "Satya Nadella says he’s AGI-pilled now",
-   "url": "https://www.theverge.com/tech/1036111/satya-nadella-says-hes-agi-pilled-now",
-   "date": "2026-11-17T23:41:18.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Nvidia is abandoning China after Jensen Huang&#8217;s ouster",
-   "url": "https://techcrunch.com/2026/11/17/nvidia-is-abandoning-china-after-jensen-huangs-ouster/",
-   "date": "2026-11-17T23:37:48.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Nvidia says its open source AI strategy remains intact after Jensen Huang&#8217;s exit",
-   "url": "https://techcrunch.com/2026/11/17/nvidia-says-its-open-source-ai-strategy-remains-intact-after-jensen-huangs-exit/",
-   "date": "2026-11-17T23:04:35.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Nvidia says it doesn&#8217;t plan to reappoint Jensen Huang as CEO",
-   "url": "https://techcrunch.com/2026/11/17/nvidia-says-it-doesnt-plan-to-reappoint-jensen-huang-as-ceo/",
-   "date": "2026-11-17T22:42:27.000Z"
-  },
-  {
    "source": "Ars Technica",
    "title": "Hundreds of websites deliver potent malware cocktail to unsuspecting visitors",
    "url": "https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimizely-hits-visitors-to-hundreds-of-sites/",
    "date": "2026-11-17T22:32:16.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "Amazon and Google will together own nearly 30% of Anthropic after its IPO",
-   "url": "https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/",
-   "date": "2026-11-17T22:29:05.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "SEC reportedly investigating Nvidia amid Huang exit",
-   "url": "https://techcrunch.com/2026/11/17/sec-reportedly-investigating-nvidia-amid-huang-exit/",
-   "date": "2026-11-17T21:48:07.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Google joins the tech outage trend by announcing it&#8217;s not having one",
-   "url": "https://techcrunch.com/2026/11/17/google-joins-the-tech-outage-trend-by-announcing-its-not-having-one/",
-   "date": "2026-11-17T21:34:50.000Z"
-  },
-  {
    "source": "Tom's Hardware",
    "title": "Nvidia employee warns of 'irreplaceable' talent exodus if Jensen Huang not reinstated",
    "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-employee-warns-of-irreplaceable-talent-exodus-if-jensen-huang-not-reinstated-cautions-board-and-top-brass-that-talent-at-nvidia-is-now-contemplating-departing",
    "date": "2026-11-17T21:00:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Model ML raises $250M to automate investment banking grunt work",
-   "url": "https://techcrunch.com/2026/11/17/model-ml-raises-250m-to-automate-investment-banking-grunt-work/",
-   "date": "2026-11-17T19:32:11.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Google expands access to Gemini Tasks, which can help with calls, purchases",
-   "url": "https://techcrunch.com/2026/11/17/google-expands-access-to-gemini-tasks-which-can-help-with-calls-purchases/",
-   "date": "2026-11-17T19:02:20.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Google to keep Gemini chats for 2 months, up from 72 hours, even with history off",
-   "url": "https://techcrunch.com/2026/11/17/google-to-keep-gemini-chats-for-two-months-up-from-72-hours-even-with-history-off/",
-   "date": "2026-11-17T18:48:23.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -310,60 +364,6 @@
    "title": "Former Nvidia CEO Jensen Huang will appear before a House Foreign Affairs panel amid concerns over his affair with a suspected Chinese spy",
    "url": "https://www.tomshardware.com/tech-industry/data-centers/former-nvidia-ceo-jensen-huang-will-appear-before-a-house-foreign-affairs-panel-amid-concerns-over-his-affair-with-a-suspected-chinese-spy-will-testify-behind-closed-doors-december-1-nvidia-lawyer-will-also-appear",
    "date": "2026-11-17T15:50:51.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Research Reports",
-   "url": "https://www.technologyreview.com/2026/11/17/1148203/research-reports/",
-   "date": "2026-11-17T14:39:46.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Grok Bot took unapproved actions, ignored orders to stop, and then denied it",
-   "url": "https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/",
-   "date": "2026-11-17T14:00:29.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Shareholders sue Intel, its CEO, and CFO after stock drops 28.6 percent in one day",
-   "url": "https://arstechnica.com/tech-policy/2026/11/shareholders-sue-intel-its-ceo-and-cfo-after-stock-drops-28-6-percent-in-one-day/",
-   "date": "2026-11-16T20:37:47.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "The open-source movement wants Jensen Huang back",
-   "url": "https://www.technologyreview.com/2026/11/16/1148624/the-open-source-movement-wants-jensen-huang-back/",
-   "date": "2026-11-16T18:38:47.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Building trustworthy AI by fencing it in, not predicting it",
-   "url": "https://www.technologyreview.com/2026/11/16/1148565/building-trustworthy-ai-by-fencing-it-in-not-predicting-it/",
-   "date": "2026-11-16T16:04:28.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Building AI that can work across the enterprise",
-   "url": "https://www.technologyreview.com/2026/11/16/1146070/building-ai-that-can-work-across-the-enterprise/",
-   "date": "2026-11-16T13:00:00.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Windows 0-day dropped by disgruntled researcher hands hackers System rights",
-   "url": "https://arstechnica.com/security/2026/11/windows-0-day-dropped-by-disgruntled-researcher-hands-hackers-system-rights/",
-   "date": "2026-11-13T16:26:32.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility",
-   "url": "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/",
-   "date": "2026-11-12T20:16:24.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI",
-   "url": "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/",
-   "date": "2026-11-10T21:12:59.000Z"
   }
  ]
 }
