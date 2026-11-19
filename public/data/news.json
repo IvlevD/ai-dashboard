@@ -1,39 +1,45 @@
 {
- "asOf": "2026-11-19T01:51:28.000Z",
- "fetchedAt": "2026-11-19T02:34:48.913Z",
+ "asOf": "2026-11-19T11:30:00.000Z",
+ "fetchedAt": "2026-11-19T11:41:13.694Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
-   "source": "Hacker News",
-   "title": "AI Will Not Make You Rich (2025)",
-   "url": "https://colossus.com/article/ai-will-not-make-you-rich/",
-   "date": "2026-11-19T01:51:28.000Z"
+   "source": "Tom's Hardware",
+   "title": "Intel Diamond Rapids shows signs of life in SC26 demo running live server",
+   "url": "https://www.tomshardware.com/pc-components/cpus/intel-diamond-rapids-shows-signs-of-life-in-sc26-demo-running-live-server-next-gen-xeon-7-cpu-breaks-cover-at-partner-booths-no-showcase-from-intel",
+   "date": "2026-11-19T11:30:00.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "How to tell a cyberattack from a plain old outage",
+   "url": "https://arstechnica.com/security/2026/11/how-to-tell-a-cyberattack-from-a-plain-old-outage/",
+   "date": "2026-11-19T11:13:01.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Three 'e-waste' Nvidia V100s hit 100 tokens per second on Qwen 3.6 35B in a $1,042 homelab rig",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/three-e-waste-nvidia-v100s-hit-100-tokens-per-second-on-qwen-3-6-35b-in-a-usd1-042-homelab-rig-decommissioned-gpus-outpace-a-usd5-399-m5-max-mac-studio-at-long-contexts",
+   "date": "2026-11-19T11:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Get 32GB of DDR5 for $240 with this blistering Intel gaming PC bundle",
+   "url": "https://www.tomshardware.com/pc-components/get-32gb-of-ddr5-for-usd240-with-this-blistering-intel-gaming-pc-bundle-the-270k-plus-cpu-also-comes-with-a-1tb-990-pro-ssd-z890-and-a-cooler-for-just-usd1-079",
+   "date": "2026-11-19T10:54:03.000Z"
   },
   {
    "source": "Hacker News",
-   "title": "Previous-Token Prediction Based LLM Inversion for Prompt Reconstruction",
-   "url": "https://arxiv.org/abs/2607.29378",
-   "date": "2026-11-19T01:27:02.000Z"
+   "title": "DeepMind Employees Are Unionising",
+   "url": "https://www.gdmunion.co.uk",
+   "date": "2026-11-19T09:28:56.000Z"
   },
   {
    "source": "TechCrunch AI",
    "title": "Microsoft CEO Satya Nadella explains why he asked 60K employees to quit",
    "url": "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-explains-why-he-asked-60k-employees-to-quit/",
    "date": "2026-11-19T00:42:56.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Gemini 4 Neon looks like an Opus 5.5 competitor",
-   "url": "https://micjm.com/blog/gemini-4-neon-looks-like-a-top-model/",
-   "date": "2026-11-19T00:29:45.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Fable: Written, painted and directed by Claude Fable 5.2",
-   "url": "https://claudia.gallery/fable/",
-   "date": "2026-11-19T00:18:18.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -79,7 +85,7 @@
   },
   {
    "source": "TechCrunch AI",
-   "title": "Anthropic reportedly prices IPO at $83 a share, above projected range",
+   "title": "Anthropic prices IPO at $83 a share, above projected range",
    "url": "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/",
    "date": "2026-11-18T22:11:15.000Z"
   },
@@ -174,22 +180,10 @@
    "date": "2026-11-18T17:50:57.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Advancing chip design with OpenAI models",
-   "url": "https://openai.com/index/advancing-chip-design-with-our-models/",
-   "date": "2026-11-18T17:45:47.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "More banks say customers using AI agents are on their own — even if they get hacked",
    "url": "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
    "date": "2026-11-18T17:32:10.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Launch HN: Maritime (YC F26) – A managed cloud for production AI agents",
-   "url": "https://news.ycombinator.com/item?id=50549188",
-   "date": "2026-11-18T17:26:28.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -208,12 +202,6 @@
    "title": "OpenAI CEO Sam Altman says it&#8217;s &#8216;hard to imagine the AI industry without Jensen&#8217;",
    "url": "https://techcrunch.com/2026/11/18/openai-ceo-sam-altman-says-its-hard-to-imagine-the-ai-industry-without-jensen/",
    "date": "2026-11-18T16:14:09.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "AI agents ask better questions than KPMG accountants in audit trial",
-   "url": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/",
-   "date": "2026-11-18T15:49:34.000Z"
   },
   {
    "source": "The Verge AI",
@@ -336,34 +324,46 @@
    "date": "2026-11-17T22:32:16.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Nvidia employee warns of 'irreplaceable' talent exodus if Jensen Huang not reinstated",
-   "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-employee-warns-of-irreplaceable-talent-exodus-if-jensen-huang-not-reinstated-cautions-board-and-top-brass-that-talent-at-nvidia-is-now-contemplating-departing",
-   "date": "2026-11-17T21:00:00.000Z"
+   "source": "MIT Tech Review AI",
+   "title": "Research Reports",
+   "url": "https://www.technologyreview.com/2026/11/17/1148203/research-reports/",
+   "date": "2026-11-17T14:39:46.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Nvidia claims its Vera CPU can gain up to 39% performance boost via software optimization at SC26 — architectural fine-tuning is needed to fully unleash custom Olympus cores",
-   "url": "https://www.tomshardware.com/pc-components/cpus/nvidia-claims-its-vera-cpu-can-gain-up-to-39-percent-performance-boost-via-software-optimization-at-sc26-architectural-fine-tuning-is-needed-to-fully-unleash-custom-olympus-cores",
-   "date": "2026-11-17T17:30:00.000Z"
+   "source": "Ars Technica",
+   "title": "Grok Bot took unapproved actions, ignored orders to stop, and then denied it",
+   "url": "https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/",
+   "date": "2026-11-17T14:00:29.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Jensen Huang says he would be ‘honored’ to return as Nvidia CEO",
-   "url": "https://www.tomshardware.com/tech-industry/big-tech/jensen-huang-says-he-would-be-honored-to-return-as-nvidia-ceo-first-statement-since-resignation-follows-support-from-billionaires-investors-and-some-employees",
-   "date": "2026-11-17T16:33:23.000Z"
+   "source": "Ars Technica",
+   "title": "Shareholders sue Intel, its CEO, and CFO after stock drops 28.6 percent in one day",
+   "url": "https://arstechnica.com/tech-policy/2026/11/shareholders-sue-intel-its-ceo-and-cfo-after-stock-drops-28-6-percent-in-one-day/",
+   "date": "2026-11-16T20:37:47.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "AI safety legislation has a conflict-of-interest problem — Big US labs are warning of risk just as cheaper Chinese open-weight models erode their commercial edge",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-safety-legislation-has-a-conflict-of-interest-problem-big-us-labs-are-warning-of-risk-just-as-cheaper-chinese-open-weight-models-erode-their-commercial-edge",
-   "date": "2026-11-17T16:00:00.000Z"
+   "source": "MIT Tech Review AI",
+   "title": "The open-source movement wants Jensen Huang back",
+   "url": "https://www.technologyreview.com/2026/11/16/1148624/the-open-source-movement-wants-jensen-huang-back/",
+   "date": "2026-11-16T18:38:47.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Former Nvidia CEO Jensen Huang will appear before a House Foreign Affairs panel amid concerns over his affair with a suspected Chinese spy",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/former-nvidia-ceo-jensen-huang-will-appear-before-a-house-foreign-affairs-panel-amid-concerns-over-his-affair-with-a-suspected-chinese-spy-will-testify-behind-closed-doors-december-1-nvidia-lawyer-will-also-appear",
-   "date": "2026-11-17T15:50:51.000Z"
+   "source": "MIT Tech Review AI",
+   "title": "Building trustworthy AI by fencing it in, not predicting it",
+   "url": "https://www.technologyreview.com/2026/11/16/1148565/building-trustworthy-ai-by-fencing-it-in-not-predicting-it/",
+   "date": "2026-11-16T16:04:28.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Building AI that can work across the enterprise",
+   "url": "https://www.technologyreview.com/2026/11/16/1146070/building-ai-that-can-work-across-the-enterprise/",
+   "date": "2026-11-16T13:00:00.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Windows 0-day dropped by disgruntled researcher hands hackers System rights",
+   "url": "https://arstechnica.com/security/2026/11/windows-0-day-dropped-by-disgruntled-researcher-hands-hackers-system-rights/",
+   "date": "2026-11-13T16:26:32.000Z"
   }
  ]
 }
