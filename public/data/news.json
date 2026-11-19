@@ -1,10 +1,172 @@
 {
- "asOf": "2026-11-19T11:30:00.000Z",
- "fetchedAt": "2026-11-19T11:41:13.694Z",
+ "asOf": "2026-11-19T20:29:46.000Z",
+ "fetchedAt": "2026-11-19T20:38:24.851Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "Ars Technica",
+   "title": "Man charged with spying on Silicon Valley tech and defense company for Russia",
+   "url": "https://arstechnica.com/security/2026/11/man-charged-with-spying-on-silicon-valley-tech-and-defense-company-for-russia/",
+   "date": "2026-11-19T20:29:46.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Meta’s Muse Charm might cost $300",
+   "url": "https://www.theverge.com/tech/1038087/meta-muse-charm-ai-price",
+   "date": "2026-11-19T20:22:17.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "url": "https://techcrunch.com/2026/11/19/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "date": "2026-11-19T20:18:49.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Google is putting AI chats right on the homepage",
+   "url": "https://www.theverge.com/tech/1038059/google-search-homepage-ai-chats",
+   "date": "2026-11-19T20:05:06.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Anthropic&#8217;s IPO could deliver $156 billion to charity",
+   "url": "https://techcrunch.com/2026/11/19/anthropics-ipo-could-deliver-156-billion-to-charity/",
+   "date": "2026-11-19T19:10:45.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Should governments slow frontier AI? Jacob Coxon and Robin Hanson debate [video]",
+   "url": "https://www.youtube.com/watch?v=lwfewYL7X0o",
+   "date": "2026-11-19T18:47:16.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Gemini on Mac can now use your computer",
+   "url": "https://www.theverge.com/tech/1037902/google-gemini-macos-ai-computer-use",
+   "date": "2026-11-19T18:21:13.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Google gives Gemini the ability to use your Mac for you",
+   "url": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/",
+   "date": "2026-11-19T18:09:11.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Meta’s AI agent Muse is mixing up conversations and could be exposing private data, report says",
+   "url": "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/",
+   "date": "2026-11-19T17:38:40.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Claude solves two open problems in the physics of black holes",
+   "url": "https://www.anthropic.com/research/claude-black-hole-physics",
+   "date": "2026-11-19T17:30:44.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Anthropic hits $2T in Nasdaq debut",
+   "url": "https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/",
+   "date": "2026-11-19T17:02:40.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Former Alibaba exec&#8217;s Everful raises $48.5M to connect retailers with Chinese factories",
+   "url": "https://techcrunch.com/2026/11/19/former-alibaba-execs-everful-raises-48-5m-to-connect-retailers-with-chinese-factories/",
+   "date": "2026-11-19T17:00:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Anthropic hits Nasdaq exchanges at $111, 33% above IPO price",
+   "url": "https://techcrunch.com/2026/11/19/anthropic-hits-nasdaq-exchanges-at-110-27-above-ipo-price/",
+   "date": "2026-11-19T16:59:23.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Chrome AI features wasting much bandwidth",
+   "url": "https://perishablepress.com/chrome-ai-wasting-much-bandwidth/",
+   "date": "2026-11-19T16:54:25.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Anthropic starts trading on Wall Street",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1035384/anthropic-ipo-trading-nasdaq",
+   "date": "2026-11-19T16:52:01.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Fuck Your AI Safeguards",
+   "url": "https://ounapuu.ee/posts/2026/11/19/unsafeguards/",
+   "date": "2026-11-19T16:30:18.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "At Nasdaq opening bell, Anthropic CEO recommits to pacing AI development",
+   "url": "https://techcrunch.com/2026/11/19/at-nasdaq-opening-bell-anthropic-ceo-recommits-to-pacing-ai-development/",
+   "date": "2026-11-19T16:19:41.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Pete warden on local AI, open models, voice interfaces, the future of hardware",
+   "url": "https://thedataexchange.media/pete-warden-moonshine/",
+   "date": "2026-11-19T15:38:12.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "ChatGPT can transcribe as you speak now with Live Dictation",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1037634/openai-chatgpt-live-dictation",
+   "date": "2026-11-19T15:16:45.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Intel continues layoffs with cuts to its IT department, hundreds of employees reportedly affected",
+   "url": "https://www.tomshardware.com/pc-components/cpus/intel-continues-layoffs-with-cuts-to-its-it-department-hundreds-of-employees-reportedly-affected-companys-workforce-reduced-by-27-800-under-lip-bu-tan",
+   "date": "2026-11-19T14:58:13.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Anthropic&#8217;s IPO puts AI&#8217;s circular financing boom to the test",
+   "url": "https://techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test/",
+   "date": "2026-11-19T14:54:39.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "With the biggest IPO of all time, Anthropic’s ‘good guy’ reputation is on the line",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1037459/anthropic-ipo-safe-ai-reputation-power-structure",
+   "date": "2026-11-19T14:25:37.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Superhuman pushes its Go assistant everywhere",
+   "url": "https://techcrunch.com/2026/11/19/superhuman-pushes-its-go-assistant-everywhere/",
+   "date": "2026-11-19T14:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Supermicro sued by shareholders over claims Nvidia executive’s wife knew about illicit China sales",
+   "url": "https://www.tomshardware.com/tech-industry/big-tech/supermicro-sued-by-shareholders-over-claims-nvidia-executives-wife-must-have-known-about-illicit-china-sales-former-chief-growth-officer-cenly-chen-is-married-to-outgoing-nvidia-vp-jay-puri",
+   "date": "2026-11-19T14:00:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "I let Apple’s always-listening AI summarize my life for two weeks",
+   "url": "https://www.theverge.com/tech/1037100/apple-siri-recap-audio-intelligence-hands-on",
+   "date": "2026-11-19T13:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Intel 18A yields hit 70% as company signs Microsoft as EMIB customer",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/intel-18a-yields-hit-70-percent-as-company-signs-microsoft-as-emib-customer-the-first-company-to-publicly-commit-to-intels-new-packaging-technology",
+   "date": "2026-11-19T13:00:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Canva adds an AI ‘off’ button",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1037126/canva-ai-features-off-button",
+   "date": "2026-11-19T12:30:00.000Z"
+  },
   {
    "source": "Tom's Hardware",
    "title": "Intel Diamond Rapids shows signs of life in SC26 demo running live server",
@@ -30,12 +192,6 @@
    "date": "2026-11-19T10:54:03.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "DeepMind Employees Are Unionising",
-   "url": "https://www.gdmunion.co.uk",
-   "date": "2026-11-19T09:28:56.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Microsoft CEO Satya Nadella explains why he asked 60K employees to quit",
    "url": "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-explains-why-he-asked-60k-employees-to-quit/",
@@ -46,12 +202,6 @@
    "title": "Amidst fears of AI cyberattacks, Satya Nadella says lots of critical infrastructure is &#8216;unpatchable&#8217;",
    "url": "https://techcrunch.com/2026/11/18/amidst-fears-of-ai-cyberattacks-satya-nadella-says-lots-of-critical-infrastructure-is-unpatchable/",
    "date": "2026-11-18T23:45:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Anthropic prices initial public offering",
-   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-   "date": "2026-11-18T23:30:09.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -78,12 +228,6 @@
    "date": "2026-11-18T22:58:11.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "LLM assisted reverse engineering",
-   "url": "https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering",
-   "date": "2026-11-18T22:29:13.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Anthropic prices IPO at $83 a share, above projected range",
    "url": "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/",
@@ -100,12 +244,6 @@
    "title": "Palmer Luckey warns AI-powered cyberattacks are outpacing defenses: &#8216;It&#8217;s time to start running&#8217;",
    "url": "https://techcrunch.com/2026/11/18/palmer-luckey-warns-ai-powered-cyberattacks-are-outpacing-defenses-its-time-to-start-running/",
    "date": "2026-11-18T21:34:13.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Gemini 4 Neon",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-   "date": "2026-11-18T21:34:07.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -144,70 +282,10 @@
    "date": "2026-11-18T19:40:36.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "Nvidia’s rise, visualized",
-   "url": "https://www.theverge.com/tech/1035924/nvidia-visualized-revenue-profit-earnings-after-huang",
-   "date": "2026-11-18T19:30:00.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Tech lawsuits defined 2026 — and lawmakers want more",
-   "url": "https://www.theverge.com/policy/1036935/congress-forced-arbitration-deepfakes-defiance-act",
-   "date": "2026-11-18T19:07:29.000Z"
-  },
-  {
    "source": "Tom's Hardware",
    "title": "Nvidia promises employee pay raises, equity before December to quell unrest in wake of Jensen Huang scandal",
    "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-promises-employee-pay-raises-equity-before-december-to-quell-unrest-in-wake-of-jensen-huang-scandal-at-first-all-hands-meeting-since-ceos-departure-staff-offered-perks-told-were-going-to-be-fine",
    "date": "2026-11-18T18:40:28.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "What is Nvidia without AI’s sugar daddy in charge?",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1036776/nvidia-earnings-kress-jensen-huang-petition",
-   "date": "2026-11-18T18:34:15.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Google&#8217;s AI feature in Search gets its own incognito mode",
-   "url": "https://techcrunch.com/2026/11/18/googles-ai-feature-in-search-gets-its-own-incognito-mode/",
-   "date": "2026-11-18T18:04:05.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Disney’s new Star Wars animatronics interact with guests using AI",
-   "url": "https://www.theverge.com/tech/1036729/disney-star-wars-anzellans-animatronic-amazon-aws-cloud-ai",
-   "date": "2026-11-18T17:50:57.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "More banks say customers using AI agents are on their own — even if they get hacked",
-   "url": "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
-   "date": "2026-11-18T17:32:10.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Sam Altman warns against a future where AI, not humans, calls the shots",
-   "url": "https://techcrunch.com/2026/11/18/sam-altman-warns-against-a-future-where-ai-not-humans-calls-the-shots/",
-   "date": "2026-11-18T16:59:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Show HN: Take Voyager 1 apart, down to a single memory chip",
-   "url": "https://rshekhar.com/voyager/",
-   "date": "2026-11-18T16:18:51.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "OpenAI CEO Sam Altman says it&#8217;s &#8216;hard to imagine the AI industry without Jensen&#8217;",
-   "url": "https://techcrunch.com/2026/11/18/openai-ceo-sam-altman-says-its-hard-to-imagine-the-ai-industry-without-jensen/",
-   "date": "2026-11-18T16:14:09.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Remember the frontier AI pause? Chip companies don’t either",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1036549/nvidia-amd-earnings-fall-2026-chips-pause-frontier-models",
-   "date": "2026-11-18T15:44:02.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -240,28 +318,10 @@
    "date": "2026-11-18T14:10:32.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "Will Wright’s next game uses AI to map your memories",
-   "url": "https://www.theverge.com/games/1036140/will-wright-mymems-ai-game-interview",
-   "date": "2026-11-18T14:00:00.000Z"
-  },
-  {
    "source": "Tom's Hardware",
    "title": "Nvidia board faction angling for Jensen Huang return as CEO, report claims",
    "url": "https://www.tomshardware.com/tech-industry/data-centers/nvidia-board-faction-angling-for-jensen-huang-return-as-ceo-report-claims-company-defiant-at-earnings-calls-says-no-possibility-of-reinstatement",
    "date": "2026-11-18T13:30:00.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Nvidia isn’t selling any more AI chips to China",
-   "url": "https://www.theverge.com/tech/1036445/nvidia-h200-ai-chips-china-stop-selling",
-   "date": "2026-11-18T13:01:05.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Nvidia clarifies when it will — and won&#8217;t — keep financing neoclouds",
-   "url": "https://techcrunch.com/2026/11/18/nvidia-clarifies-when-it-will-and-wont-keep-financing-neoclouds/",
-   "date": "2026-11-18T13:00:00.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -270,52 +330,10 @@
    "date": "2026-11-18T13:00:00.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "Felicis leads $7.5M bet on Unsiloed AI to make enterprise documents usable by AI agents",
-   "url": "https://techcrunch.com/2026/11/18/felicis-leads-7-5m-bet-on-unsiloed-ai-to-make-enterprise-documents-usable-by-ai-agents/",
-   "date": "2026-11-18T12:00:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "India’s Humyn Labs raises $47M to feed US robotics companies the data they need",
-   "url": "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/",
-   "date": "2026-11-18T11:30:00.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Suno now lets you make AI videos for your AI music",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1036415/suno-visuals-ai-generated-video-images-feature",
-   "date": "2026-11-18T11:16:53.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "China threatens 'countermeasures' in the face of new AI GPU rental and export restrictions",
-   "url": "https://www.tomshardware.com/pc-components/gpus/china-threatens-countermeasures-on-the-face-of-new-ai-gpu-rental-and-export-restrictions-beijing-threatens-retaliation-ahead-of-thursdays-xi-jinping-meeting-sino-american-trade-war-may-be-renewed-for-a-new-season",
-   "date": "2026-11-18T11:00:00.000Z"
-  },
-  {
    "source": "MIT Tech Review AI",
    "title": "This smell startup says its AI nose is as good as a human’s",
    "url": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/",
    "date": "2026-11-18T10:20:30.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "$3.26 million in SpaceX AI data center revenue will be pumped back into the City of Memphis",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/usd3-26-million-in-spacex-ai-data-center-revenue-will-be-pumped-back-into-the-city-of-memphis-up-to-usd25-000-on-offer-to-low-income-residents-for-repairs-and-home-improvements",
-   "date": "2026-11-18T10:00:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Nvidia’s startup stakes ballooned to $65B, but Huang’s exit puts future deals in doubt",
-   "url": "https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/",
-   "date": "2026-11-18T01:44:21.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Nvidia promises that revenue will keep soaring — for now",
-   "url": "https://techcrunch.com/2026/11/17/nvidia-promises-that-revenue-will-keep-soaring-for-now/",
-   "date": "2026-11-18T00:16:50.000Z"
   },
   {
    "source": "Ars Technica",
@@ -346,24 +364,6 @@
    "title": "The open-source movement wants Jensen Huang back",
    "url": "https://www.technologyreview.com/2026/11/16/1148624/the-open-source-movement-wants-jensen-huang-back/",
    "date": "2026-11-16T18:38:47.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Building trustworthy AI by fencing it in, not predicting it",
-   "url": "https://www.technologyreview.com/2026/11/16/1148565/building-trustworthy-ai-by-fencing-it-in-not-predicting-it/",
-   "date": "2026-11-16T16:04:28.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Building AI that can work across the enterprise",
-   "url": "https://www.technologyreview.com/2026/11/16/1146070/building-ai-that-can-work-across-the-enterprise/",
-   "date": "2026-11-16T13:00:00.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Windows 0-day dropped by disgruntled researcher hands hackers System rights",
-   "url": "https://arstechnica.com/security/2026/11/windows-0-day-dropped-by-disgruntled-researcher-hands-hackers-system-rights/",
-   "date": "2026-11-13T16:26:32.000Z"
   }
  ]
 }
