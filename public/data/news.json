@@ -1,10 +1,40 @@
 {
- "asOf": "2026-11-20T00:59:02.000Z",
- "fetchedAt": "2026-11-20T02:20:03.706Z",
+ "asOf": "2026-11-20T11:30:00.000Z",
+ "fetchedAt": "2026-11-20T11:41:00.733Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "Tom's Hardware",
+   "title": "Power and cooling limits push 100,000+ accelerator AI clusters past single data centers",
+   "url": "https://www.tomshardware.com/tech-industry/supercomputers/power-and-cooling-limits-push-100-000-accelerator-ai-clusters-past-single-data-centers-google-cisco-and-marvell-target-scale-across-networking-across-regions",
+   "date": "2026-11-20T11:30:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Redditor forced to bring desktop PC in checked luggage on US-to-UK flight with GPU still installed — GPU stayed installed and tempered glass didn't shatter",
+   "url": "https://www.tomshardware.com/desktops/gaming-pcs/redditor-puts-pc-into-checked-baggage-from-us-to-uk-flight-desktop-unit-miraculously-arrives-in-one-piece",
+   "date": "2026-11-20T11:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "OpenAI helped AMD improve its upcoming flagship GPU design by 14% PPA — GPT models also helped Lisa Su's outfit boost its new CPUs",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-helped-amd-improve-its-upcoming-flagship-gpu-design-by-14-percent-ppa-gpt-models-also-helping-lisa-sus-outfit-boost-its-new-cpus",
+   "date": "2026-11-20T10:30:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Frostbite: A new CPU architecture discovered, designed and verified by AI",
+   "url": "https://architectlabs.com/blog/frostbite",
+   "date": "2026-11-20T10:01:41.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Autonomous 5-ton John Deere skid-steer loader trained to perform acrobatic maneuvers using AI",
+   "url": "https://www.tomshardware.com/tech-industry/robotics/autonomous-5-tonne-john-deere-skid-steer-loader-trained-to-perform-acrobatic-maneuvers-using-ai-researchers-discuss-reinforcement-learning-tech-in-a-paper-titled-heavy-metal-acrobatics",
+   "date": "2026-11-20T10:00:00.000Z"
+  },
   {
    "source": "Tom's Hardware",
    "title": "Get an RTX 5070 for just $839.99, a rare savings in the GPU wasteland",
@@ -22,12 +52,6 @@
    "title": "Anthropic&#8217;s 7 founders cashed out nearly $2B in record-breaking IPO",
    "url": "https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo/",
    "date": "2026-11-20T00:43:50.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Gemini 4 Neon is the new #1 on the Models Engineering Index",
-   "url": "https://git-aarvin.github.io/mei/",
-   "date": "2026-11-19T23:35:35.000Z"
   },
   {
    "source": "The Verge AI",
@@ -90,12 +114,6 @@
    "date": "2026-11-19T19:10:45.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Should governments slow frontier AI? Jacob Coxon and Robin Hanson debate [video]",
-   "url": "https://www.youtube.com/watch?v=lwfewYL7X0o",
-   "date": "2026-11-19T18:47:16.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "Gemini on Mac can now use your computer",
    "url": "https://www.theverge.com/tech/1037902/google-gemini-macos-ai-computer-use",
@@ -151,7 +169,7 @@
   },
   {
    "source": "Hacker News",
-   "title": "Pete warden on local AI, open models, voice interfaces, the future of hardware",
+   "title": "Pete Warden on local AI, open models, voice interfaces, the future of hardware",
    "url": "https://thedataexchange.media/pete-warden-moonshine/",
    "date": "2026-11-19T15:38:12.000Z"
   },
@@ -294,34 +312,10 @@
    "date": "2026-11-18T18:40:28.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Leaked Ohio bill could allow AI data center companies to seize private land for their buildouts using eminent domain law",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/leaked-ohio-bill-could-allow-ai-data-center-companies-to-seize-private-land-for-their-buildouts-using-eminent-domain-law-proposed-law-would-expand-list-of-beneficiaries",
-   "date": "2026-11-18T15:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Nvidia says it’s ‘absurd’ to assume it predicted the agentic moment during Vera’s development",
-   "url": "https://www.tomshardware.com/pc-components/cpus/nvidia-says-its-absurd-to-assume-it-predicted-the-agentic-moment-during-veras-development-product-intuition-helped-drive-cpu-design-superior-memory-bandwidth-will-play-critical-role-in-future-ai-agents-cpu-boss-claims",
-   "date": "2026-11-18T15:00:00.000Z"
-  },
-  {
    "source": "MIT Tech Review AI",
    "title": "The AI Hype Index: AI is everywhere",
    "url": "https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/",
    "date": "2026-11-18T14:42:44.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Elon Musk’s SpaceXAI suffers chemical spill at Mississippi AI data center",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musks-spacexai-suffers-chemical-spill-at-mississippi-ai-data-center-up-to-6-000-gallons-of-propylene-glycol-heat-transfer-fluid-lost-environment-agency-says-no-threat-to-residents",
-   "date": "2026-11-18T14:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "The Downfall of Jensen Huang — a timeline of allegations and scandals that brought down the king of AI infrastructure",
-   "url": "https://www.tomshardware.com/tech-industry/the-downfall-of-jensen-huang",
-   "date": "2026-11-18T14:10:32.000Z"
   },
   {
    "source": "MIT Tech Review AI",
@@ -364,6 +358,12 @@
    "title": "The open-source movement wants Jensen Huang back",
    "url": "https://www.technologyreview.com/2026/11/16/1148624/the-open-source-movement-wants-jensen-huang-back/",
    "date": "2026-11-16T18:38:47.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Building trustworthy AI by fencing it in, not predicting it",
+   "url": "https://www.technologyreview.com/2026/11/16/1148565/building-trustworthy-ai-by-fencing-it-in-not-predicting-it/",
+   "date": "2026-11-16T16:04:28.000Z"
   }
  ]
 }
