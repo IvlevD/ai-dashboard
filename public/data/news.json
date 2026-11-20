@@ -1,25 +1,127 @@
 {
- "asOf": "2026-11-20T11:30:00.000Z",
- "fetchedAt": "2026-11-20T11:41:00.733Z",
+ "asOf": "2026-11-20T19:53:41.000Z",
+ "fetchedAt": "2026-11-20T20:21:51.011Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
+   "source": "TechCrunch AI",
+   "title": "Daniel Ek backs AI researcher&#8217;s fusion power startup. Here&#8217;s what they&#8217;re building.",
+   "url": "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/",
+   "date": "2026-11-20T19:53:41.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "AI claimed a solution to the 167-year-old Riemann Hypothesis — and a human did, too",
+   "url": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
+   "date": "2026-11-20T19:32:08.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Trump threatens ‘tremendous tax’ for moving AI data centers outside the US",
+   "url": "https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax",
+   "date": "2026-11-20T18:50:19.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Vibecoding an inference chip",
+   "url": "https://ankitg.me/blog/vibecoding-inference-chip/",
+   "date": "2026-11-20T18:15:16.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "The most misunderstood graph in AI just got a major update",
+   "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
+   "date": "2026-11-20T18:15:15.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Anthropic shares tank after IPO as the Nasdaq erases 2026 gains",
+   "url": "https://www.nbcnews.com/business/markets/anthropic-shares-markets-selloff-nasdaq-rcna610394",
+   "date": "2026-11-20T17:44:01.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Chips can survive the space environment — can their financing?",
+   "url": "https://techcrunch.com/2026/11/20/chips-can-survive-the-space-environment-can-their-financing/",
+   "date": "2026-11-20T17:40:01.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Google Workers Tell Their Employer Not to Punish Schools That Don't Want AI",
+   "url": "https://www.motherjones.com/politics/2026/11/google-alphabet-union-school-ai-protest-gemini-workers-petition/",
+   "date": "2026-11-20T16:59:27.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Anthropic mathematician claims to have solved prestigious Millennium Prize problem with Claude",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem",
+   "date": "2026-11-20T16:34:13.000Z"
+  },
+  {
    "source": "Tom's Hardware",
-   "title": "Power and cooling limits push 100,000+ accelerator AI clusters past single data centers",
+   "title": "Anthropic mathematician claims to have solved 167-year-old math problem with Claude",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-mathematician-claims-to-have-solved-167-year-old-math-problem-with-claude-riemann-hypothesis-proof-allegedly-discovered-but-remains-unconfirmed",
+   "date": "2026-11-20T16:30:08.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "The fallout from Nvidia’s Jensen Huang scandal continues",
+   "url": "https://techcrunch.com/podcast/the-fallout-from-nvidias-jensen-huang-scandal-continues/",
+   "date": "2026-11-20T14:55:44.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "The week everything fell apart",
+   "url": "https://www.theverge.com/podcast/1038419/outage-outlook-ground-stop-tech-failure-vergecast",
+   "date": "2026-11-20T14:06:59.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Six AI-powered gadgets that could make your home office smarter",
+   "url": "https://techcrunch.com/2026/11/20/6-ai-powered-gadgets-that-could-make-your-home-office-smarter/",
+   "date": "2026-11-20T14:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Phison details SSD with a built-in NPU and 64GB of memory that supports AI frameworks on the drive",
+   "url": "https://www.tomshardware.com/pc-components/ssds/phison-details-ssd-with-a-built-in-npu-and-64gb-of-memory-that-supports-pytorch-and-llama-cpp-running-on-the-drive-second-design-merges-fast-pslc-cache-and-qlc-capacity-behind-one-controller",
+   "date": "2026-11-20T14:00:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Signal is blocking Gemini and Siri AI from reading your screen",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app",
+   "date": "2026-11-20T12:30:47.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Lawyer’s $9,450 private AI server with 12 used Nvidia V100s now runs every DeepSeek V4.1 Flash expert",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/lawyers-usd9-450-private-ai-server-of-12-used-nvidia-v100s-now-runs-every-deepseek-v4-1-flash-expert-at-4-bit-nvfp4-up-to-184-tokens-per-second-on-code-and-long-documents-start-answering-in-about-half-the-time",
+   "date": "2026-11-20T12:30:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "MSI EdgeMesa N AI+ review: RTX Spark power comes to Windows on Arm desktops, but there are trade-offs",
+   "url": "https://www.tomshardware.com/desktops/mini-pcs/msi-edgemesa-n-ai-plus-review",
+   "date": "2026-11-20T12:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Power and cooling limits force AI clusters with 100,000+ accelerators to use multiple data centers",
    "url": "https://www.tomshardware.com/tech-industry/supercomputers/power-and-cooling-limits-push-100-000-accelerator-ai-clusters-past-single-data-centers-google-cisco-and-marvell-target-scale-across-networking-across-regions",
    "date": "2026-11-20T11:30:00.000Z"
   },
   {
    "source": "Tom's Hardware",
-   "title": "Redditor forced to bring desktop PC in checked luggage on US-to-UK flight with GPU still installed — GPU stayed installed and tempered glass didn't shatter",
+   "title": "Redditor forced to bring desktop PC in checked luggage on US-to-UK flight with GPU still installed",
    "url": "https://www.tomshardware.com/desktops/gaming-pcs/redditor-puts-pc-into-checked-baggage-from-us-to-uk-flight-desktop-unit-miraculously-arrives-in-one-piece",
    "date": "2026-11-20T11:00:00.000Z"
   },
   {
    "source": "Tom's Hardware",
-   "title": "OpenAI helped AMD improve its upcoming flagship GPU design by 14% PPA — GPT models also helped Lisa Su's outfit boost its new CPUs",
+   "title": "OpenAI's AI models boost AMD's upcoming flagship GPU design by up to 14% in PPA",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-helped-amd-improve-its-upcoming-flagship-gpu-design-by-14-percent-ppa-gpt-models-also-helping-lisa-sus-outfit-boost-its-new-cpus",
    "date": "2026-11-20T10:30:00.000Z"
   },
@@ -132,18 +234,6 @@
    "date": "2026-11-19T17:38:40.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Claude solves two open problems in the physics of black holes",
-   "url": "https://www.anthropic.com/research/claude-black-hole-physics",
-   "date": "2026-11-19T17:30:44.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Anthropic’s Nasdaq debut",
-   "url": "https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/",
-   "date": "2026-11-19T17:02:40.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Former Alibaba exec&#8217;s Everful raises $48.5M to connect retailers with Chinese factories",
    "url": "https://techcrunch.com/2026/11/19/former-alibaba-execs-everful-raises-48-5m-to-connect-retailers-with-chinese-factories/",
@@ -168,18 +258,6 @@
    "date": "2026-11-19T16:19:41.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Pete Warden on local AI, open models, voice interfaces, the future of hardware",
-   "url": "https://thedataexchange.media/pete-warden-moonshine/",
-   "date": "2026-11-19T15:38:12.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "ChatGPT can transcribe as you speak now with Live Dictation",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1037634/openai-chatgpt-live-dictation",
-   "date": "2026-11-19T15:16:45.000Z"
-  },
-  {
    "source": "Tom's Hardware",
    "title": "Intel continues layoffs with cuts to its IT department, hundreds of employees reportedly affected",
    "url": "https://www.tomshardware.com/pc-components/cpus/intel-continues-layoffs-with-cuts-to-its-it-department-hundreds-of-employees-reportedly-affected-companys-workforce-reduced-by-27-800-under-lip-bu-tan",
@@ -190,12 +268,6 @@
    "title": "Anthropic&#8217;s IPO puts AI&#8217;s circular financing boom to the test",
    "url": "https://techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test/",
    "date": "2026-11-19T14:54:39.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "With the biggest IPO of all time, Anthropic’s ‘good guy’ reputation is on the line",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1037459/anthropic-ipo-safe-ai-reputation-power-structure",
-   "date": "2026-11-19T14:25:37.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -210,46 +282,16 @@
    "date": "2026-11-19T14:00:00.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "I let Apple’s always-listening AI summarize my life for two weeks",
-   "url": "https://www.theverge.com/tech/1037100/apple-siri-recap-audio-intelligence-hands-on",
-   "date": "2026-11-19T13:00:00.000Z"
-  },
-  {
    "source": "Tom's Hardware",
    "title": "Intel 18A yields hit 70% as company signs Microsoft as EMIB customer",
    "url": "https://www.tomshardware.com/tech-industry/semiconductors/intel-18a-yields-hit-70-percent-as-company-signs-microsoft-as-emib-customer-the-first-company-to-publicly-commit-to-intels-new-packaging-technology",
    "date": "2026-11-19T13:00:00.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "Canva adds an AI ‘off’ button",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1037126/canva-ai-features-off-button",
-   "date": "2026-11-19T12:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Intel Diamond Rapids shows signs of life in SC26 demo running live server",
-   "url": "https://www.tomshardware.com/pc-components/cpus/intel-diamond-rapids-shows-signs-of-life-in-sc26-demo-running-live-server-next-gen-xeon-7-cpu-breaks-cover-at-partner-booths-no-showcase-from-intel",
-   "date": "2026-11-19T11:30:00.000Z"
-  },
-  {
    "source": "Ars Technica",
    "title": "How to tell a cyberattack from a plain old outage",
    "url": "https://arstechnica.com/security/2026/11/how-to-tell-a-cyberattack-from-a-plain-old-outage/",
    "date": "2026-11-19T11:13:01.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Three 'e-waste' Nvidia V100s hit 100 tokens per second on Qwen 3.6 35B in a $1,042 homelab rig",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/three-e-waste-nvidia-v100s-hit-100-tokens-per-second-on-qwen-3-6-35b-in-a-usd1-042-homelab-rig-decommissioned-gpus-outpace-a-usd5-399-m5-max-mac-studio-at-long-contexts",
-   "date": "2026-11-19T11:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Get 32GB of DDR5 for $240 with this blistering Intel gaming PC bundle",
-   "url": "https://www.tomshardware.com/pc-components/get-32gb-of-ddr5-for-usd240-with-this-blistering-intel-gaming-pc-bundle-the-270k-plus-cpu-also-comes-with-a-1tb-990-pro-ssd-z890-and-a-cooler-for-just-usd1-079",
-   "date": "2026-11-19T10:54:03.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -262,54 +304,6 @@
    "title": "Amidst fears of AI cyberattacks, Satya Nadella says lots of critical infrastructure is &#8216;unpatchable&#8217;",
    "url": "https://techcrunch.com/2026/11/18/amidst-fears-of-ai-cyberattacks-satya-nadella-says-lots-of-critical-infrastructure-is-unpatchable/",
    "date": "2026-11-18T23:45:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Elon Musk says ousting Jensen Huang is like &#8216;kicking Michael Jordan off your team&#8217;",
-   "url": "https://techcrunch.com/2026/11/18/elon-musk-says-ousting-jensen-huang-is-like-kicking-michael-jordan-off-your-team/",
-   "date": "2026-11-18T23:25:17.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Microsoft CEO Satya Nadella remains confident in Nvidia after Huang’s exit",
-   "url": "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-remains-confident-in-nvidia-after-huangs-exit/",
-   "date": "2026-11-18T23:17:28.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Satya Nadella predicts AI agents will reshuffle the economics of the web",
-   "url": "https://techcrunch.com/2026/11/18/satya-nadella-predicts-ai-agents-will-reshuffle-the-economics-of-the-web/",
-   "date": "2026-11-18T22:58:11.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Anthropic prices IPO at $83 a share, above projected range",
-   "url": "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/",
-   "date": "2026-11-18T22:11:15.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Nvidia created a weird bit of intrigue by not filing a routine SEC report",
-   "url": "https://techcrunch.com/2026/11/18/nvidia-created-a-weird-bit-of-intrigue-by-not-filing-a-routine-sec-report/",
-   "date": "2026-11-18T21:57:40.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "AMD’s Twitter brag that it ‘loves gamers’ met with savage Community Note",
-   "url": "https://www.tomshardware.com/pc-components/amds-twitter-brag-that-it-loves-gamers-met-with-savage-community-note-post-met-with-backlash-over-the-companys-pivot-to-ai",
-   "date": "2026-11-18T21:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Nvidia GeForce driver bug reportedly hammers SSDs with up to 30GB of writes per hour",
-   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-geforce-driver-bug-reportedly-hammers-ssds-with-up-to-30gb-of-writes-per-hour-users-trace-massive-idle-wear-to-background-service-newer-driver-reportedly-still-affected",
-   "date": "2026-11-18T21:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Nvidia promises employee pay raises, equity before December to quell unrest in wake of Jensen Huang scandal",
-   "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-promises-employee-pay-raises-equity-before-december-to-quell-unrest-in-wake-of-jensen-huang-scandal-at-first-all-hands-meeting-since-ceos-departure-staff-offered-perks-told-were-going-to-be-fine",
-   "date": "2026-11-18T18:40:28.000Z"
   },
   {
    "source": "MIT Tech Review AI",
@@ -328,12 +322,6 @@
    "title": "Hundreds of websites deliver potent malware cocktail to unsuspecting visitors",
    "url": "https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimizely-hits-visitors-to-hundreds-of-sites/",
    "date": "2026-11-17T22:32:16.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Weight-Space Programming builds neural networks like a 1990s researcher",
-   "url": "https://notesbylex.com/weight-space-programming-1990s",
-   "date": "2026-11-17T22:11:46.000Z"
   },
   {
    "source": "MIT Tech Review AI",
@@ -364,6 +352,18 @@
    "title": "Building trustworthy AI by fencing it in, not predicting it",
    "url": "https://www.technologyreview.com/2026/11/16/1148565/building-trustworthy-ai-by-fencing-it-in-not-predicting-it/",
    "date": "2026-11-16T16:04:28.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Building AI that can work across the enterprise",
+   "url": "https://www.technologyreview.com/2026/11/16/1146070/building-ai-that-can-work-across-the-enterprise/",
+   "date": "2026-11-16T13:00:00.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Windows 0-day dropped by disgruntled researcher hands hackers System rights",
+   "url": "https://arstechnica.com/security/2026/11/windows-0-day-dropped-by-disgruntled-researcher-hands-hackers-system-rights/",
+   "date": "2026-11-13T16:26:32.000Z"
   }
  ]
 }
