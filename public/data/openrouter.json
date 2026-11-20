@@ -1,85 +1,85 @@
 {
- "asOf": "2026-11-19T20:38:24.164Z",
- "fetchedAt": "2026-11-19T20:38:24.164Z",
+ "asOf": "2026-11-20T02:20:02.202Z",
+ "fetchedAt": "2026-11-20T02:20:02.202Z",
  "status": "live",
  "source": "OpenRouter rankings — top models by tokens (week view)",
  "sourceUrl": "https://openrouter.ai/rankings",
  "items": [
   {
    "slug": "deepseek/deepseek-v4.1-flash",
-   "tokens": 78149639942501
+   "tokens": 78172783843935
   },
   {
    "slug": "tencent/hy4-flash",
-   "tokens": 46628881102734
+   "tokens": 69273358650121
   },
   {
    "slug": "tencent/hy4",
-   "tokens": 12966662144096
+   "tokens": 11671866202519
   },
   {
    "slug": "z-ai/glm-5.3-flash",
-   "tokens": 10864472706195
+   "tokens": 10690458462867
   },
   {
    "slug": "openai/gpt-6-luna",
-   "tokens": 8616192509646
+   "tokens": 8859647688249
   },
   {
    "slug": "anthropic/claude-opus-5.5",
-   "tokens": 7631710839859
+   "tokens": 7529409978021
   },
   {
    "slug": "stepfun/step-5-preview",
-   "tokens": 6386869272144
+   "tokens": 5745047274983
   },
   {
    "slug": "xiaomi/mimo-v2.6-flash",
-   "tokens": 4045800005008
+   "tokens": 4013072026235
   },
   {
    "slug": "minimax/minimax-m3.1-flash",
-   "tokens": 3671993607902
+   "tokens": 3915757751459
   },
   {
    "slug": "moonshotai/kimi-k3.1-pro",
-   "tokens": 3549022725589
-  },
-  {
-   "slug": "z-ai/glm-5.3",
-   "tokens": 3428506426651
+   "tokens": 3554382650813
   },
   {
    "slug": "baidu/ernie-5.5-flash-preview",
-   "tokens": 3370751968550
+   "tokens": 3504292015364
   },
   {
    "slug": "nvidia/nemotron-3-ultra-550b-a55b",
-   "tokens": 3324972131197
+   "tokens": 3419321440254
   },
   {
-   "slug": "openai/gpt-6.1-sol",
-   "tokens": 3287406120775
+   "slug": "z-ai/glm-5.3",
+   "tokens": 3346674366824
   },
   {
    "slug": "meta/muse-spark-1.3-contributor",
-   "tokens": 2954441579455
+   "tokens": 2977160889810
+  },
+  {
+   "slug": "openai/gpt-6.1-sol",
+   "tokens": 2934885092079
   },
   {
    "slug": "typesafe/jev-1.13",
-   "tokens": 2925629876068
+   "tokens": 2929129098067
   },
   {
    "slug": "nvidia/nemotron-3.5-super-vl",
-   "tokens": 2914800962467
-  },
-  {
-   "slug": "deepseek/deepseek-v4-flash",
-   "tokens": 2879825968437
+   "tokens": 2858819534585
   },
   {
    "slug": "anthropic/claude-sonnet-5.5",
-   "tokens": 2835660468042
+   "tokens": 2857964635636
+  },
+  {
+   "slug": "anthropic/claude-haiku-5.5",
+   "tokens": 2777494772893
   }
  ]
 }
