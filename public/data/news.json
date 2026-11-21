@@ -1,21 +1,21 @@
 {
- "asOf": "2026-11-20T20:59:08.000Z",
- "fetchedAt": "2026-11-21T02:16:15.431Z",
+ "asOf": "2026-11-21T05:38:01.000Z",
+ "fetchedAt": "2026-11-21T11:02:41.807Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
+   "source": "Hacker News",
+   "title": "ClawDOS – An AI coding agent for DOS",
+   "url": "http://ricapar.net/ClawDOS/",
+   "date": "2026-11-21T05:38:01.000Z"
+  },
+  {
    "source": "Ars Technica",
    "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
    "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
    "date": "2026-11-20T20:59:08.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "US SEC's Nvidia probe is examining potential accounting issues – sources",
-   "url": "https://www.marketscreener.com/news/us-sec-s-nvidia-probe-is-examining-potential-accounting-issues-sources-say-ce785ed3dd8ff627",
-   "date": "2026-11-20T20:22:41.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -90,6 +90,12 @@
    "date": "2026-11-20T14:00:00.000Z"
   },
   {
+   "source": "Hacker News",
+   "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day",
+   "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
+   "date": "2026-11-20T13:29:59.000Z"
+  },
+  {
    "source": "The Verge AI",
    "title": "Signal is blocking Gemini and Siri AI from reading your screen",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app",
@@ -130,12 +136,6 @@
    "title": "Autonomous 5-ton John Deere skid-steer loader trained to perform acrobatic maneuvers using AI",
    "url": "https://www.tomshardware.com/tech-industry/robotics/autonomous-5-tonne-john-deere-skid-steer-loader-trained-to-perform-acrobatic-maneuvers-using-ai-researchers-discuss-reinforcement-learning-tech-in-a-paper-titled-heavy-metal-acrobatics",
    "date": "2026-11-20T10:00:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Restricting AI agents in mobile operating systems platforms from capturing data",
-   "url": "https://signal.org/blog/protecting-your-privacy/",
-   "date": "2026-11-20T09:42:16.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -258,12 +258,6 @@
    "date": "2026-11-19T16:19:41.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Intel continues layoffs with cuts to its IT department, hundreds of employees reportedly affected",
-   "url": "https://www.tomshardware.com/pc-components/cpus/intel-continues-layoffs-with-cuts-to-its-it-department-hundreds-of-employees-reportedly-affected-companys-workforce-reduced-by-27-800-under-lip-bu-tan",
-   "date": "2026-11-19T14:58:13.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Anthropic&#8217;s IPO puts AI&#8217;s circular financing boom to the test",
    "url": "https://techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test/",
@@ -274,18 +268,6 @@
    "title": "Superhuman pushes its Go assistant everywhere",
    "url": "https://techcrunch.com/2026/11/19/superhuman-pushes-its-go-assistant-everywhere/",
    "date": "2026-11-19T14:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Supermicro sued by shareholders over claims Nvidia executive’s wife knew about illicit China sales",
-   "url": "https://www.tomshardware.com/tech-industry/big-tech/supermicro-sued-by-shareholders-over-claims-nvidia-executives-wife-must-have-known-about-illicit-china-sales-former-chief-growth-officer-cenly-chen-is-married-to-outgoing-nvidia-vp-jay-puri",
-   "date": "2026-11-19T14:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Intel 18A yields hit 70% as company signs Microsoft as EMIB customer",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/intel-18a-yields-hit-70-percent-as-company-signs-microsoft-as-emib-customer-the-first-company-to-publicly-commit-to-intels-new-packaging-technology",
-   "date": "2026-11-19T13:00:00.000Z"
   },
   {
    "source": "Ars Technica",
@@ -364,6 +346,24 @@
    "title": "Windows 0-day dropped by disgruntled researcher hands hackers System rights",
    "url": "https://arstechnica.com/security/2026/11/windows-0-day-dropped-by-disgruntled-researcher-hands-hackers-system-rights/",
    "date": "2026-11-13T16:26:32.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility",
+   "url": "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/",
+   "date": "2026-11-12T20:16:24.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI",
+   "url": "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/",
+   "date": "2026-11-10T21:12:59.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Vulnerability that lets hackers SSH into Linux devices is under active exploitation",
+   "url": "https://arstechnica.com/security/2026/11/vulnerability-that-lets-hackers-ssh-into-linux-devices-is-under-active-exploitation/",
+   "date": "2026-11-09T19:41:34.000Z"
   }
  ]
 }
