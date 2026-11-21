@@ -1,10 +1,58 @@
 {
- "asOf": "2026-11-21T05:38:01.000Z",
- "fetchedAt": "2026-11-21T11:02:41.807Z",
+ "asOf": "2026-11-21T18:02:19.000Z",
+ "fetchedAt": "2026-11-21T19:16:43.358Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "Hacker News",
+   "title": "Inkling-2-Mini in 5.4 GB Memory",
+   "url": "https://github.com/ShinMegamiBoson/lookatmyquant",
+   "date": "2026-11-21T18:02:19.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Here are the top AI agents that can live in your text messages",
+   "url": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
+   "date": "2026-11-21T17:00:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Is selling an AI version of your face to this microdrama startup the future of Hollywood?",
+   "url": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
+   "date": "2026-11-21T16:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "35-year-old SNES runs ChatGPT, accelerated with a Super FX 2 chip — 21 MHz of RISC muscle speeds 2.2M parameter chatbot replies",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/35-year-old-snes-runs-chatgpt-accelerated-with-a-super-fx-2-chip-21-mhz-of-risc-muscle-speeds-2-2m-parameter-chatbot-replies",
+   "date": "2026-11-21T15:02:17.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Can Anthropic afford to put safety first?",
+   "url": "https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure",
+   "date": "2026-11-21T15:00:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Chess.com’s next move is a new hub for classic games, from mahjong to sudoku",
+   "url": "https://www.theverge.com/games/1038099/chess-classic-games-expansion-ai",
+   "date": "2026-11-21T14:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Homelabber’s second-gen Optane build uses two RTX 3090s to run 2.8-trillion-parameter Kimi AI model at 3.11 tokens per second",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/homelabbers-second-gen-optane-build-runs-2-8-trillion-parameter-kimi-k3-at-3-11-tokens-per-second-after-adding-two-rtx-3090s-moving-nearly-half-the-model-into-a-ram-drive-boosted-performance-by-41-percent",
+   "date": "2026-11-21T12:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "One gigabyte of Wikipedia losslessly compressed to 105.39MB with self-learning AI transformer model",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/one-gigabyte-of-wikipedia-losslessly-compressed-to-105-39mb-with-self-learning-ai-transformer-model-tufazip-needs-two-nvidia-b200-gpus-and-about-a-week-to-compress-or-decompress",
+   "date": "2026-11-21T11:30:00.000Z"
+  },
   {
    "source": "Hacker News",
    "title": "ClawDOS – An AI coding agent for DOS",
@@ -34,12 +82,6 @@
    "title": "Trump threatens ‘tremendous tax’ for moving AI data centers outside the US",
    "url": "https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax",
    "date": "2026-11-20T18:50:19.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Vibecoding an inference chip",
-   "url": "https://ankitg.me/blog/vibecoding-inference-chip/",
-   "date": "2026-11-20T18:15:16.000Z"
   },
   {
    "source": "MIT Tech Review AI",
@@ -84,12 +126,6 @@
    "date": "2026-11-20T14:00:00.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Phison details SSD with a built-in NPU and 64GB of memory that supports AI frameworks on the drive",
-   "url": "https://www.tomshardware.com/pc-components/ssds/phison-details-ssd-with-a-built-in-npu-and-64gb-of-memory-that-supports-pytorch-and-llama-cpp-running-on-the-drive-second-design-merges-fast-pslc-cache-and-qlc-capacity-behind-one-controller",
-   "date": "2026-11-20T14:00:00.000Z"
-  },
-  {
    "source": "Hacker News",
    "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day",
    "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
@@ -100,48 +136,6 @@
    "title": "Signal is blocking Gemini and Siri AI from reading your screen",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app",
    "date": "2026-11-20T12:30:47.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Lawyer’s $9,450 private AI server with 12 used Nvidia V100s now runs every DeepSeek V4.1 Flash expert",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/lawyers-usd9-450-private-ai-server-of-12-used-nvidia-v100s-now-runs-every-deepseek-v4-1-flash-expert-at-4-bit-nvfp4-up-to-184-tokens-per-second-on-code-and-long-documents-start-answering-in-about-half-the-time",
-   "date": "2026-11-20T12:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "MSI EdgeMesa N AI+ review: RTX Spark power comes to Windows on Arm desktops, but there are trade-offs",
-   "url": "https://www.tomshardware.com/desktops/mini-pcs/msi-edgemesa-n-ai-plus-review",
-   "date": "2026-11-20T12:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Power and cooling limits force AI clusters with 100,000+ accelerators to use multiple data centers",
-   "url": "https://www.tomshardware.com/tech-industry/supercomputers/power-and-cooling-limits-push-100-000-accelerator-ai-clusters-past-single-data-centers-google-cisco-and-marvell-target-scale-across-networking-across-regions",
-   "date": "2026-11-20T11:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Redditor forced to bring desktop PC in checked luggage on US-to-UK flight with GPU still installed",
-   "url": "https://www.tomshardware.com/desktops/gaming-pcs/redditor-puts-pc-into-checked-baggage-from-us-to-uk-flight-desktop-unit-miraculously-arrives-in-one-piece",
-   "date": "2026-11-20T11:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "OpenAI's AI models boost AMD's upcoming flagship GPU design by up to 14% in PPA",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-helped-amd-improve-its-upcoming-flagship-gpu-design-by-14-percent-ppa-gpt-models-also-helping-lisa-sus-outfit-boost-its-new-cpus",
-   "date": "2026-11-20T10:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Autonomous 5-ton John Deere skid-steer loader trained to perform acrobatic maneuvers using AI",
-   "url": "https://www.tomshardware.com/tech-industry/robotics/autonomous-5-tonne-john-deere-skid-steer-loader-trained-to-perform-acrobatic-maneuvers-using-ai-researchers-discuss-reinforcement-learning-tech-in-a-paper-titled-heavy-metal-acrobatics",
-   "date": "2026-11-20T10:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Get an RTX 5070 for just $839.99, a rare savings in the GPU wasteland",
-   "url": "https://www.tomshardware.com/pc-components/get-an-rtx-5070-for-just-usd839-99-a-rare-savings-in-the-gpu-wasteland-msi-geforce-rtx-5070-ventus-2x-oc-12-gb-is-currently-on-sale-at-newegg",
-   "date": "2026-11-20T00:59:02.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -180,12 +174,6 @@
    "date": "2026-11-19T21:42:31.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "AI data center power demand will double by 2030 thanks to $4 trillion in spending, adding an entire Great Britain to energy strain",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-center-power-demand-will-double-by-2030-thanks-to-usd4-trillion-in-spending-adding-an-entire-great-britain-to-energy-strain-93-large-ai-factories-with-projected-capacity-of-around-50-gigawatts",
-   "date": "2026-11-19T21:00:00.000Z"
-  },
-  {
    "source": "Ars Technica",
    "title": "Man hired by Russia spied on Silicon Valley tech and defense company, feds say",
    "url": "https://arstechnica.com/security/2026/11/man-charged-with-spying-on-silicon-valley-tech-and-defense-company-for-russia/",
@@ -216,12 +204,6 @@
    "date": "2026-11-19T19:10:45.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "Gemini on Mac can now use your computer",
-   "url": "https://www.theverge.com/tech/1037902/google-gemini-macos-ai-computer-use",
-   "date": "2026-11-19T18:21:13.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Google gives Gemini the ability to use your Mac for you",
    "url": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/",
@@ -246,12 +228,6 @@
    "date": "2026-11-19T16:59:23.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "Anthropic starts trading on Wall Street",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1035384/anthropic-ipo-trading-nasdaq",
-   "date": "2026-11-19T16:52:01.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "At Nasdaq opening bell, Anthropic CEO recommits to pacing AI development",
    "url": "https://techcrunch.com/2026/11/19/at-nasdaq-opening-bell-anthropic-ceo-recommits-to-pacing-ai-development/",
@@ -274,18 +250,6 @@
    "title": "How to tell a cyberattack from a plain old outage",
    "url": "https://arstechnica.com/security/2026/11/how-to-tell-a-cyberattack-from-a-plain-old-outage/",
    "date": "2026-11-19T11:13:01.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Microsoft CEO Satya Nadella explains why he asked 60K employees to quit",
-   "url": "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-explains-why-he-asked-60k-employees-to-quit/",
-   "date": "2026-11-19T00:42:56.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Amidst fears of AI cyberattacks, Satya Nadella says lots of critical infrastructure is &#8216;unpatchable&#8217;",
-   "url": "https://techcrunch.com/2026/11/18/amidst-fears-of-ai-cyberattacks-satya-nadella-says-lots-of-critical-infrastructure-is-unpatchable/",
-   "date": "2026-11-18T23:45:00.000Z"
   },
   {
    "source": "MIT Tech Review AI",
@@ -364,6 +328,42 @@
    "title": "Vulnerability that lets hackers SSH into Linux devices is under active exploitation",
    "url": "https://arstechnica.com/security/2026/11/vulnerability-that-lets-hackers-ssh-into-linux-devices-is-under-active-exploitation/",
    "date": "2026-11-09T19:41:34.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "The backlash about data centers might really just be about electricity",
+   "url": "https://www.technologyreview.com/2026/11/09/1148194/the-backlash-about-data-centers-might-really-just-be-about-electricity/",
+   "date": "2026-11-09T19:35:33.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Nancy Pelosi’s replacement is ready to regulate AI",
+   "url": "https://www.technologyreview.com/2026/11/09/1148182/nancy-pelosis-replacement-is-ready-to-regulate-ai/",
+   "date": "2026-11-09T17:05:43.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Chainalysis says hackers stole credentials and tokens for all of its customers",
+   "url": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
+   "date": "2026-11-06T20:56:41.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Meet *sshole, the vulnerability that lets hackers SSH into Linux devices",
+   "url": "https://arstechnica.com/security/2026/11/vulnerability-allows-attackers-to-log-into-some-linux-devices-sans-password/",
+   "date": "2026-11-05T23:09:36.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Hackers exploited iOS and Android flaws to infect phones",
+   "url": "https://arstechnica.com/security/2026/11/hackers-exploited-ios-and-android-flaws-to-infect-phones/",
+   "date": "2026-11-04T22:26:49.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "VMware releases vSphere Express for virtualization on up to 128 cores",
+   "url": "https://arstechnica.com/information-technology/2026/11/vmware-releases-vsphere-express-for-virtualization-on-up-to-128-cores/",
+   "date": "2026-11-04T21:38:49.000Z"
   }
  ]
 }
