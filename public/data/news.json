@@ -1,10 +1,22 @@
 {
- "asOf": "2026-11-20T19:53:41.000Z",
- "fetchedAt": "2026-11-20T20:21:51.011Z",
+ "asOf": "2026-11-20T20:59:08.000Z",
+ "fetchedAt": "2026-11-21T02:16:15.431Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "Ars Technica",
+   "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
+   "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
+   "date": "2026-11-20T20:59:08.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "US SEC's Nvidia probe is examining potential accounting issues – sources",
+   "url": "https://www.marketscreener.com/news/us-sec-s-nvidia-probe-is-examining-potential-accounting-issues-sources-say-ce785ed3dd8ff627",
+   "date": "2026-11-20T20:22:41.000Z"
+  },
   {
    "source": "TechCrunch AI",
    "title": "Daniel Ek backs AI researcher&#8217;s fusion power startup. Here&#8217;s what they&#8217;re building.",
@@ -13,7 +25,7 @@
   },
   {
    "source": "TechCrunch AI",
-   "title": "AI claimed a solution to the 167-year-old Riemann Hypothesis — and a human did, too",
+   "title": "AI claimed a solution to the 167-year-old Riemann hypothesis — and a human did, too",
    "url": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
    "date": "2026-11-20T19:32:08.000Z"
   },
@@ -36,22 +48,10 @@
    "date": "2026-11-20T18:15:15.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Anthropic shares tank after IPO as the Nasdaq erases 2026 gains",
-   "url": "https://www.nbcnews.com/business/markets/anthropic-shares-markets-selloff-nasdaq-rcna610394",
-   "date": "2026-11-20T17:44:01.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Chips can survive the space environment — can their financing?",
    "url": "https://techcrunch.com/2026/11/20/chips-can-survive-the-space-environment-can-their-financing/",
    "date": "2026-11-20T17:40:01.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Google Workers Tell Their Employer Not to Punish Schools That Don't Want AI",
-   "url": "https://www.motherjones.com/politics/2026/11/google-alphabet-union-school-ai-protest-gemini-workers-petition/",
-   "date": "2026-11-20T16:59:27.000Z"
   },
   {
    "source": "The Verge AI",
@@ -126,16 +126,16 @@
    "date": "2026-11-20T10:30:00.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Frostbite: A new CPU architecture discovered, designed and verified by AI",
-   "url": "https://architectlabs.com/blog/frostbite",
-   "date": "2026-11-20T10:01:41.000Z"
-  },
-  {
    "source": "Tom's Hardware",
    "title": "Autonomous 5-ton John Deere skid-steer loader trained to perform acrobatic maneuvers using AI",
    "url": "https://www.tomshardware.com/tech-industry/robotics/autonomous-5-tonne-john-deere-skid-steer-loader-trained-to-perform-acrobatic-maneuvers-using-ai-researchers-discuss-reinforcement-learning-tech-in-a-paper-titled-heavy-metal-acrobatics",
    "date": "2026-11-20T10:00:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Restricting AI agents in mobile operating systems platforms from capturing data",
+   "url": "https://signal.org/blog/protecting-your-privacy/",
+   "date": "2026-11-20T09:42:16.000Z"
   },
   {
    "source": "Tom's Hardware",
