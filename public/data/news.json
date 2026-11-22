@@ -1,10 +1,58 @@
 {
- "asOf": "2026-11-22T11:00:00.000Z",
- "fetchedAt": "2026-11-22T11:25:58.643Z",
+ "asOf": "2026-11-22T18:08:43.000Z",
+ "fetchedAt": "2026-11-22T19:41:39.742Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "TechCrunch AI",
+   "title": "Why data centers are at the center of the Big Tech backlash",
+   "url": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/",
+   "date": "2026-11-22T18:08:43.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Binding of Isaac developer removes AI music from Repentance Plus",
+   "url": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
+   "date": "2026-11-22T17:25:20.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: I built a game where you are an LLM's subagent",
+   "url": "https://github.com/gulivan/worker755",
+   "date": "2026-11-22T13:56:58.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "TSMC reportedly pauses shipments to Chinese designers after U.S. export rules flag decade-old 16nm and 14nm nodes",
+   "url": "https://www.tomshardware.com/tech-industry/policy/tsmc-reportedly-pauses-shipments-to-chinese-designers-after-u-s-export-rules-flag-decade-old-16nm-and-14nm-nodes-new-bis-controls-threaten-smartphone-tv-and-automotive-chips",
+   "date": "2026-11-22T13:30:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "The vibe-coding revolution is coming to all the gadgets",
+   "url": "https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera",
+   "date": "2026-11-22T13:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "AI agents design an entirely new CPU architecture from scratch, startup claims",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-agents-design-an-entirely-new-cpu-architecture-from-scratch-startup-claims-frostbite-posts-4-59x-the-performance-per-watt-of-an-in-order-core-in-pre-silicon-tests",
+   "date": "2026-11-22T13:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Moore Threads' next 'Lushan' gaming GPU could pack a record 64GB of VRAM",
+   "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-next-lushan-gaming-gpu-could-pack-a-record-64gb-of-vram-doubles-the-rtx-5090s-32gb-lofty-claims-of-15x-gaming-and-50x-ray-tracing-over-mtt-s80",
+   "date": "2026-11-22T12:30:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Lenders back SpaceX's $43 billion Nvidia GPU deal but worry the collateral could end up in orbit, making them impossible to reclaim if Musk defaults",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/lenders-back-spacexs-usd43-billion-nvidia-gpu-deal-but-worry-the-collateral-could-end-up-in-orbit-making-it-impossible-to-reclaim-if-musk-defaults-five-year-hell-or-high-water-lease-may-lack-a-written-earth-only-guarantee",
+   "date": "2026-11-22T12:00:00.000Z"
+  },
   {
    "source": "Tom's Hardware",
    "title": "Dev squeezes an AI language model onto a floppy for 486DX and Pentium PC stalwarts",
@@ -12,8 +60,14 @@
    "date": "2026-11-22T11:00:00.000Z"
   },
   {
+   "source": "Hacker News",
+   "title": "Muru – AI-assisted Rust server for Python apps by mod_WSGI's creator",
+   "url": "https://simonwillison.net/2026/Nov/21/muru/",
+   "date": "2026-11-22T09:57:01.000Z"
+  },
+  {
    "source": "Tom's Hardware",
-   "title": "OLED gaming laptop with RTX 5060 and Intel Core Ultra 7 CPU price crashes by $650 in Black Friday offer — Lenovo Legion 5i laptop drops to $1,349 with free games at B&H",
+   "title": "OLED gaming laptop with RTX 5060 and Intel Core Ultra 7 CPU price crashes by $650 in Black Friday offer",
    "url": "https://www.tomshardware.com/laptops/gaming-laptops/oled-gaming-laptop-with-rtx-5060-and-intel-core-ultra-7-cpu-price-crashes-by-usd650-in-black-friday-offer-lenovo-legion-5i-laptop-drops-to-usd1-349-with-free-games-at-b-and-h",
    "date": "2026-11-22T09:05:40.000Z"
   },
@@ -30,12 +84,6 @@
    "date": "2026-11-22T02:14:14.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "The Mythology of Conscious AI",
-   "url": "https://www.noemamag.com/the-mythology-of-conscious-ai/",
-   "date": "2026-11-22T02:10:02.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
    "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
@@ -46,12 +94,6 @@
    "title": "A tale of two Nvidias",
    "url": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
    "date": "2026-11-21T21:07:42.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Pandex – Official European Law for AI Agents, over MCP",
-   "url": "https://www.pandex.io",
-   "date": "2026-11-21T20:47:41.000Z"
   },
   {
    "source": "The Verge AI",
@@ -84,12 +126,6 @@
    "date": "2026-11-21T16:00:00.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "35-year-old SNES runs ChatGPT, accelerated with a Super FX 2 chip — 21 MHz of RISC muscle speeds 2.2M parameter chatbot replies",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/35-year-old-snes-runs-chatgpt-accelerated-with-a-super-fx-2-chip-21-mhz-of-risc-muscle-speeds-2-2m-parameter-chatbot-replies",
-   "date": "2026-11-21T15:02:17.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "Can Anthropic afford to put safety first?",
    "url": "https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure",
@@ -100,18 +136,6 @@
    "title": "Chess.com’s next move is a new hub for classic games, from mahjong to sudoku",
    "url": "https://www.theverge.com/games/1038099/chess-classic-games-expansion-ai",
    "date": "2026-11-21T14:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Homelabber’s second-gen Optane build uses two RTX 3090s to run 2.8-trillion-parameter Kimi AI model at 3.11 tokens per second",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/homelabbers-second-gen-optane-build-runs-2-8-trillion-parameter-kimi-k3-at-3-11-tokens-per-second-after-adding-two-rtx-3090s-moving-nearly-half-the-model-into-a-ram-drive-boosted-performance-by-41-percent",
-   "date": "2026-11-21T12:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "One gigabyte of Wikipedia losslessly compressed to 105.39MB with self-learning AI transformer model",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/one-gigabyte-of-wikipedia-losslessly-compressed-to-105-39mb-with-self-learning-ai-transformer-model-tufazip-needs-two-nvidia-b200-gpus-and-about-a-week-to-compress-or-decompress",
-   "date": "2026-11-21T11:30:00.000Z"
   },
   {
    "source": "Ars Technica",
@@ -198,12 +222,6 @@
    "date": "2026-11-19T22:31:41.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "A brief history of Nvidia’s recent stock fluctuations",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1038063/nvidia-stock-market-price-earnings",
-   "date": "2026-11-19T21:59:35.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Meta&#8217;s new Muse Charm device may cost $300",
    "url": "https://techcrunch.com/2026/11/19/metas-new-muse-charm-device-may-cost-300/",
@@ -220,12 +238,6 @@
    "title": "Man hired by Russia spied on Silicon Valley tech and defense company, feds say",
    "url": "https://arstechnica.com/security/2026/11/man-charged-with-spying-on-silicon-valley-tech-and-defense-company-for-russia/",
    "date": "2026-11-19T20:29:46.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Meta’s Muse Charm might cost $300",
-   "url": "https://www.theverge.com/tech/1038087/meta-muse-charm-ai-price",
-   "date": "2026-11-19T20:22:17.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -262,12 +274,6 @@
    "title": "Anthropic hits Nasdaq exchanges at $111, 33% above IPO price",
    "url": "https://techcrunch.com/2026/11/19/anthropic-hits-nasdaq-exchanges-at-110-27-above-ipo-price/",
    "date": "2026-11-19T16:59:23.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "At Nasdaq opening bell, Anthropic CEO recommits to pacing AI development",
-   "url": "https://techcrunch.com/2026/11/19/at-nasdaq-opening-bell-anthropic-ceo-recommits-to-pacing-ai-development/",
-   "date": "2026-11-19T16:19:41.000Z"
   },
   {
    "source": "Ars Technica",
@@ -358,12 +364,6 @@
    "title": "The backlash about data centers might really just be about electricity",
    "url": "https://www.technologyreview.com/2026/11/09/1148194/the-backlash-about-data-centers-might-really-just-be-about-electricity/",
    "date": "2026-11-09T19:35:33.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Nancy Pelosi’s replacement is ready to regulate AI",
-   "url": "https://www.technologyreview.com/2026/11/09/1148182/nancy-pelosis-replacement-is-ready-to-regulate-ai/",
-   "date": "2026-11-09T17:05:43.000Z"
   }
  ]
 }
