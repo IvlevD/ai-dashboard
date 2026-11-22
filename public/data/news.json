@@ -1,21 +1,45 @@
 {
- "asOf": "2026-11-21T21:37:10.000Z",
- "fetchedAt": "2026-11-22T01:20:28.738Z",
+ "asOf": "2026-11-22T11:00:00.000Z",
+ "fetchedAt": "2026-11-22T11:25:58.643Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
+   "source": "Tom's Hardware",
+   "title": "Dev squeezes an AI language model onto a floppy for 486DX and Pentium PC stalwarts",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/dev-squeezes-an-ai-language-model-onto-a-floppy-for-486dx-and-pentium-pc-stalwarts-tiny-2-1-needs-540kb-of-memory-and-speaks-via-pc-speaker-is-a-question-answering-transformer-with-367k-parameters",
+   "date": "2026-11-22T11:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "OLED gaming laptop with RTX 5060 and Intel Core Ultra 7 CPU price crashes by $650 in Black Friday offer — Lenovo Legion 5i laptop drops to $1,349 with free games at B&H",
+   "url": "https://www.tomshardware.com/laptops/gaming-laptops/oled-gaming-laptop-with-rtx-5060-and-intel-core-ultra-7-cpu-price-crashes-by-usd650-in-black-friday-offer-lenovo-legion-5i-laptop-drops-to-usd1-349-with-free-games-at-b-and-h",
+   "date": "2026-11-22T09:05:40.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
+   "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
+   "date": "2026-11-22T08:57:34.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Data Processing Incidents on Inference Providers",
+   "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
+   "date": "2026-11-22T02:14:14.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "The Mythology of Conscious AI",
+   "url": "https://www.noemamag.com/the-mythology-of-conscious-ai/",
+   "date": "2026-11-22T02:10:02.000Z"
+  },
+  {
    "source": "TechCrunch AI",
    "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
    "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
    "date": "2026-11-21T21:37:10.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Tasklet (YC P26) Is Hiring Product and Agent Infra Engineers",
-   "url": "https://tasklet.ai/careers",
-   "date": "2026-11-21T21:11:08.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -130,12 +154,6 @@
    "title": "Anthropic mathematician claims to have solved prestigious Millennium Prize problem with Claude",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem",
    "date": "2026-11-20T16:34:13.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Anthropic mathematician claims to have solved 167-year-old math problem with Claude",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-mathematician-claims-to-have-solved-167-year-old-math-problem-with-claude-riemann-hypothesis-proof-allegedly-discovered-but-remains-unconfirmed",
-   "date": "2026-11-20T16:30:08.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -346,24 +364,6 @@
    "title": "Nancy Pelosi’s replacement is ready to regulate AI",
    "url": "https://www.technologyreview.com/2026/11/09/1148182/nancy-pelosis-replacement-is-ready-to-regulate-ai/",
    "date": "2026-11-09T17:05:43.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Chainalysis says hackers stole credentials and tokens for all of its customers",
-   "url": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
-   "date": "2026-11-06T20:56:41.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Meet *sshole, the vulnerability that lets hackers SSH into Linux devices",
-   "url": "https://arstechnica.com/security/2026/11/vulnerability-allows-attackers-to-log-into-some-linux-devices-sans-password/",
-   "date": "2026-11-05T23:09:36.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Hackers exploited iOS and Android flaws to infect phones",
-   "url": "https://arstechnica.com/security/2026/11/hackers-exploited-ios-and-android-flaws-to-infect-phones/",
-   "date": "2026-11-04T22:26:49.000Z"
   }
  ]
 }

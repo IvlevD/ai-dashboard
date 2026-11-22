@@ -1,13 +1,13 @@
 {
- "asOf": "2026-11-22T01:20:25.939Z",
- "fetchedAt": "2026-11-22T01:20:25.939Z",
+ "asOf": "2026-11-22T11:25:58.014Z",
+ "fetchedAt": "2026-11-22T11:25:58.014Z",
  "status": "live",
  "source": "OpenRouter rankings — top models by tokens (week view)",
  "sourceUrl": "https://openrouter.ai/rankings",
  "items": [
   {
    "slug": "deepseek/deepseek-v4.1-flash",
-   "tokens": 78660760730413
+   "tokens": 78660761475163
   },
   {
    "slug": "z-ai/glm-5.3-flash",
@@ -15,7 +15,7 @@
   },
   {
    "slug": "openai/gpt-6-luna",
-   "tokens": 8505497131020
+   "tokens": 8505497218771
   },
   {
    "slug": "anthropic/claude-opus-5.5",

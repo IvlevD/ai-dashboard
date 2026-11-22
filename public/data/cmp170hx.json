@@ -1,6 +1,6 @@
 {
- "asOf": "2026-11-20",
- "fetchedAt": "2026-11-22T01:20:27.775Z",
+ "asOf": "2026-11-22",
+ "fetchedAt": "2026-11-22T11:25:59.724Z",
  "status": "live",
  "source": "cmp.wiki price log — member-reported USD paid/sold prices (all variants)",
  "sourceUrl": "https://cmp.wiki/prices/",
@@ -9,8 +9,8 @@
   "median30d": 2100,
   "p25": 1000,
   "p75": 2550,
-  "n30d": 14,
-  "nTotal": 242,
+  "n30d": 15,
+  "nTotal": 243,
   "weekly": [
    [
     "2026-07-06",
@@ -109,8 +109,8 @@
    ],
    [
     "2026-11-16",
-    900,
-    1
+    750,
+    2
    ]
   ]
  }
