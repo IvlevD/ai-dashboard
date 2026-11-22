@@ -1,10 +1,46 @@
 {
- "asOf": "2026-11-21T18:02:19.000Z",
- "fetchedAt": "2026-11-21T19:16:43.358Z",
+ "asOf": "2026-11-21T21:37:10.000Z",
+ "fetchedAt": "2026-11-22T01:20:28.738Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "TechCrunch AI",
+   "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
+   "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
+   "date": "2026-11-21T21:37:10.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Tasklet (YC P26) Is Hiring Product and Agent Infra Engineers",
+   "url": "https://tasklet.ai/careers",
+   "date": "2026-11-21T21:11:08.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "A tale of two Nvidias",
+   "url": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
+   "date": "2026-11-21T21:07:42.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Pandex – Official European Law for AI Agents, over MCP",
+   "url": "https://www.pandex.io",
+   "date": "2026-11-21T20:47:41.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "The UN fails to agree on rules regulating ‘killer robots’",
+   "url": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
+   "date": "2026-11-21T20:03:37.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Act fast to score Intel's Core i7-14700K for its lowest price ever at $249.99",
+   "url": "https://www.tomshardware.com/pc-components/cpus/act-fast-to-score-intels-core-i7-14700k-for-its-lowest-price-ever-at-usd249-99-raptor-lake-refresh-cpu-is-a-bargain-that-supports-ddr5-and-ddr4-motherboards",
+   "date": "2026-11-21T20:00:22.000Z"
+  },
   {
    "source": "Hacker News",
    "title": "Inkling-2-Mini in 5.4 GB Memory",
@@ -52,12 +88,6 @@
    "title": "One gigabyte of Wikipedia losslessly compressed to 105.39MB with self-learning AI transformer model",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/one-gigabyte-of-wikipedia-losslessly-compressed-to-105-39mb-with-self-learning-ai-transformer-model-tufazip-needs-two-nvidia-b200-gpus-and-about-a-week-to-compress-or-decompress",
    "date": "2026-11-21T11:30:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "ClawDOS – An AI coding agent for DOS",
-   "url": "http://ricapar.net/ClawDOS/",
-   "date": "2026-11-21T05:38:01.000Z"
   },
   {
    "source": "Ars Technica",
@@ -126,12 +156,6 @@
    "date": "2026-11-20T14:00:00.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day",
-   "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
-   "date": "2026-11-20T13:29:59.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "Signal is blocking Gemini and Siri AI from reading your screen",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app",
@@ -192,12 +216,6 @@
    "date": "2026-11-19T20:18:49.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "Google is putting AI chats right on the homepage",
-   "url": "https://www.theverge.com/tech/1038059/google-search-homepage-ai-chats",
-   "date": "2026-11-19T20:05:06.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Anthropic&#8217;s IPO could deliver $156B to charity",
    "url": "https://techcrunch.com/2026/11/19/anthropics-ipo-could-deliver-156-billion-to-charity/",
@@ -232,18 +250,6 @@
    "title": "At Nasdaq opening bell, Anthropic CEO recommits to pacing AI development",
    "url": "https://techcrunch.com/2026/11/19/at-nasdaq-opening-bell-anthropic-ceo-recommits-to-pacing-ai-development/",
    "date": "2026-11-19T16:19:41.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Anthropic&#8217;s IPO puts AI&#8217;s circular financing boom to the test",
-   "url": "https://techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test/",
-   "date": "2026-11-19T14:54:39.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Superhuman pushes its Go assistant everywhere",
-   "url": "https://techcrunch.com/2026/11/19/superhuman-pushes-its-go-assistant-everywhere/",
-   "date": "2026-11-19T14:00:00.000Z"
   },
   {
    "source": "Ars Technica",
@@ -358,12 +364,6 @@
    "title": "Hackers exploited iOS and Android flaws to infect phones",
    "url": "https://arstechnica.com/security/2026/11/hackers-exploited-ios-and-android-flaws-to-infect-phones/",
    "date": "2026-11-04T22:26:49.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "VMware releases vSphere Express for virtualization on up to 128 cores",
-   "url": "https://arstechnica.com/information-technology/2026/11/vmware-releases-vsphere-express-for-virtualization-on-up-to-128-cores/",
-   "date": "2026-11-04T21:38:49.000Z"
   }
  ]
 }
