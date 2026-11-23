@@ -1,15 +1,51 @@
 {
- "asOf": "2026-11-22T18:08:43.000Z",
- "fetchedAt": "2026-11-22T19:41:39.742Z",
+ "asOf": "2026-11-23T01:25:53.000Z",
+ "fetchedAt": "2026-11-23T01:45:03.365Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
    "source": "TechCrunch AI",
+   "title": "How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IPO",
+   "url": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
+   "date": "2026-11-23T01:25:53.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "We haven’t seen the last of the major tech outages",
+   "url": "https://www.theverge.com/tech/1039851/major-tech-outages",
+   "date": "2026-11-22T22:48:02.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Agent swarm trying to solve P vs. NP",
+   "url": "https://pequalnp.com/",
+   "date": "2026-11-22T21:53:45.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "OpenAI’s chief scientist has thoughts on how to limit AI development",
+   "url": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
+   "date": "2026-11-22T21:14:07.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
+   "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
+   "date": "2026-11-22T21:01:16.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
    "title": "Why data centers are at the center of the Big Tech backlash",
    "url": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/",
    "date": "2026-11-22T18:08:43.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Harvard CS 2881R AI Safety",
+   "url": "https://boazbk.github.io/mltheoryseminar/",
+   "date": "2026-11-22T18:01:54.000Z"
   },
   {
    "source": "The Verge AI",
@@ -60,12 +96,6 @@
    "date": "2026-11-22T11:00:00.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Muru – AI-assisted Rust server for Python apps by mod_WSGI's creator",
-   "url": "https://simonwillison.net/2026/Nov/21/muru/",
-   "date": "2026-11-22T09:57:01.000Z"
-  },
-  {
    "source": "Tom's Hardware",
    "title": "OLED gaming laptop with RTX 5060 and Intel Core Ultra 7 CPU price crashes by $650 in Black Friday offer",
    "url": "https://www.tomshardware.com/laptops/gaming-laptops/oled-gaming-laptop-with-rtx-5060-and-intel-core-ultra-7-cpu-price-crashes-by-usd650-in-black-friday-offer-lenovo-legion-5i-laptop-drops-to-usd1-349-with-free-games-at-b-and-h",
@@ -76,12 +106,6 @@
    "title": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
    "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
    "date": "2026-11-22T08:57:34.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Data Processing Incidents on Inference Providers",
-   "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
-   "date": "2026-11-22T02:14:14.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -106,12 +130,6 @@
    "title": "Act fast to score Intel's Core i7-14700K for its lowest price ever at $249.99",
    "url": "https://www.tomshardware.com/pc-components/cpus/act-fast-to-score-intels-core-i7-14700k-for-its-lowest-price-ever-at-usd249-99-raptor-lake-refresh-cpu-is-a-bargain-that-supports-ddr5-and-ddr4-motherboards",
    "date": "2026-11-21T20:00:22.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Inkling-2-Mini in 5.4 GB Memory",
-   "url": "https://github.com/ShinMegamiBoson/lookatmyquant",
-   "date": "2026-11-21T18:02:19.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -216,12 +234,6 @@
    "date": "2026-11-20T00:43:50.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "Apple is hiring engineers to build its own AI agent",
-   "url": "https://www.theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing",
-   "date": "2026-11-19T22:31:41.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Meta&#8217;s new Muse Charm device may cost $300",
    "url": "https://techcrunch.com/2026/11/19/metas-new-muse-charm-device-may-cost-300/",
@@ -262,18 +274,6 @@
    "title": "Meta’s AI agent Muse is mixing up conversations and could be exposing private data, report says",
    "url": "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/",
    "date": "2026-11-19T17:38:40.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Former Alibaba exec&#8217;s Everful raises $48.5M to connect retailers with Chinese factories",
-   "url": "https://techcrunch.com/2026/11/19/former-alibaba-execs-everful-raises-48-5m-to-connect-retailers-with-chinese-factories/",
-   "date": "2026-11-19T17:00:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Anthropic hits Nasdaq exchanges at $111, 33% above IPO price",
-   "url": "https://techcrunch.com/2026/11/19/anthropic-hits-nasdaq-exchanges-at-110-27-above-ipo-price/",
-   "date": "2026-11-19T16:59:23.000Z"
   },
   {
    "source": "Ars Technica",

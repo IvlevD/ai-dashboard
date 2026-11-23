@@ -1,6 +1,6 @@
 {
  "asOf": "2026-11-22",
- "fetchedAt": "2026-11-22T19:41:39.193Z",
+ "fetchedAt": "2026-11-23T01:45:00.787Z",
  "status": "live",
  "source": "cmp.wiki price log — member-reported USD paid/sold prices (all variants)",
  "sourceUrl": "https://cmp.wiki/prices/",
@@ -8,8 +8,8 @@
  "items": {
   "median30d": 2100,
   "p25": 1000,
-  "p75": 2550,
-  "n30d": 15,
+  "p75": 2800,
+  "n30d": 13,
   "nTotal": 243,
   "weekly": [
    [
