@@ -1,6 +1,6 @@
 {
- "asOf": "2026-11-23T01:44:59.757Z",
- "fetchedAt": "2026-11-23T01:44:59.757Z",
+ "asOf": "2026-11-23T12:42:58.966Z",
+ "fetchedAt": "2026-11-23T12:42:58.966Z",
  "status": "live",
  "source": "OpenRouter rankings — top models by tokens (week view)",
  "sourceUrl": "https://openrouter.ai/rankings",
@@ -27,7 +27,7 @@
   },
   {
    "slug": "minimax/minimax-m3.1-flash",
-   "tokens": 4294465217781
+   "tokens": 4294465436527
   },
   {
    "slug": "moonshotai/kimi-k3.1-pro",
@@ -79,7 +79,7 @@
   },
   {
    "slug": "deepseek/deepseek-v4-flash",
-   "tokens": 2510969186910
+   "tokens": 2510969296746
   }
  ]
 }

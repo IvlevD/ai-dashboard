@@ -1,10 +1,40 @@
 {
- "asOf": "2026-11-23T01:25:53.000Z",
- "fetchedAt": "2026-11-23T01:45:03.365Z",
+ "asOf": "2026-11-23T11:59:00.000Z",
+ "fetchedAt": "2026-11-23T12:42:59.804Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "Tom's Hardware",
+   "title": "President Trump says Nvidia board rehiring Jensen Huang would be best for the company and US",
+   "url": "https://www.tomshardware.com/tech-industry/big-tech/president-trump-says-nvidia-board-rehiring-jensen-huang-would-be-best-for-the-company-and-the-us-treasury-sec-bessent-walks-back-outsider-ceo-comments-claims-huang-is-technically-an-outsider-now",
+   "date": "2026-11-23T11:59:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Meta Muse can do your Black Friday shopping at Walmart",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1039874/walmart-agent-gateway-meta-muse-black-friday",
+   "date": "2026-11-23T11:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Homelabber's $3,500 build straps four 32GB Nvidia V100s to a Lenovo mini PC for 128GB of VRAM",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/homelabbers-usd3-500-build-straps-four-32gb-nvidia-v100s-to-a-lenovo-mini-pc-for-128gb-of-vram-coreboot-oculink-docks-and-a-solder-bridge-unlock-285-tokens-sec-in-qwen3-8-27b",
+   "date": "2026-11-23T11:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Canadian scalper places 40+ Nvidia RTX 5090s on Facebook Marketplace for over $6,600 apiece",
+   "url": "https://www.tomshardware.com/pc-components/gpus/canadian-scalper-places-40-nvidia-rtx-5090s-on-facebook-marketplace-for-over-usd6-600-apiece-ironically-still-cheaper-than-memory-expresss-10-000-cad-retail-price-purportedly-selling-every-unit-quite-quickly",
+   "date": "2026-11-23T10:30:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Anthropic researcher tunes chess software to turn a 200 MHz Pentium Pro into a behemoth that would handily defeat Kasparov and Carlsen",
+   "url": "https://www.tomshardware.com/video-games/retro-gaming/anthropic-researcher-tunes-chess-software-to-turn-a-200-mhz-pentium-pro-into-a-behemoth-that-would-handily-defeat-kasparov-and-carlsen-1995-pc-with-64-mb-of-ram-would-crush-kasparov-9-times-out-of-10",
+   "date": "2026-11-23T10:00:00.000Z"
+  },
   {
    "source": "TechCrunch AI",
    "title": "How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IPO",
@@ -16,12 +46,6 @@
    "title": "We haven’t seen the last of the major tech outages",
    "url": "https://www.theverge.com/tech/1039851/major-tech-outages",
    "date": "2026-11-22T22:48:02.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Agent swarm trying to solve P vs. NP",
-   "url": "https://pequalnp.com/",
-   "date": "2026-11-22T21:53:45.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -40,12 +64,6 @@
    "title": "Why data centers are at the center of the Big Tech backlash",
    "url": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/",
    "date": "2026-11-22T18:08:43.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Harvard CS 2881R AI Safety",
-   "url": "https://boazbk.github.io/mltheoryseminar/",
-   "date": "2026-11-22T18:01:54.000Z"
   },
   {
    "source": "The Verge AI",
@@ -90,24 +108,6 @@
    "date": "2026-11-22T12:00:00.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Dev squeezes an AI language model onto a floppy for 486DX and Pentium PC stalwarts",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/dev-squeezes-an-ai-language-model-onto-a-floppy-for-486dx-and-pentium-pc-stalwarts-tiny-2-1-needs-540kb-of-memory-and-speaks-via-pc-speaker-is-a-question-answering-transformer-with-367k-parameters",
-   "date": "2026-11-22T11:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "OLED gaming laptop with RTX 5060 and Intel Core Ultra 7 CPU price crashes by $650 in Black Friday offer",
-   "url": "https://www.tomshardware.com/laptops/gaming-laptops/oled-gaming-laptop-with-rtx-5060-and-intel-core-ultra-7-cpu-price-crashes-by-usd650-in-black-friday-offer-lenovo-legion-5i-laptop-drops-to-usd1-349-with-free-games-at-b-and-h",
-   "date": "2026-11-22T09:05:40.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
-   "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
-   "date": "2026-11-22T08:57:34.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
    "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
@@ -124,12 +124,6 @@
    "title": "The UN fails to agree on rules regulating ‘killer robots’",
    "url": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
    "date": "2026-11-21T20:03:37.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Act fast to score Intel's Core i7-14700K for its lowest price ever at $249.99",
-   "url": "https://www.tomshardware.com/pc-components/cpus/act-fast-to-score-intels-core-i7-14700k-for-its-lowest-price-ever-at-usd249-99-raptor-lake-refresh-cpu-is-a-bargain-that-supports-ddr5-and-ddr4-motherboards",
-   "date": "2026-11-21T20:00:22.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -154,6 +148,12 @@
    "title": "Chess.com’s next move is a new hub for classic games, from mahjong to sudoku",
    "url": "https://www.theverge.com/games/1038099/chess-classic-games-expansion-ai",
    "date": "2026-11-21T14:00:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "MRAM Basics: How Magnetic Memory Is Replacing Embedded Flash",
+   "url": "https://www.allaboutcircuits.com/technical-articles/mram-basics-how-magnetic-memory-is-replacing-embedded-flash/",
+   "date": "2026-11-21T10:14:11.000Z"
   },
   {
    "source": "Ars Technica",
@@ -214,12 +214,6 @@
    "title": "Six AI-powered gadgets that could make your home office smarter",
    "url": "https://techcrunch.com/2026/11/20/6-ai-powered-gadgets-that-could-make-your-home-office-smarter/",
    "date": "2026-11-20T14:00:00.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Signal is blocking Gemini and Siri AI from reading your screen",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app",
-   "date": "2026-11-20T12:30:47.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -364,6 +358,12 @@
    "title": "The backlash about data centers might really just be about electricity",
    "url": "https://www.technologyreview.com/2026/11/09/1148194/the-backlash-about-data-centers-might-really-just-be-about-electricity/",
    "date": "2026-11-09T19:35:33.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Nancy Pelosi’s replacement is ready to regulate AI",
+   "url": "https://www.technologyreview.com/2026/11/09/1148182/nancy-pelosis-replacement-is-ready-to-regulate-ai/",
+   "date": "2026-11-09T17:05:43.000Z"
   }
  ]
 }
