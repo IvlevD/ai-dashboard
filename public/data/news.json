@@ -1,13 +1,181 @@
 {
- "asOf": "2026-11-24T13:23:47.000Z",
- "fetchedAt": "2026-11-24T13:44:13.519Z",
+ "asOf": "2026-11-24T22:27:52.000Z",
+ "fetchedAt": "2026-11-24T23:54:06.890Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
+   "source": "TechCrunch AI",
+   "title": "Jensen Huang still thinks a succession plan creates unnecessary hierarchy",
+   "url": "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy/",
+   "date": "2026-11-24T22:27:52.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "In all-hands meeting, Jensen Huang thanks White House and says he&#8217;s in therapy",
+   "url": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
+   "date": "2026-11-24T21:48:27.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Even the best AI agents struggle with everyday life",
+   "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
+   "date": "2026-11-24T21:33:29.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
+   "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
+   "date": "2026-11-24T21:32:38.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
+   "url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
+   "date": "2026-11-24T21:19:52.000Z"
+  },
+  {
    "source": "Hacker News",
-   "title": "Anthropic Breaks Below $83 IPO Price in Premarket Trading",
+   "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+   "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+   "date": "2026-11-24T21:02:22.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Frontier AI employees alarmed that unseen Open AI and Anthropic models are too powerful to release, report claims",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/frontier-ai-employees-alarmed-that-unseen-open-ai-and-anthropic-models-are-too-powerful-to-release-report-claims-worry-spreads-that-executives-are-out-of-touch-with-severity-of-risks-will-choose-profit-over-safety",
+   "date": "2026-11-24T21:00:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Jensen Huang reportedly tells Nvidia staff it&#8217;s ‘not true’ Trump got him rehired",
+   "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
+   "date": "2026-11-24T20:02:03.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "These are the four cheapest 32GB DDR5 memory kits we’ve found",
+   "url": "https://www.tomshardware.com/pc-components/ram/these-are-the-four-cheapest-32gb-ddr5-memory-kits-weve-found-save-up-to-usd110-on-kits-available-from-patriot-team-group-and-v-color-up-to-ddr5-6400",
+   "date": "2026-11-24T19:50:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Legendary Cooler Master Hyper 212 Halo CPU air cooler drops to an all-time low of $15 — keep your AMD or Intel processor running cool on the cheap",
+   "url": "https://www.tomshardware.com/pc-components/air-cooling/legendary-cooler-master-hyper-212-halo-cpu-air-cooler-drops-to-an-all-time-low-of-usd15-keep-your-amd-or-intel-processor-running-cool-on-the-cheap",
+   "date": "2026-11-24T18:53:17.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
+   "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
+   "date": "2026-11-24T18:30:42.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "David Fincher is being dragged for suspected use of AI in his latest film",
+   "url": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
+   "date": "2026-11-24T18:15:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "UK warns AI-driven cyberattacks are exposing years of weak security",
+   "url": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/",
+   "date": "2026-11-24T18:02:59.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Tidal will start banning AI-generated music next month",
+   "url": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
+   "date": "2026-11-24T17:17:09.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Weave (YC W25) is hiring ML, AI, product, & design engineers",
+   "url": "https://jobs.ashbyhq.com/weave-os",
+   "date": "2026-11-24T17:00:55.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Meta brings its Muse AI assistant directly into Instagram DMs",
+   "url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
+   "date": "2026-11-24T17:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Best Black Friday gaming GPU deals 2026",
+   "url": "https://www.tomshardware.com/pc-components/gpus/best-gaming-graphics-card-gpu-deals-nvidia-amd-intel",
+   "date": "2026-11-24T16:59:36.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming",
+   "url": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
+   "date": "2026-11-24T16:46:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Jensen Huang deepfakes are the hot new AI slop",
+   "url": "https://www.theverge.com/tech/1041222/jensen-huang-nvidia-scandal-deepfakes",
+   "date": "2026-11-24T16:30:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Saudi OpenAI eavesdropper who bugged company office had hundreds of private recordings",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/saudi-openai-eavesdropper-who-bugged-company-office-had-hundreds-of-private-recordings-was-in-frequent-communication-with-saudi-government-perp-had-dozens-of-recordings-of-discussions-of-trade-secrets",
+   "date": "2026-11-24T16:30:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Why a Crusoe investor is betting on solar and batteries to power future AI data centers",
+   "url": "https://techcrunch.com/2026/11/24/why-a-crusoe-investor-is-betting-on-solar-and-batteries-to-power-future-ai-data-centers/",
+   "date": "2026-11-24T16:10:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "The New York Times warns photographers not to update Photoshop over AI features",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
+   "date": "2026-11-24T16:09:23.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Pinterest will now let parents limit the AI-generated content their teens see",
+   "url": "https://techcrunch.com/2026/11/24/pinterest-will-now-let-parents-limit-the-ai-generated-content-their-teens-see/",
+   "date": "2026-11-24T16:02:37.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Reinstated Nvidia CEO Jensen Huang must still face China congressional and Senate Banking committees",
+   "url": "https://www.tomshardware.com/tech-industry/policy/reinstated-nvidia-ceo-jensen-huang-must-still-face-china-congressional-and-senate-banking-committees-senators-and-representatives-demand-answers-from-nvidia-ceo-on-national-security-threats-and-export-controls",
+   "date": "2026-11-24T16:00:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Amazon&#8217;s Decart acquisition is a bet on using software to narrow the silicon gap with Nvidia",
+   "url": "https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/",
+   "date": "2026-11-24T15:51:07.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Raising the stakes for enterprise networks with AI modernization",
+   "url": "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+   "date": "2026-11-24T15:15:16.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "A training engine for your local model, using your idle compute",
+   "url": "https://github.com/sous-labs/songe",
+   "date": "2026-11-24T15:03:40.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Jensen Huang confessed to more affairs before the board reinstated him as Nvidia CEO, report claims",
+   "url": "https://www.tomshardware.com/tech-industry/big-tech/jensen-huang-confessed-to-more-affairs-before-the-board-reinstated-him-as-nvidia-ceo-report-claims-contrite-chief-disclosed-at-least-two-additional-affairs-beyond-megaspeed-exec-and-nvidias-vp-of-health-care",
+   "date": "2026-11-24T14:24:38.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Anthropic breaks below $83 IPO price",
    "url": "https://www.bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading",
    "date": "2026-11-24T13:23:47.000Z"
   },
@@ -22,42 +190,6 @@
    "title": "Amazon says hackers&#039; AI agents found and exploited 0-day with little human input",
    "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
    "date": "2026-11-24T12:30:05.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Who in Washington owns and trades Nvidia stock",
-   "url": "https://www.kadoa.com/congress/insights/trump-nvidia",
-   "date": "2026-11-24T11:51:05.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Shared CXL memory pools come with steep software tax that could stall multi-server scaling",
-   "url": "https://www.tomshardware.com/pc-components/dram/shared-cxl-memory-pools-come-with-steep-software-tax-that-could-stall-multi-server-scaling-ut-arlington-shares-real-world-test-that-measured-four-servers-sharing-the-same-pool-at-sc26",
-   "date": "2026-11-24T11:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Nvidia engineer who quit over Jensen Huang's exit says he 'may have moved too quickly'",
-   "url": "https://www.tomshardware.com/tech-industry/nvidia-engineer-that-quit-in-response-to-jensen-huang-resignation-welcomes-ceo-back-i-may-have-moved-too-quickly-says-robotics-engineer-who-made-viral-post",
-   "date": "2026-11-24T11:00:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Jevons Paradox in AI: Cheaper Tokens Won't Pay for Capex",
-   "url": "https://philippdubach.com/posts/cheaper-ai-tokens-wont-pay-for-capex/",
-   "date": "2026-11-24T09:39:50.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "AMD EPYC Zen 6 vs. Zen 1 Performance: 12.1x Geo Mean in Less Than 10 Years",
-   "url": "https://www.phoronix.com/review/amd-epyc-9006-7601",
-   "date": "2026-11-24T05:15:22.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Declare is a UI language for you and your AI",
-   "url": "https://davidtemkin.github.io/declarelang/",
-   "date": "2026-11-24T02:36:56.000Z"
   },
   {
    "source": "The Verge AI",
@@ -108,18 +240,6 @@
    "date": "2026-11-23T21:09:37.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "MacBook Neo falls to all-time low $599 in Amazon Black Friday sale — 256GB Citrus model price matches its original launch (Update: now $649)",
-   "url": "https://www.tomshardware.com/laptops/macbook-neo-falls-to-all-time-low-usd599-in-amazon-black-friday-sale-256gb-citrus-model-price-matches-its-original-launch",
-   "date": "2026-11-23T21:09:03.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Jensen Huang returns to applause from employees at Nvidia HQ",
-   "url": "https://www.tomshardware.com/tech-industry/big-tech/jensen-huang-returns-to-applause-from-employees-at-nvidia-hq-some-employees-reportedly-disgruntled-by-return-saying-this-is-the-worst-outcome",
-   "date": "2026-11-23T21:00:00.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Nvidia employees greet Jensen Huang like a hero as he returns to company&#8217;s HQ",
    "url": "https://techcrunch.com/2026/11/23/nvidia-employees-greet-jensen-huang-like-a-hero-as-he-returns-to-companys-hq/",
@@ -132,46 +252,16 @@
    "date": "2026-11-23T20:00:00.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "How Jensen Huang ended up as Nvidia CEO again",
-   "url": "https://www.theverge.com/tech/1040428/nvidia-jensen-huang-ceo-return",
-   "date": "2026-11-23T19:57:18.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Electric Intel Core Ultra 7 270K Plus deal knocks it down to just $232",
-   "url": "https://www.tomshardware.com/pc-components/cpus/electric-intel-core-ultra-7-270k-plus-deal-knocks-it-down-to-just-usd232-25-percent-discount-marks-a-new-all-time-low-for-arrow-lake-refresh",
-   "date": "2026-11-23T19:24:52.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Google Search&#8217;s AI Mode can now tap into Drive and Wallet for more personalized responses",
    "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
    "date": "2026-11-23T19:14:46.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "Nothing’s upcoming Ear Note is a pair of earbuds with AI transcription",
-   "url": "https://www.theverge.com/gadgets/1040357/nothing-ear-note-earbuds-ai-recording",
-   "date": "2026-11-23T19:04:52.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Oregon and Virginia sue SpaceX over Grok’s porn deepfakes",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit",
-   "date": "2026-11-23T18:26:47.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Jensen Huang scheduled to testify next week in Senate following reinstatement as Nvidia CEO",
    "url": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/",
    "date": "2026-11-23T18:12:22.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Penguin shows off photonic memory box at SC26 that can expand AI accelerator capacity over optical links",
-   "url": "https://www.tomshardware.com/pc-components/dram/penguin-shows-off-photonic-memory-box-at-sc26-that-can-expand-ai-accelerator-capacity-over-optical-links-device-sports-up-to-576gb-of-hbm3e-customer-samples-expected-in-2027",
-   "date": "2026-11-23T18:00:00.000Z"
   },
   {
    "source": "MIT Tech Review AI",
@@ -184,108 +274,6 @@
    "title": "Amazon snaps up Decart&#8217;s AI optimization tech for $7.5B as it prepares to sell Trainium chips",
    "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
    "date": "2026-11-23T17:14:23.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "AMD's top-performing Ryzen 9850X3D is now the same price as the 9800X3D, an all-time low",
-   "url": "https://www.tomshardware.com/pc-components/cpus/amds-top-performing-ryzen-9800x3d-is-down-to-its-lowest-price-ever-at-usd399-get-the-fastest-gaming-cpu-and-save-usd80-off-list-price",
-   "date": "2026-11-23T17:00:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Jensen Huang isn&#8217;t out of the woods yet",
-   "url": "https://techcrunch.com/2026/11/23/jensen-huang-isnt-out-of-the-woods-yet/",
-   "date": "2026-11-23T16:57:40.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Trump reportedly called into Nvidia board meeting to advocate for Huang&#8217;s return",
-   "url": "https://techcrunch.com/2026/11/23/trump-reportedly-called-into-nvidia-board-meeting-to-advocate-for-huangs-return/",
-   "date": "2026-11-23T16:39:10.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "White House brags that Trump was ‘totally involved’ in getting Jensen reinstated",
-   "url": "https://www.theverge.com/policy/1040096/trump-nvidia-jensen-huang-reinstated",
-   "date": "2026-11-23T16:30:11.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Tech leaders are celebrating Jensen Huang’s return",
-   "url": "https://www.theverge.com/tech/1040069/jensen-huang-return-elon-musk-sam-altman-yay",
-   "date": "2026-11-23T16:14:04.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Trump endorses Jensen Huang&#8217;s return to Nvidia, says US has no evidence of wrongdoing",
-   "url": "https://techcrunch.com/2026/11/23/trump-endorses-jensen-huangs-return-to-nvidia-says-us-has-no-evidence-of-wrongdoing/",
-   "date": "2026-11-23T15:04:01.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Sierra doubles valuation to $30B within six months as demand for AI in CX takes off",
-   "url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
-   "date": "2026-11-23T14:43:03.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Nvidia reverses course and brings Jensen Huang back as CEO",
-   "url": "https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/",
-   "date": "2026-11-23T14:21:59.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Nvidia reinstates Jensen Huang as CEO following unanimous vote by company board",
-   "url": "https://www.tomshardware.com/tech-industry/nvidia-reinstates-jensen-huang-as-ceo-following-unanimous-vote-by-company-board-11-day-exit-from-company-saw-stock-prices-fall-by-24-percent-after-affair-scandal",
-   "date": "2026-11-23T14:14:34.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Nvidia Reinstates Jensen Huang as CEO",
-   "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
-   "date": "2026-11-23T14:00:18.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IPO",
-   "url": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
-   "date": "2026-11-23T01:25:53.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "OpenAI’s chief scientist has thoughts on how to limit AI development",
-   "url": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
-   "date": "2026-11-22T21:14:07.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Why data centers are at the center of the Big Tech backlash",
-   "url": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/",
-   "date": "2026-11-22T18:08:43.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
-   "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
-   "date": "2026-11-21T21:37:10.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "A tale of two Nvidias",
-   "url": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
-   "date": "2026-11-21T21:07:42.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Here are the top AI agents that can live in your text messages",
-   "url": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
-   "date": "2026-11-21T17:00:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Is selling an AI version of your face to this microdrama startup the future of Hollywood?",
-   "url": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
-   "date": "2026-11-21T16:00:00.000Z"
   },
   {
    "source": "Ars Technica",
@@ -364,6 +352,18 @@
    "title": "Building AI that can work across the enterprise",
    "url": "https://www.technologyreview.com/2026/11/16/1146070/building-ai-that-can-work-across-the-enterprise/",
    "date": "2026-11-16T13:00:00.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Windows 0-day dropped by disgruntled researcher hands hackers System rights",
+   "url": "https://arstechnica.com/security/2026/11/windows-0-day-dropped-by-disgruntled-researcher-hands-hackers-system-rights/",
+   "date": "2026-11-13T16:26:32.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility",
+   "url": "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/",
+   "date": "2026-11-12T20:16:24.000Z"
   }
  ]
 }
