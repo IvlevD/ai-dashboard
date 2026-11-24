@@ -1,21 +1,213 @@
 {
- "asOf": "2026-11-23T11:59:00.000Z",
- "fetchedAt": "2026-11-23T12:42:59.804Z",
+ "asOf": "2026-11-23T22:25:12.000Z",
+ "fetchedAt": "2026-11-24T02:13:35.035Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
+   "source": "The Verge AI",
+   "title": "Trump engineered a risky comeback for Jensen Huang",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated",
+   "date": "2026-11-23T22:25:12.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Nvidia CEO Jensen Huang is back. What happens next?",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
+   "date": "2026-11-23T22:10:32.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Welcome to elite impunity, Jensen Huang",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1040819/welcome-to-elite-impunity-jensen-huang",
+   "date": "2026-11-23T22:09:26.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
+   "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
+   "date": "2026-11-23T22:05:50.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
+   "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
+   "date": "2026-11-23T22:02:05.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Elon Musk and others rejoice as Jensen Huang is reinstated at Nvidia amid scandal",
+   "url": "https://techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal/",
+   "date": "2026-11-23T21:47:41.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Shirudo: OpenAI and Cisco's open-source runtime for shielding unpatched Linux",
+   "url": "https://openai.com/index/introducing-shirudo/",
+   "date": "2026-11-23T21:30:41.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Megaspeed, the company at the center of the Jensen Huang scandal, appears headed for a US blacklist",
+   "url": "https://techcrunch.com/2026/11/23/megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-for-a-u-s-blacklist/",
+   "date": "2026-11-23T21:25:42.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "AI data centers throw another wrench into chaotic UN climate talks",
+   "url": "https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit",
+   "date": "2026-11-23T21:09:37.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "MacBook Neo falls to all-time low $599 in Amazon Black Friday sale — 256GB Citrus model price matches its original launch (Update: now $649)",
+   "url": "https://www.tomshardware.com/laptops/macbook-neo-falls-to-all-time-low-usd599-in-amazon-black-friday-sale-256gb-citrus-model-price-matches-its-original-launch",
+   "date": "2026-11-23T21:09:03.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Jensen Huang returns to applause from employees at Nvidia HQ",
+   "url": "https://www.tomshardware.com/tech-industry/big-tech/jensen-huang-returns-to-applause-from-employees-at-nvidia-hq-some-employees-reportedly-disgruntled-by-return-saying-this-is-the-worst-outcome",
+   "date": "2026-11-23T21:00:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Nvidia employees greet Jensen Huang like a hero as he returns to company&#8217;s HQ",
+   "url": "https://techcrunch.com/2026/11/23/nvidia-employees-greet-jensen-huang-like-a-hero-as-he-returns-to-companys-hq/",
+   "date": "2026-11-23T20:38:53.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Claude AI can review pull requests and ship fixes on its own now",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
+   "date": "2026-11-23T20:00:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "How Jensen Huang ended up as Nvidia CEO again",
+   "url": "https://www.theverge.com/tech/1040428/nvidia-jensen-huang-ceo-return",
+   "date": "2026-11-23T19:57:18.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Electric Intel Core Ultra 7 270K Plus deal knocks it down to just $232",
+   "url": "https://www.tomshardware.com/pc-components/cpus/electric-intel-core-ultra-7-270k-plus-deal-knocks-it-down-to-just-usd232-25-percent-discount-marks-a-new-all-time-low-for-arrow-lake-refresh",
+   "date": "2026-11-23T19:24:52.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Google Search&#8217;s AI Mode can now tap into Drive and Wallet for more personalized responses",
+   "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
+   "date": "2026-11-23T19:14:46.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Nothing’s upcoming Ear Note is a pair of earbuds with AI transcription",
+   "url": "https://www.theverge.com/gadgets/1040357/nothing-ear-note-earbuds-ai-recording",
+   "date": "2026-11-23T19:04:52.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Oregon and Virginia sue SpaceX over Grok’s porn deepfakes",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit",
+   "date": "2026-11-23T18:26:47.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Jensen Huang scheduled to testify next week in Senate following reinstatement as Nvidia CEO",
+   "url": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/",
+   "date": "2026-11-23T18:12:22.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Penguin shows off photonic memory box at SC26 that can expand AI accelerator capacity over optical links",
+   "url": "https://www.tomshardware.com/pc-components/dram/penguin-shows-off-photonic-memory-box-at-sc26-that-can-expand-ai-accelerator-capacity-over-optical-links-device-sports-up-to-576gb-of-hbm3e-customer-samples-expected-in-2027",
+   "date": "2026-11-23T18:00:00.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
+   "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
+   "date": "2026-11-23T17:36:08.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Amazon snaps up Decart&#8217;s AI optimization tech for $7.5B as it prepares to sell Trainium chips",
+   "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
+   "date": "2026-11-23T17:14:23.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "AMD's top-performing Ryzen 9850X3D is now the same price as the 9800X3D, an all-time low",
+   "url": "https://www.tomshardware.com/pc-components/cpus/amds-top-performing-ryzen-9800x3d-is-down-to-its-lowest-price-ever-at-usd399-get-the-fastest-gaming-cpu-and-save-usd80-off-list-price",
+   "date": "2026-11-23T17:00:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Jensen Huang isn&#8217;t out of the woods yet",
+   "url": "https://techcrunch.com/2026/11/23/jensen-huang-isnt-out-of-the-woods-yet/",
+   "date": "2026-11-23T16:57:40.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Trump reportedly called into Nvidia board meeting to advocate for Huang&#8217;s return",
+   "url": "https://techcrunch.com/2026/11/23/trump-reportedly-called-into-nvidia-board-meeting-to-advocate-for-huangs-return/",
+   "date": "2026-11-23T16:39:10.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "White House brags that Trump was ‘totally involved’ in getting Jensen reinstated",
+   "url": "https://www.theverge.com/policy/1040096/trump-nvidia-jensen-huang-reinstated",
+   "date": "2026-11-23T16:30:11.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Tech leaders are celebrating Jensen Huang’s return",
+   "url": "https://www.theverge.com/tech/1040069/jensen-huang-return-elon-musk-sam-altman-yay",
+   "date": "2026-11-23T16:14:04.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Trump endorses Jensen Huang&#8217;s return to Nvidia, says US has no evidence of wrongdoing",
+   "url": "https://techcrunch.com/2026/11/23/trump-endorses-jensen-huangs-return-to-nvidia-says-us-has-no-evidence-of-wrongdoing/",
+   "date": "2026-11-23T15:04:01.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Sierra doubles valuation to $30B within six months as demand for AI in CX takes off",
+   "url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
+   "date": "2026-11-23T14:43:03.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Nvidia reverses course and brings Jensen Huang back as CEO",
+   "url": "https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/",
+   "date": "2026-11-23T14:21:59.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Nvidia reinstates Jensen Huang as CEO following unanimous vote by company board",
+   "url": "https://www.tomshardware.com/tech-industry/nvidia-reinstates-jensen-huang-as-ceo-following-unanimous-vote-by-company-board-11-day-exit-from-company-saw-stock-prices-fall-by-24-percent-after-affair-scandal",
+   "date": "2026-11-23T14:14:34.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Nvidia Reinstates Jensen Huang as CEO",
+   "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+   "date": "2026-11-23T14:00:18.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "AI server makers hike prices up to 45% months after contracts are signed as RAM shortage triples memory-heavy CPU node costs",
+   "url": "https://www.tomshardware.com/tech-industry/big-tech/ai-server-makers-hike-prices-up-to-45-percent-months-after-contracts-are-signed-as-ram-shortage-triples-memory-heavy-cpu-node-costs-financial-firms-still-pay-up-as-the-compute-is-valuable",
+   "date": "2026-11-23T12:30:00.000Z"
+  },
+  {
    "source": "Tom's Hardware",
    "title": "President Trump says Nvidia board rehiring Jensen Huang would be best for the company and US",
    "url": "https://www.tomshardware.com/tech-industry/big-tech/president-trump-says-nvidia-board-rehiring-jensen-huang-would-be-best-for-the-company-and-the-us-treasury-sec-bessent-walks-back-outsider-ceo-comments-claims-huang-is-technically-an-outsider-now",
    "date": "2026-11-23T11:59:00.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Meta Muse can do your Black Friday shopping at Walmart",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1039874/walmart-agent-gateway-meta-muse-black-friday",
-   "date": "2026-11-23T11:00:00.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -42,70 +234,16 @@
    "date": "2026-11-23T01:25:53.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "We haven’t seen the last of the major tech outages",
-   "url": "https://www.theverge.com/tech/1039851/major-tech-outages",
-   "date": "2026-11-22T22:48:02.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "OpenAI’s chief scientist has thoughts on how to limit AI development",
    "url": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
    "date": "2026-11-22T21:14:07.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
-   "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
-   "date": "2026-11-22T21:01:16.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Why data centers are at the center of the Big Tech backlash",
    "url": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/",
    "date": "2026-11-22T18:08:43.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Binding of Isaac developer removes AI music from Repentance Plus",
-   "url": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
-   "date": "2026-11-22T17:25:20.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Show HN: I built a game where you are an LLM's subagent",
-   "url": "https://github.com/gulivan/worker755",
-   "date": "2026-11-22T13:56:58.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "TSMC reportedly pauses shipments to Chinese designers after U.S. export rules flag decade-old 16nm and 14nm nodes",
-   "url": "https://www.tomshardware.com/tech-industry/policy/tsmc-reportedly-pauses-shipments-to-chinese-designers-after-u-s-export-rules-flag-decade-old-16nm-and-14nm-nodes-new-bis-controls-threaten-smartphone-tv-and-automotive-chips",
-   "date": "2026-11-22T13:30:00.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "The vibe-coding revolution is coming to all the gadgets",
-   "url": "https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera",
-   "date": "2026-11-22T13:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "AI agents design an entirely new CPU architecture from scratch, startup claims",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-agents-design-an-entirely-new-cpu-architecture-from-scratch-startup-claims-frostbite-posts-4-59x-the-performance-per-watt-of-an-in-order-core-in-pre-silicon-tests",
-   "date": "2026-11-22T13:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Moore Threads' next 'Lushan' gaming GPU could pack a record 64GB of VRAM",
-   "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-next-lushan-gaming-gpu-could-pack-a-record-64gb-of-vram-doubles-the-rtx-5090s-32gb-lofty-claims-of-15x-gaming-and-50x-ray-tracing-over-mtt-s80",
-   "date": "2026-11-22T12:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Lenders back SpaceX's $43 billion Nvidia GPU deal but worry the collateral could end up in orbit, making them impossible to reclaim if Musk defaults",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/lenders-back-spacexs-usd43-billion-nvidia-gpu-deal-but-worry-the-collateral-could-end-up-in-orbit-making-it-impossible-to-reclaim-if-musk-defaults-five-year-hell-or-high-water-lease-may-lack-a-written-earth-only-guarantee",
-   "date": "2026-11-22T12:00:00.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -120,12 +258,6 @@
    "date": "2026-11-21T21:07:42.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "The UN fails to agree on rules regulating ‘killer robots’",
-   "url": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
-   "date": "2026-11-21T20:03:37.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Here are the top AI agents that can live in your text messages",
    "url": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
@@ -138,46 +270,10 @@
    "date": "2026-11-21T16:00:00.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "Can Anthropic afford to put safety first?",
-   "url": "https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure",
-   "date": "2026-11-21T15:00:00.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Chess.com’s next move is a new hub for classic games, from mahjong to sudoku",
-   "url": "https://www.theverge.com/games/1038099/chess-classic-games-expansion-ai",
-   "date": "2026-11-21T14:00:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "MRAM Basics: How Magnetic Memory Is Replacing Embedded Flash",
-   "url": "https://www.allaboutcircuits.com/technical-articles/mram-basics-how-magnetic-memory-is-replacing-embedded-flash/",
-   "date": "2026-11-21T10:14:11.000Z"
-  },
-  {
    "source": "Ars Technica",
    "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
    "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
    "date": "2026-11-20T20:59:08.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Daniel Ek backs AI researcher&#8217;s fusion power startup. Here&#8217;s what they&#8217;re building.",
-   "url": "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/",
-   "date": "2026-11-20T19:53:41.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "AI claimed a solution to the 167-year-old Riemann hypothesis — and a human did, too",
-   "url": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
-   "date": "2026-11-20T19:32:08.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Trump threatens ‘tremendous tax’ for moving AI data centers outside the US",
-   "url": "https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax",
-   "date": "2026-11-20T18:50:19.000Z"
   },
   {
    "source": "MIT Tech Review AI",
@@ -186,88 +282,10 @@
    "date": "2026-11-20T18:15:15.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "Chips can survive the space environment — can their financing?",
-   "url": "https://techcrunch.com/2026/11/20/chips-can-survive-the-space-environment-can-their-financing/",
-   "date": "2026-11-20T17:40:01.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Anthropic mathematician claims to have solved prestigious Millennium Prize problem with Claude",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem",
-   "date": "2026-11-20T16:34:13.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "The fallout from Nvidia’s Jensen Huang scandal continues",
-   "url": "https://techcrunch.com/podcast/the-fallout-from-nvidias-jensen-huang-scandal-continues/",
-   "date": "2026-11-20T14:55:44.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "The week everything fell apart",
-   "url": "https://www.theverge.com/podcast/1038419/outage-outlook-ground-stop-tech-failure-vergecast",
-   "date": "2026-11-20T14:06:59.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Six AI-powered gadgets that could make your home office smarter",
-   "url": "https://techcrunch.com/2026/11/20/6-ai-powered-gadgets-that-could-make-your-home-office-smarter/",
-   "date": "2026-11-20T14:00:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Apple may be developing its own AI agent that runs your Mac",
-   "url": "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/",
-   "date": "2026-11-20T00:56:01.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Anthropic&#8217;s 7 founders cashed out nearly $2B in record-breaking IPO",
-   "url": "https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo/",
-   "date": "2026-11-20T00:43:50.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Meta&#8217;s new Muse Charm device may cost $300",
-   "url": "https://techcrunch.com/2026/11/19/metas-new-muse-charm-device-may-cost-300/",
-   "date": "2026-11-19T21:58:06.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "These tech outages are giving Y2K, AI agent style",
-   "url": "https://techcrunch.com/2026/11/19/these-tech-outages-are-giving-y2k-ai-agent-style/",
-   "date": "2026-11-19T21:42:31.000Z"
-  },
-  {
    "source": "Ars Technica",
    "title": "Man hired by Russia spied on Silicon Valley tech and defense company, feds say",
    "url": "https://arstechnica.com/security/2026/11/man-charged-with-spying-on-silicon-valley-tech-and-defense-company-for-russia/",
    "date": "2026-11-19T20:29:46.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "The unfolding Jensen Huang scandal: a timeline",
-   "url": "https://techcrunch.com/2026/11/19/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-   "date": "2026-11-19T20:18:49.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Anthropic&#8217;s IPO could deliver $156B to charity",
-   "url": "https://techcrunch.com/2026/11/19/anthropics-ipo-could-deliver-156-billion-to-charity/",
-   "date": "2026-11-19T19:10:45.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Google gives Gemini the ability to use your Mac for you",
-   "url": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/",
-   "date": "2026-11-19T18:09:11.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Meta’s AI agent Muse is mixing up conversations and could be exposing private data, report says",
-   "url": "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/",
-   "date": "2026-11-19T17:38:40.000Z"
   },
   {
    "source": "Ars Technica",
@@ -346,24 +364,6 @@
    "title": "Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI",
    "url": "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/",
    "date": "2026-11-10T21:12:59.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Vulnerability that lets hackers SSH into Linux devices is under active exploitation",
-   "url": "https://arstechnica.com/security/2026/11/vulnerability-that-lets-hackers-ssh-into-linux-devices-is-under-active-exploitation/",
-   "date": "2026-11-09T19:41:34.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "The backlash about data centers might really just be about electricity",
-   "url": "https://www.technologyreview.com/2026/11/09/1148194/the-backlash-about-data-centers-might-really-just-be-about-electricity/",
-   "date": "2026-11-09T19:35:33.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Nancy Pelosi’s replacement is ready to regulate AI",
-   "url": "https://www.technologyreview.com/2026/11/09/1148182/nancy-pelosis-replacement-is-ready-to-regulate-ai/",
-   "date": "2026-11-09T17:05:43.000Z"
   }
  ]
 }
