@@ -1,10 +1,64 @@
 {
- "asOf": "2026-11-23T22:25:12.000Z",
- "fetchedAt": "2026-11-24T02:13:35.035Z",
+ "asOf": "2026-11-24T13:23:47.000Z",
+ "fetchedAt": "2026-11-24T13:44:13.519Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "Hacker News",
+   "title": "Anthropic Breaks Below $83 IPO Price in Premarket Trading",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading",
+   "date": "2026-11-24T13:23:47.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "LLM agents work for their parent companies, not for you",
+   "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
+   "date": "2026-11-24T12:40:15.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Amazon says hackers&#039; AI agents found and exploited 0-day with little human input",
+   "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
+   "date": "2026-11-24T12:30:05.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Who in Washington owns and trades Nvidia stock",
+   "url": "https://www.kadoa.com/congress/insights/trump-nvidia",
+   "date": "2026-11-24T11:51:05.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Shared CXL memory pools come with steep software tax that could stall multi-server scaling",
+   "url": "https://www.tomshardware.com/pc-components/dram/shared-cxl-memory-pools-come-with-steep-software-tax-that-could-stall-multi-server-scaling-ut-arlington-shares-real-world-test-that-measured-four-servers-sharing-the-same-pool-at-sc26",
+   "date": "2026-11-24T11:30:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Nvidia engineer who quit over Jensen Huang's exit says he 'may have moved too quickly'",
+   "url": "https://www.tomshardware.com/tech-industry/nvidia-engineer-that-quit-in-response-to-jensen-huang-resignation-welcomes-ceo-back-i-may-have-moved-too-quickly-says-robotics-engineer-who-made-viral-post",
+   "date": "2026-11-24T11:00:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Jevons Paradox in AI: Cheaper Tokens Won't Pay for Capex",
+   "url": "https://philippdubach.com/posts/cheaper-ai-tokens-wont-pay-for-capex/",
+   "date": "2026-11-24T09:39:50.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "AMD EPYC Zen 6 vs. Zen 1 Performance: 12.1x Geo Mean in Less Than 10 Years",
+   "url": "https://www.phoronix.com/review/amd-epyc-9006-7601",
+   "date": "2026-11-24T05:15:22.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Declare is a UI language for you and your AI",
+   "url": "https://davidtemkin.github.io/declarelang/",
+   "date": "2026-11-24T02:36:56.000Z"
+  },
   {
    "source": "The Verge AI",
    "title": "Trump engineered a risky comeback for Jensen Huang",
@@ -40,12 +94,6 @@
    "title": "Elon Musk and others rejoice as Jensen Huang is reinstated at Nvidia amid scandal",
    "url": "https://techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal/",
    "date": "2026-11-23T21:47:41.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Shirudo: OpenAI and Cisco's open-source runtime for shielding unpatched Linux",
-   "url": "https://openai.com/index/introducing-shirudo/",
-   "date": "2026-11-23T21:30:41.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -198,36 +246,6 @@
    "date": "2026-11-23T14:00:18.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "AI server makers hike prices up to 45% months after contracts are signed as RAM shortage triples memory-heavy CPU node costs",
-   "url": "https://www.tomshardware.com/tech-industry/big-tech/ai-server-makers-hike-prices-up-to-45-percent-months-after-contracts-are-signed-as-ram-shortage-triples-memory-heavy-cpu-node-costs-financial-firms-still-pay-up-as-the-compute-is-valuable",
-   "date": "2026-11-23T12:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "President Trump says Nvidia board rehiring Jensen Huang would be best for the company and US",
-   "url": "https://www.tomshardware.com/tech-industry/big-tech/president-trump-says-nvidia-board-rehiring-jensen-huang-would-be-best-for-the-company-and-the-us-treasury-sec-bessent-walks-back-outsider-ceo-comments-claims-huang-is-technically-an-outsider-now",
-   "date": "2026-11-23T11:59:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Homelabber's $3,500 build straps four 32GB Nvidia V100s to a Lenovo mini PC for 128GB of VRAM",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/homelabbers-usd3-500-build-straps-four-32gb-nvidia-v100s-to-a-lenovo-mini-pc-for-128gb-of-vram-coreboot-oculink-docks-and-a-solder-bridge-unlock-285-tokens-sec-in-qwen3-8-27b",
-   "date": "2026-11-23T11:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Canadian scalper places 40+ Nvidia RTX 5090s on Facebook Marketplace for over $6,600 apiece",
-   "url": "https://www.tomshardware.com/pc-components/gpus/canadian-scalper-places-40-nvidia-rtx-5090s-on-facebook-marketplace-for-over-usd6-600-apiece-ironically-still-cheaper-than-memory-expresss-10-000-cad-retail-price-purportedly-selling-every-unit-quite-quickly",
-   "date": "2026-11-23T10:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Anthropic researcher tunes chess software to turn a 200 MHz Pentium Pro into a behemoth that would handily defeat Kasparov and Carlsen",
-   "url": "https://www.tomshardware.com/video-games/retro-gaming/anthropic-researcher-tunes-chess-software-to-turn-a-200-mhz-pentium-pro-into-a-behemoth-that-would-handily-defeat-kasparov-and-carlsen-1995-pc-with-64-mb-of-ram-would-crush-kasparov-9-times-out-of-10",
-   "date": "2026-11-23T10:00:00.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IPO",
    "url": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
@@ -346,24 +364,6 @@
    "title": "Building AI that can work across the enterprise",
    "url": "https://www.technologyreview.com/2026/11/16/1146070/building-ai-that-can-work-across-the-enterprise/",
    "date": "2026-11-16T13:00:00.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Windows 0-day dropped by disgruntled researcher hands hackers System rights",
-   "url": "https://arstechnica.com/security/2026/11/windows-0-day-dropped-by-disgruntled-researcher-hands-hackers-system-rights/",
-   "date": "2026-11-13T16:26:32.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility",
-   "url": "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/",
-   "date": "2026-11-12T20:16:24.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI",
-   "url": "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/",
-   "date": "2026-11-10T21:12:59.000Z"
   }
  ]
 }
