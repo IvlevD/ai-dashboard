@@ -1,10 +1,136 @@
 {
- "asOf": "2026-11-25T00:12:02.000Z",
- "fetchedAt": "2026-11-25T08:35:36.782Z",
+ "asOf": "2026-11-25T18:38:29.000Z",
+ "fetchedAt": "2026-11-25T19:17:28.085Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "Ars Technica",
+   "title": "Backblaze explains why it&#039;s sharing customer information with advertisers",
+   "url": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
+   "date": "2026-11-25T18:38:29.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
+   "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
+   "date": "2026-11-25T18:11:46.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
+   "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
+   "date": "2026-11-25T17:44:51.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
+   "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
+   "date": "2026-11-25T17:35:58.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Save $200 with surprising deals on new Nvidia RTX Spark-powered Asus ProArt P14 laptops",
+   "url": "https://www.tomshardware.com/laptops/save-usd200-with-surprising-deals-on-new-nvidia-rtx-spark-powered-asus-proart-p14-laptops-both-24gb-and-32gb-configurations-are-already-on-sale",
+   "date": "2026-11-25T16:58:33.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Lawsuit alleges Trump strong-armed Intel",
+   "url": "https://www.tomshardware.com/tech-industry/policy/lawsuit-reveals-trumps-alleged-strong-arming-of-intel-troubled-chipmaker-allegedly-forced-to-give-white-house-10-percent-stake-for-release-of-chips-act-funds",
+   "date": "2026-11-25T16:39:23.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Nothing offers a full look at its AI earbuds and charging case",
+   "url": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
+   "date": "2026-11-25T16:00:59.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
+   "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
+   "date": "2026-11-25T15:41:43.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "7 new Intel Nova Lake-S Core Ultra 4000-series CPUs detailed in new leak",
+   "url": "https://www.tomshardware.com/pc-components/cpus/7-new-intel-nova-lake-s-core-ultra-4000-series-cpus-detailed-in-new-leak-lineup-includes-5-5ghz-ultra-9-4970k-bfc-ahead-of-the-expected-february-2027-release",
+   "date": "2026-11-25T15:30:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Amazon is reportedly in talks to end Muse AI shopping block",
+   "url": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
+   "date": "2026-11-25T14:12:33.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
+   "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
+   "date": "2026-11-25T14:10:18.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Buying single sticks of DDR5 memory can save you more than buying a kit",
+   "url": "https://www.tomshardware.com/pc-components/ddr5/buying-single-sticks-of-ddr5-memory-can-save-you-more-than-buying-a-kit-16gb-kits-are-less-than-half-the-price-of-2-x-16gb-at-amazon-and-newegg",
+   "date": "2026-11-25T13:43:08.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Has vibe coding made open source the new normal for synths?",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
+   "date": "2026-11-25T13:00:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
+   "url": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
+   "date": "2026-11-25T13:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "The state of China's memory industry in 2026",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/the-state-of-chinas-memory-industry-in-2026-cxmt-and-ymtc-are-booming-but-hbm-remains-a-headache",
+   "date": "2026-11-25T13:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Google DeepMind AI engineers conjure mathematical proof of Signal's encryption protocol",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/google-deepmind-ai-engineers-conjure-mathematical-proof-of-signals-encryption-protocol-alphaproof-code-framework-powered-human-bot-cooperation-for-speedy-work",
+   "date": "2026-11-25T12:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "AMD's Radeon RX 9060 XT sets new GPU frequency world record of 4.837 GHz",
+   "url": "https://www.tomshardware.com/pc-components/gpus/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-of-4-837-ghz-amd-overclocking-team-pushes-mid-range-rdna-4-gpu-to-the-max-under-liquid-nitrogen",
+   "date": "2026-11-25T11:30:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "This Acer Nitro V laptop with Nvidia RTX 5060 GPU is $1,049 at Best Buy",
+   "url": "https://www.tomshardware.com/laptops/gaming-laptops/this-acer-nitro-v-laptop-with-nvidia-rtx-5060-gpu-is-usd1-049-at-best-buy-16-inch-boasts-16gb-ddr5-ram-and-a-512gb-ssd",
+   "date": "2026-11-25T11:22:34.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "AI is straining America’s open records systems",
+   "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
+   "date": "2026-11-25T10:00:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
+   "url": "https://gpu-demo-gallery.pages.dev/",
+   "date": "2026-11-25T04:31:48.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
+   "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being",
+   "date": "2026-11-25T02:34:21.000Z"
+  },
   {
    "source": "TechCrunch AI",
    "title": "Yale&#8217;s Sonnenfeld: Nvidia is a &#8216;detriment&#8217; to US industrial might — not a champion",
@@ -42,28 +168,10 @@
    "date": "2026-11-24T21:19:52.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Frontier AI employees alarmed that unseen Open AI and Anthropic models are too powerful to release, report claims",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/frontier-ai-employees-alarmed-that-unseen-open-ai-and-anthropic-models-are-too-powerful-to-release-report-claims-worry-spreads-that-executives-are-out-of-touch-with-severity-of-risks-will-choose-profit-over-safety",
-   "date": "2026-11-24T21:00:00.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "Jensen Huang reportedly tells Nvidia staff it&#8217;s ‘not true’ Trump got him rehired",
    "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
    "date": "2026-11-24T20:02:03.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "These are the four cheapest 32GB DDR5 memory kits we’ve found",
-   "url": "https://www.tomshardware.com/pc-components/ram/these-are-the-four-cheapest-32gb-ddr5-memory-kits-weve-found-save-up-to-usd110-on-kits-available-from-patriot-team-group-and-v-color-up-to-ddr5-6400",
-   "date": "2026-11-24T19:50:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Legendary Cooler Master Hyper 212 Halo CPU air cooler drops to an all-time low of $15 — keep your AMD or Intel processor running cool on the cheap",
-   "url": "https://www.tomshardware.com/pc-components/air-cooling/legendary-cooler-master-hyper-212-halo-cpu-air-cooler-drops-to-an-all-time-low-of-usd15-keep-your-amd-or-intel-processor-running-cool-on-the-cheap",
-   "date": "2026-11-24T18:53:17.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -96,12 +204,6 @@
    "date": "2026-11-24T17:00:00.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Best Black Friday gaming GPU deals 2026",
-   "url": "https://www.tomshardware.com/pc-components/gpus/best-gaming-graphics-card-gpu-deals-nvidia-amd-intel",
-   "date": "2026-11-24T16:59:36.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming",
    "url": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
@@ -111,12 +213,6 @@
    "source": "The Verge AI",
    "title": "Jensen Huang deepfakes are the hot new AI slop",
    "url": "https://www.theverge.com/tech/1041222/jensen-huang-nvidia-scandal-deepfakes",
-   "date": "2026-11-24T16:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Saudi OpenAI eavesdropper who bugged company office had hundreds of private recordings",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/saudi-openai-eavesdropper-who-bugged-company-office-had-hundreds-of-private-recordings-was-in-frequent-communication-with-saudi-government-perp-had-dozens-of-recordings-of-discussions-of-trade-secrets",
    "date": "2026-11-24T16:30:00.000Z"
   },
   {
@@ -138,22 +234,10 @@
    "date": "2026-11-24T16:02:37.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Reinstated Nvidia CEO Jensen Huang must still face China congressional and Senate Banking committees",
-   "url": "https://www.tomshardware.com/tech-industry/policy/reinstated-nvidia-ceo-jensen-huang-must-still-face-china-congressional-and-senate-banking-committees-senators-and-representatives-demand-answers-from-nvidia-ceo-on-national-security-threats-and-export-controls",
-   "date": "2026-11-24T16:00:00.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Amazon&#8217;s Decart acquisition is a bet on using software to narrow the silicon gap with Nvidia",
    "url": "https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/",
    "date": "2026-11-24T15:51:07.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Jensen Huang confessed to more affairs before the board reinstated him as Nvidia CEO, report claims",
-   "url": "https://www.tomshardware.com/tech-industry/big-tech/jensen-huang-confessed-to-more-affairs-before-the-board-reinstated-him-as-nvidia-ceo-report-claims-contrite-chief-disclosed-at-least-two-additional-affairs-beyond-megaspeed-exec-and-nvidias-vp-of-health-care",
-   "date": "2026-11-24T14:24:38.000Z"
   },
   {
    "source": "Ars Technica",
@@ -168,18 +252,6 @@
    "date": "2026-11-23T22:25:12.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "Nvidia CEO Jensen Huang is back. What happens next?",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
-   "date": "2026-11-23T22:10:32.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Welcome to elite impunity, Jensen Huang",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1040819/welcome-to-elite-impunity-jensen-huang",
-   "date": "2026-11-23T22:09:26.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
    "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
@@ -190,48 +262,6 @@
    "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
    "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
    "date": "2026-11-23T22:02:05.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Elon Musk and others rejoice as Jensen Huang is reinstated at Nvidia amid scandal",
-   "url": "https://techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal/",
-   "date": "2026-11-23T21:47:41.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Megaspeed, the company at the center of the Jensen Huang scandal, appears headed for a US blacklist",
-   "url": "https://techcrunch.com/2026/11/23/megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-for-a-u-s-blacklist/",
-   "date": "2026-11-23T21:25:42.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "AI data centers throw another wrench into chaotic UN climate talks",
-   "url": "https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit",
-   "date": "2026-11-23T21:09:37.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Nvidia employees greet Jensen Huang like a hero as he returns to company&#8217;s HQ",
-   "url": "https://techcrunch.com/2026/11/23/nvidia-employees-greet-jensen-huang-like-a-hero-as-he-returns-to-companys-hq/",
-   "date": "2026-11-23T20:38:53.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Claude AI can review pull requests and ship fixes on its own now",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
-   "date": "2026-11-23T20:00:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Google Search&#8217;s AI Mode can now tap into Drive and Wallet for more personalized responses",
-   "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
-   "date": "2026-11-23T19:14:46.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Jensen Huang scheduled to testify next week in Senate following reinstatement as Nvidia CEO",
-   "url": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/",
-   "date": "2026-11-23T18:12:22.000Z"
   },
   {
    "source": "MIT Tech Review AI",
@@ -334,36 +364,6 @@
    "title": "Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI",
    "url": "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/",
    "date": "2026-11-10T21:12:59.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Vulnerability that lets hackers SSH into Linux devices is under active exploitation",
-   "url": "https://arstechnica.com/security/2026/11/vulnerability-that-lets-hackers-ssh-into-linux-devices-is-under-active-exploitation/",
-   "date": "2026-11-09T19:41:34.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "The backlash about data centers might really just be about electricity",
-   "url": "https://www.technologyreview.com/2026/11/09/1148194/the-backlash-about-data-centers-might-really-just-be-about-electricity/",
-   "date": "2026-11-09T19:35:33.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Chainalysis says hackers stole credentials and tokens for all of its customers",
-   "url": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
-   "date": "2026-11-06T20:56:41.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Meet *sshole, the vulnerability that lets hackers SSH into Linux devices",
-   "url": "https://arstechnica.com/security/2026/11/vulnerability-allows-attackers-to-log-into-some-linux-devices-sans-password/",
-   "date": "2026-11-05T23:09:36.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Hackers exploited iOS and Android flaws to infect phones",
-   "url": "https://arstechnica.com/security/2026/11/hackers-exploited-ios-and-android-flaws-to-infect-phones/",
-   "date": "2026-11-04T22:26:49.000Z"
   }
  ]
 }
