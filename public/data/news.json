@@ -1,10 +1,58 @@
 {
- "asOf": "2026-11-25T18:38:29.000Z",
- "fetchedAt": "2026-11-25T19:17:28.085Z",
+ "asOf": "2026-11-25T22:44:32.000Z",
+ "fetchedAt": "2026-11-26T03:34:55.957Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "TechCrunch AI",
+   "title": "S&#038;P considers Nvidia credit downgrade over governance and &#8216;key man&#8217; risks",
+   "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
+   "date": "2026-11-25T22:44:32.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Bare Metal Qwen",
+   "url": "https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os",
+   "date": "2026-11-25T22:15:34.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
+   "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
+   "date": "2026-11-25T21:51:26.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Much shorter version of GRH Lean verification from Anthropic",
+   "url": "https://github.com/lsernau/grh-lean",
+   "date": "2026-11-25T21:48:10.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "The New York Times warns photographers not to update Photoshop over AI features",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
+   "date": "2026-11-25T21:18:02.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
+   "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+   "date": "2026-11-25T20:03:27.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Jensen Huang broke Nvidia&#8217;s code of conduct, and his employees may not forget it",
+   "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
+   "date": "2026-11-25T19:54:57.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
+   "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
+   "date": "2026-11-25T19:44:24.000Z"
+  },
   {
    "source": "Ars Technica",
    "title": "Backblaze explains why it&#039;s sharing customer information with advertisers",
@@ -90,46 +138,10 @@
    "date": "2026-11-25T13:00:00.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "The state of China's memory industry in 2026",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/the-state-of-chinas-memory-industry-in-2026-cxmt-and-ymtc-are-booming-but-hbm-remains-a-headache",
-   "date": "2026-11-25T13:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Google DeepMind AI engineers conjure mathematical proof of Signal's encryption protocol",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/google-deepmind-ai-engineers-conjure-mathematical-proof-of-signals-encryption-protocol-alphaproof-code-framework-powered-human-bot-cooperation-for-speedy-work",
-   "date": "2026-11-25T12:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "AMD's Radeon RX 9060 XT sets new GPU frequency world record of 4.837 GHz",
-   "url": "https://www.tomshardware.com/pc-components/gpus/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-of-4-837-ghz-amd-overclocking-team-pushes-mid-range-rdna-4-gpu-to-the-max-under-liquid-nitrogen",
-   "date": "2026-11-25T11:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "This Acer Nitro V laptop with Nvidia RTX 5060 GPU is $1,049 at Best Buy",
-   "url": "https://www.tomshardware.com/laptops/gaming-laptops/this-acer-nitro-v-laptop-with-nvidia-rtx-5060-gpu-is-usd1-049-at-best-buy-16-inch-boasts-16gb-ddr5-ram-and-a-512gb-ssd",
-   "date": "2026-11-25T11:22:34.000Z"
-  },
-  {
    "source": "MIT Tech Review AI",
    "title": "AI is straining America’s open records systems",
    "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
    "date": "2026-11-25T10:00:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
-   "url": "https://gpu-demo-gallery.pages.dev/",
-   "date": "2026-11-25T04:31:48.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
-   "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being",
-   "date": "2026-11-25T02:34:21.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -222,46 +234,10 @@
    "date": "2026-11-24T16:10:00.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "The New York Times warns photographers not to update Photoshop over AI features",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-   "date": "2026-11-24T16:09:23.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Pinterest will now let parents limit the AI-generated content their teens see",
-   "url": "https://techcrunch.com/2026/11/24/pinterest-will-now-let-parents-limit-the-ai-generated-content-their-teens-see/",
-   "date": "2026-11-24T16:02:37.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Amazon&#8217;s Decart acquisition is a bet on using software to narrow the silicon gap with Nvidia",
-   "url": "https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/",
-   "date": "2026-11-24T15:51:07.000Z"
-  },
-  {
    "source": "Ars Technica",
    "title": "Amazon says hackers&#039; AI agents found and exploited 0-day with little human input",
    "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
    "date": "2026-11-24T12:30:05.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Trump engineered a risky comeback for Jensen Huang",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated",
-   "date": "2026-11-23T22:25:12.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-   "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-   "date": "2026-11-23T22:05:50.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
-   "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
-   "date": "2026-11-23T22:02:05.000Z"
   },
   {
    "source": "MIT Tech Review AI",
@@ -364,6 +340,30 @@
    "title": "Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI",
    "url": "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/",
    "date": "2026-11-10T21:12:59.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Vulnerability that lets hackers SSH into Linux devices is under active exploitation",
+   "url": "https://arstechnica.com/security/2026/11/vulnerability-that-lets-hackers-ssh-into-linux-devices-is-under-active-exploitation/",
+   "date": "2026-11-09T19:41:34.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Chainalysis says hackers stole credentials and tokens for all of its customers",
+   "url": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
+   "date": "2026-11-06T20:56:41.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Meet *sshole, the vulnerability that lets hackers SSH into Linux devices",
+   "url": "https://arstechnica.com/security/2026/11/vulnerability-allows-attackers-to-log-into-some-linux-devices-sans-password/",
+   "date": "2026-11-05T23:09:36.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Hackers exploited iOS and Android flaws to infect phones",
+   "url": "https://arstechnica.com/security/2026/11/hackers-exploited-ios-and-android-flaws-to-infect-phones/",
+   "date": "2026-11-04T22:26:49.000Z"
   }
  ]
 }
