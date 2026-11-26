@@ -1,10 +1,94 @@
 {
- "asOf": "2026-11-25T22:44:32.000Z",
- "fetchedAt": "2026-11-26T03:34:55.957Z",
+ "asOf": "2026-11-26T16:11:07.000Z",
+ "fetchedAt": "2026-11-26T16:54:58.280Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "Tom's Hardware",
+   "title": "Electronics manufacturers set up memory 'war rooms' to find, lock in DRAM supplies amid worst shortage in history",
+   "url": "https://www.tomshardware.com/pc-components/dram/electronics-manufacturers-set-up-memory-war-rooms-to-find-lock-in-dram-supplies-amid-worst-shortage-in-history-employees-scour-ebay-contact-hundreds-of-brokers-and-snap-up-even-small-batches-of-just-5-to-12-units",
+   "date": "2026-11-26T16:11:07.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "As Anthropic IPOs, Grand Theft Auto VI proves why efficiency isn&#8217;t a virtue",
+   "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+   "date": "2026-11-26T16:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Nvidia stops AI GPU shipments to Southeast Asia amid purported China cloud access ban, report claims",
+   "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-stops-ai-gpu-shipments-to-southeast-asia-report-claims-data-centers-in-singapore-other-countries-in-trouble-as-commerce-department-requires-cloud-providers-to-obtain-export-license",
+   "date": "2026-11-26T16:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Solo developer vibe codes a gallery hosting 36 classic GPU demos",
+   "url": "https://www.tomshardware.com/video-games/retro-gaming/solo-developer-vibe-codes-a-gallery-hosting-36-classic-gpu-demos-preservation-effort-includes-3dfx-voodoo-showcases-from-1997-nvidia-bubble-and-more",
+   "date": "2026-11-26T14:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "New York Governor Kathy Hochul signs ban on AI chatbot toys backed by $15,000 daily fines",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/new-york-governor-kathy-hochul-signs-ban-on-ai-chatbot-toys-backed-by-usd15-000-daily-fines-takes-effect-in-90-days-after-holiday-rush",
+   "date": "2026-11-26T13:30:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "US defense officials considered using Cold War law to force Nvidia to reinstate Jensen Huang as CEO following his resignation, report claims",
+   "url": "https://www.tomshardware.com/tech-industry/big-tech/us-defense-officials-considered-using-cold-war-law-to-force-nvidia-to-reinstate-jensen-huang-as-ceo-following-his-resignation-report-claims-1950-defense-production-act-was-floated-as-solution-to-president-trump",
+   "date": "2026-11-26T13:17:31.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "TSMC's A14 1.4nm-class node is ready for chip design",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-a14-1-4nm-class-node-is-ready-for-chip-design-boost-cells-promise-14-percent-performance-uplift-or-23-percent-power-cut-over-n2p",
+   "date": "2026-11-26T13:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "AI models on one vLLM server secretly talk through GPU rounding errors",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/sandboxed-ai-models-secretly-talk-via-gpu-rounding-errors-on-shared-vllm-servers-with-no-network-or-shared-files-colluding-watchdog-let-all-354-attacks-slip-through",
+   "date": "2026-11-26T12:30:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "AMD Ryzen 7 9800X3D plummets to an all-time low of $369 at Amazon",
+   "url": "https://www.tomshardware.com/pc-components/cpus/amds-dominant-ryzen-7-9800x3d-plummets-to-all-time-low-of-usd369-at-amazon-astonishing-gaming-performance-for-am5",
+   "date": "2026-11-26T12:00:47.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Export-banned Nvidia Blackwell B300 servers are openly for sale in China for up to $3.4 million",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/export-banned-nvidia-blackwell-b300-servers-are-openly-for-sale-in-china-for-up-to-usd3-4-million-a-5x-to-6x-markup-over-u-s-prices",
+   "date": "2026-11-26T12:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Trump says a pardon for Nvidia CEO Jensen Huang is 'always an option'",
+   "url": "https://www.tomshardware.com/tech-industry/big-tech/trump-says-a-pardon-for-nvidia-ceo-jensen-huang-is-always-an-option-urges-him-not-to-plead-the-fifth-ahead-of-house-committee-grilling",
+   "date": "2026-11-26T11:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "TSMC’s $22.6 billion Texas plan wouldn’t make 2nm-or-better chips until 2031",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-files-for-usd22-6-billion-texas-fab-campus-with-local-tax-breaks-just-one-county-over-from-musks-terafab-proposed-brazos-county-plant-wont-make-2nm-class-chips-until-2031",
+   "date": "2026-11-26T10:30:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Intel One Mono font",
+   "url": "https://github.com/intel/intel-one-mono",
+   "date": "2026-11-26T10:11:01.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
+   "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+   "date": "2026-11-26T09:54:40.000Z"
+  },
   {
    "source": "TechCrunch AI",
    "title": "S&#038;P considers Nvidia credit downgrade over governance and &#8216;key man&#8217; risks",
@@ -78,18 +162,6 @@
    "date": "2026-11-25T17:35:58.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Save $200 with surprising deals on new Nvidia RTX Spark-powered Asus ProArt P14 laptops",
-   "url": "https://www.tomshardware.com/laptops/save-usd200-with-surprising-deals-on-new-nvidia-rtx-spark-powered-asus-proart-p14-laptops-both-24gb-and-32gb-configurations-are-already-on-sale",
-   "date": "2026-11-25T16:58:33.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Lawsuit alleges Trump strong-armed Intel",
-   "url": "https://www.tomshardware.com/tech-industry/policy/lawsuit-reveals-trumps-alleged-strong-arming-of-intel-troubled-chipmaker-allegedly-forced-to-give-white-house-10-percent-stake-for-release-of-chips-act-funds",
-   "date": "2026-11-25T16:39:23.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "Nothing offers a full look at its AI earbuds and charging case",
    "url": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
@@ -102,12 +174,6 @@
    "date": "2026-11-25T15:41:43.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "7 new Intel Nova Lake-S Core Ultra 4000-series CPUs detailed in new leak",
-   "url": "https://www.tomshardware.com/pc-components/cpus/7-new-intel-nova-lake-s-core-ultra-4000-series-cpus-detailed-in-new-leak-lineup-includes-5-5ghz-ultra-9-4970k-bfc-ahead-of-the-expected-february-2027-release",
-   "date": "2026-11-25T15:30:00.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "Amazon is reportedly in talks to end Muse AI shopping block",
    "url": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
@@ -118,12 +184,6 @@
    "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
    "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
    "date": "2026-11-25T14:10:18.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Buying single sticks of DDR5 memory can save you more than buying a kit",
-   "url": "https://www.tomshardware.com/pc-components/ddr5/buying-single-sticks-of-ddr5-memory-can-save-you-more-than-buying-a-kit-16gb-kits-are-less-than-half-the-price-of-2-x-16gb-at-amazon-and-newegg",
-   "date": "2026-11-25T13:43:08.000Z"
   },
   {
    "source": "The Verge AI",
@@ -228,12 +288,6 @@
    "date": "2026-11-24T16:30:00.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "Why a Crusoe investor is betting on solar and batteries to power future AI data centers",
-   "url": "https://techcrunch.com/2026/11/24/why-a-crusoe-investor-is-betting-on-solar-and-batteries-to-power-future-ai-data-centers/",
-   "date": "2026-11-24T16:10:00.000Z"
-  },
-  {
    "source": "Ars Technica",
    "title": "Amazon says hackers&#039; AI agents found and exploited 0-day with little human input",
    "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
@@ -310,60 +364,6 @@
    "title": "The open-source movement wants Jensen Huang back",
    "url": "https://www.technologyreview.com/2026/11/16/1148624/the-open-source-movement-wants-jensen-huang-back/",
    "date": "2026-11-16T18:38:47.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Building trustworthy AI by fencing it in, not predicting it",
-   "url": "https://www.technologyreview.com/2026/11/16/1148565/building-trustworthy-ai-by-fencing-it-in-not-predicting-it/",
-   "date": "2026-11-16T16:04:28.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Building AI that can work across the enterprise",
-   "url": "https://www.technologyreview.com/2026/11/16/1146070/building-ai-that-can-work-across-the-enterprise/",
-   "date": "2026-11-16T13:00:00.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Windows 0-day dropped by disgruntled researcher hands hackers System rights",
-   "url": "https://arstechnica.com/security/2026/11/windows-0-day-dropped-by-disgruntled-researcher-hands-hackers-system-rights/",
-   "date": "2026-11-13T16:26:32.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility",
-   "url": "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/",
-   "date": "2026-11-12T20:16:24.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI",
-   "url": "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/",
-   "date": "2026-11-10T21:12:59.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Vulnerability that lets hackers SSH into Linux devices is under active exploitation",
-   "url": "https://arstechnica.com/security/2026/11/vulnerability-that-lets-hackers-ssh-into-linux-devices-is-under-active-exploitation/",
-   "date": "2026-11-09T19:41:34.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Chainalysis says hackers stole credentials and tokens for all of its customers",
-   "url": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
-   "date": "2026-11-06T20:56:41.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Meet *sshole, the vulnerability that lets hackers SSH into Linux devices",
-   "url": "https://arstechnica.com/security/2026/11/vulnerability-allows-attackers-to-log-into-some-linux-devices-sans-password/",
-   "date": "2026-11-05T23:09:36.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Hackers exploited iOS and Android flaws to infect phones",
-   "url": "https://arstechnica.com/security/2026/11/hackers-exploited-ios-and-android-flaws-to-infect-phones/",
-   "date": "2026-11-04T22:26:49.000Z"
   }
  ]
 }
