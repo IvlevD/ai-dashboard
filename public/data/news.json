@@ -1,15 +1,39 @@
 {
- "asOf": "2026-11-27T00:03:18.000Z",
- "fetchedAt": "2026-11-27T01:44:52.683Z",
+ "asOf": "2026-11-27T11:30:00.000Z",
+ "fetchedAt": "2026-11-27T12:22:24.896Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
+   "source": "Tom's Hardware",
+   "title": "Nvidia agrees to $290 million settlement over 2018 crypto mining GPU sales",
+   "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-agrees-to-usd290-million-settlement-over-2018-crypto-mining-gpu-sales-ends-eight-year-investor-lawsuit-without-admitting-wrongdoing",
+   "date": "2026-11-27T11:30:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Texas lifts freeze on 1,800+ data center projects in Greg Abbott U-turn",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/texas-lifts-freeze-on-1-800-data-center-projects-in-greg-abbott-u-turn-companies-rush-for-permits-before-gina-hinojosas-january-arrival",
+   "date": "2026-11-27T11:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Activists enter third day of hunger strike outside Anthropic's San Francisco HQ over recursive AI self-improvement",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/activists-enter-third-day-of-hunger-strike-outside-anthropics-san-francisco-hq-over-recursive-ai-self-improvement-protester-threatens-to-go-40-days-and-target-openai-next",
+   "date": "2026-11-27T10:30:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Ukrainian 11th-grader builds AI-powered, GPS-free drone autopilot to beat frontline jamming",
+   "url": "https://www.tomshardware.com/tech-industry/drones/ukrainian-11th-grader-builds-ai-powered-gps-free-drone-autopilot-to-beat-frontline-jamming-earns-the-future-of-ukraine-award-from-president-zelenskyy",
+   "date": "2026-11-27T10:00:00.000Z"
+  },
+  {
    "source": "Hacker News",
-   "title": "AI agents now control part of DeepMind's compute for Gemini experiments",
-   "url": "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/",
-   "date": "2026-11-27T00:03:18.000Z"
+   "title": "The group chat where your AI talks behind your back",
+   "url": "https://construct22.com/",
+   "date": "2026-11-27T06:44:34.000Z"
   },
   {
    "source": "Hacker News",
@@ -28,12 +52,6 @@
    "title": "Nvidia hits pause on chip shipments to Southeast Asia",
    "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
    "date": "2026-11-26T20:03:54.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Top-cited AI scientists at four US companies compared",
-   "url": "https://topcitedscientists.com/figures/ai-at-four-us-companies/",
-   "date": "2026-11-26T19:44:31.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -72,48 +90,6 @@
    "date": "2026-11-26T16:00:00.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Solo developer vibe codes a gallery hosting 36 classic GPU demos",
-   "url": "https://www.tomshardware.com/video-games/retro-gaming/solo-developer-vibe-codes-a-gallery-hosting-36-classic-gpu-demos-preservation-effort-includes-3dfx-voodoo-showcases-from-1997-nvidia-bubble-and-more",
-   "date": "2026-11-26T14:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "New York Governor Kathy Hochul signs ban on AI chatbot toys backed by $15,000 daily fines",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/new-york-governor-kathy-hochul-signs-ban-on-ai-chatbot-toys-backed-by-usd15-000-daily-fines-takes-effect-in-90-days-after-holiday-rush",
-   "date": "2026-11-26T13:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "US defense officials considered using Cold War law to force Nvidia to reinstate Jensen Huang as CEO following his resignation, report claims",
-   "url": "https://www.tomshardware.com/tech-industry/big-tech/us-defense-officials-considered-using-cold-war-law-to-force-nvidia-to-reinstate-jensen-huang-as-ceo-following-his-resignation-report-claims-1950-defense-production-act-was-floated-as-solution-to-president-trump",
-   "date": "2026-11-26T13:17:31.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "TSMC's A14 1.4nm-class node is ready for chip design",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-a14-1-4nm-class-node-is-ready-for-chip-design-boost-cells-promise-14-percent-performance-uplift-or-23-percent-power-cut-over-n2p",
-   "date": "2026-11-26T13:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "AI models on one vLLM server secretly talk through GPU rounding errors",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/sandboxed-ai-models-secretly-talk-via-gpu-rounding-errors-on-shared-vllm-servers-with-no-network-or-shared-files-colluding-watchdog-let-all-354-attacks-slip-through",
-   "date": "2026-11-26T12:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "AMD Ryzen 7 9800X3D plummets to an all-time low of $369 at Amazon",
-   "url": "https://www.tomshardware.com/pc-components/cpus/amds-dominant-ryzen-7-9800x3d-plummets-to-all-time-low-of-usd369-at-amazon-astonishing-gaming-performance-for-am5",
-   "date": "2026-11-26T12:00:47.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Export-banned Nvidia Blackwell B300 servers are openly for sale in China for up to $3.4 million",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/export-banned-nvidia-blackwell-b300-servers-are-openly-for-sale-in-china-for-up-to-usd3-4-million-a-5x-to-6x-markup-over-u-s-prices",
-   "date": "2026-11-26T12:00:00.000Z"
-  },
-  {
    "source": "Hacker News",
    "title": "Intel One Mono font (2023)",
    "url": "https://github.com/intel/intel-one-mono",
@@ -130,12 +106,6 @@
    "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
    "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
    "date": "2026-11-26T09:44:23.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "OpenAI may be in cost control mode",
-   "url": "https://micjm.com/blog/openai-is-in-cost-control-mode/",
-   "date": "2026-11-26T07:33:12.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -364,6 +334,36 @@
    "title": "Hundreds of websites deliver potent malware cocktail to unsuspecting visitors",
    "url": "https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimizely-hits-visitors-to-hundreds-of-sites/",
    "date": "2026-11-17T22:32:16.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Research Reports",
+   "url": "https://www.technologyreview.com/2026/11/17/1148203/research-reports/",
+   "date": "2026-11-17T14:39:46.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Grok Bot took unapproved actions, ignored orders to stop, and then denied it",
+   "url": "https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/",
+   "date": "2026-11-17T14:00:29.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Shareholders sue Intel, its CEO, and CFO after stock drops 28.6 percent in one day",
+   "url": "https://arstechnica.com/tech-policy/2026/11/shareholders-sue-intel-its-ceo-and-cfo-after-stock-drops-28-6-percent-in-one-day/",
+   "date": "2026-11-16T20:37:47.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "The open-source movement wants Jensen Huang back",
+   "url": "https://www.technologyreview.com/2026/11/16/1148624/the-open-source-movement-wants-jensen-huang-back/",
+   "date": "2026-11-16T18:38:47.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Building trustworthy AI by fencing it in, not predicting it",
+   "url": "https://www.technologyreview.com/2026/11/16/1148565/building-trustworthy-ai-by-fencing-it-in-not-predicting-it/",
+   "date": "2026-11-16T16:04:28.000Z"
   }
  ]
 }
