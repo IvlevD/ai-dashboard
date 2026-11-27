@@ -1,6 +1,6 @@
 {
- "asOf": "2026-11-27T12:22:24.487Z",
- "fetchedAt": "2026-11-27T12:22:24.489Z",
+ "asOf": "2026-11-27T23:28:07.840Z",
+ "fetchedAt": "2026-11-27T23:28:07.840Z",
  "status": "live",
  "source": "Epoch AI — Frontier Data Centers dataset (CC BY 4.0)",
  "sourceUrl": "https://epoch.ai/data/data-centers",
@@ -8,9 +8,9 @@
  "items": [
   {
    "name": "Colossus 2",
-   "h100e": 1111673,
-   "powerMW": 946,
-   "costB": 35.8,
+   "h100e": 1475493,
+   "powerMW": 1246,
+   "costB": 47.2,
    "owner": "SpaceXAI",
    "users": "Anthropic, Cursor, SpaceXAI, Reflection",
    "chips": "B200,B300",
