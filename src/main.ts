@@ -56,7 +56,7 @@ async function load(name: string) {
 
 // ------------------------------------------------------------------ chart helpers
 const charts = new Set<echarts.ECharts>();
-const AX = { axisLine: { lineStyle: { color: C.line } }, axisTick: { show: false }, axisLabel: { color: C.mut, fontFamily: 'JetBrains Mono Variable', fontSize: 10.5 }, splitLine: { lineStyle: { color: 'rgba(148,163,184,.07)' } } };
+const AX = { axisLine: { lineStyle: { color: C.line } }, axisTick: { show: false }, axisLabel: { color: C.mut, fontFamily: 'JetBrains Mono Variable', fontSize: 11 }, splitLine: { lineStyle: { color: 'rgba(148,163,184,.07)' } } };
 const TT = { backgroundColor: 'rgba(10,12,17,.95)', borderColor: 'rgba(148,163,184,.25)', textStyle: { color: '#e6edf3', fontFamily: 'JetBrains Mono Variable', fontSize: 11.5 }, extraCssText: 'border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.6);backdrop-filter:blur(8px)' };
 function mkChart(el: HTMLElement, opt: any) {
   const old = echarts.getInstanceByDom(el); if (old) { charts.delete(old); old.dispose(); }
@@ -76,7 +76,7 @@ function hbar(el: HTMLElement, rows: { name: string; value: number; color?: stri
     yAxis: { type: 'category', data: r.map((x) => x.name), ...AX, axisLabel: { ...AX.axisLabel, color: '#c9d1d9', width: 170, overflow: 'truncate', fontFamily: 'Space Grotesk Variable', fontSize: 11.5 } },
     tooltip: { ...TT, trigger: 'axis', axisPointer: { type: 'shadow', shadowStyle: { color: 'rgba(34,211,238,.06)' } }, formatter: (p: any) => { const x = r[p[0].dataIndex]; return o.tip ? o.tip(x) : `<b>${esc(x.name)}</b><br/>${o.fmt ? o.fmt(x.value) : x.value}${x.extra ? '<br/>' + x.extra : ''}`; } },
     series: [{ type: 'bar', barWidth: '62%', data: r.map((x) => ({ value: x.value, itemStyle: { color: grad(x.color || C.cyan), borderRadius: [0, 4, 4, 0], shadowColor: (x.color || C.cyan) + '66', shadowBlur: 8 } })),
-      label: { show: true, position: 'right', color: '#e6edf3', fontFamily: 'JetBrains Mono Variable', fontSize: 10.5, formatter: (p: any) => (o.fmt ? o.fmt(p.value) : p.value) } }],
+      label: { show: true, position: 'right', color: '#e6edf3', fontFamily: 'JetBrains Mono Variable', fontSize: 11, formatter: (p: any) => (o.fmt ? o.fmt(p.value) : p.value) } }],
   });
 }
 
@@ -247,9 +247,9 @@ function newVsUsedPanel() {
   const rows = n.items.map((x: any) => ({ ...x, used: priceOf(gpuBy(x.slug)) }));
   body(el).innerHTML = '<div class="chart"></div>';
   mkChart($('.chart', el), {
-    legend: { top: 0, right: 0, textStyle: { color: C.mut, fontSize: 10.5 }, itemWidth: 10, itemHeight: 8 },
+    legend: { top: 0, right: 0, textStyle: { color: C.mut, fontSize: 11 }, itemWidth: 10, itemHeight: 8 },
     grid: { left: 6, right: 10, top: 26, bottom: 4, containLabel: true },
-    xAxis: { type: 'category', data: rows.map((r: any) => r.label.replace('RTX ', '').replace(' 16GB', '').replace(' 12GB', '')), ...AX, axisLabel: { ...AX.axisLabel, interval: 0, rotate: 0, fontSize: 10, formatter: (v: string) => (v === '3090' ? '{pin|3090}' : v), rich: { pin: { color: C.lime, fontWeight: 700, fontFamily: 'JetBrains Mono Variable', fontSize: 10 } } } },
+    xAxis: { type: 'category', data: rows.map((r: any) => r.label.replace('RTX ', '').replace(' 16GB', '').replace(' 12GB', '')), ...AX, axisLabel: { ...AX.axisLabel, interval: 0, rotate: 0, fontSize: 11, formatter: (v: string) => (v === '3090' ? '{pin|3090}' : v), rich: { pin: { color: C.lime, fontWeight: 700, fontFamily: 'JetBrains Mono Variable', fontSize: 11 } } } },
     yAxis: { type: 'log', logBase: 2, ...AX, min: 256, axisLabel: { ...AX.axisLabel, formatter: (v: number) => '$' + compact(v) } },
     tooltip: { ...TT, trigger: 'axis', formatter: (p: any) => { const r = rows[p[0].dataIndex]; return `<b>${esc(r.label)}</b><br/>MSRP ${usd(r.msrp)}${r.msrpSrc ? ` <span style="opacity:.6">(${esc(r.msrpSrc)})</span>` : ''}<br/>New ${r.newLow ? usd(r.newLow) : 'n/a'} <span style="opacity:.6">${esc(r.newSrc || '')}</span><br/>Used median ${usd(r.used)}${r.note ? `<br/><span style="opacity:.7;white-space:normal;display:inline-block;max-width:280px">${esc(r.note)}</span>` : ''}`; } },
     series: [
@@ -272,14 +272,14 @@ function valuePanel() {
       mkChart(ch, {
         grid: { left: 6, right: 20, top: 28, bottom: 6, containLabel: true },
         xAxis: { type: 'log', ...AX, axisLabel: { ...AX.axisLabel, formatter: (v: number) => '$' + compact(v) } },
-        yAxis: { type: 'value', name: 'GB/s', nameTextStyle: { color: C.dim, fontSize: 10 }, ...AX },
+        yAxis: { type: 'value', name: 'GB/s', nameTextStyle: { color: C.dim, fontSize: 11 }, ...AX },
         tooltip: { ...TT, formatter: (p: any) => { const x = p.data.x; return `<b>${esc(x.label)}</b>${owned(x.slug) ? ' <span style="color:#a3e635">· you own this</span>' : ''}<br/>${usd(x.p)} ${x.reported ? 'reported paid (cmp.wiki)' : 'used'} · ${x.vram} GB${x.vramNote ? ' (unlocked; 8 GB stock)' : ''}<br/>${x.bw} GB/s → <b>${Math.round((x.bw / x.p) * 1000)}</b> GB/s per $1k<br/>$${Math.round(x.p / x.vram)}/GB VRAM`; } },
         series: ['consumer', 'workstation', 'server', 'mining'].map((k) => ({ name: k, type: 'scatter', data: rows.filter((x: any) => x.kind === k).map((x: any) => ({ value: [x.p, x.bw], x, symbolSize: 6 + Math.sqrt(x.vram) * 3.2 })),
           itemStyle: { color: KIND_C[k] + 'cc', borderColor: KIND_C[k], borderWidth: 1, shadowBlur: 12, shadowColor: KIND_C[k] },
           label: { show: ch.clientWidth > 480, position: 'top', color: '#c9d1d9', fontSize: 9.5, formatter: (p: any) => p.data.x.label.replace('Tesla ', '').replace('Instinct ', '').replace('RTX ', '').replace('Quadro ', '') },
           labelLayout: { hideOverlap: true } })).concat([{ name: 'pinned', type: 'scatter', z: 5, silent: true, data: rows.filter((x: any) => PINNED.includes(x.slug)).map((x: any) => ({ value: [x.p, x.bw], symbolSize: 10 + Math.sqrt(x.vram) * 3.2 })), itemStyle: { color: 'transparent', borderColor: '#fff', borderWidth: 1.5, borderType: 'dashed' } as any,
           label: { show: ch.clientWidth <= 480, position: 'right', color: '#fff', fontWeight: 700, fontSize: 10, formatter: (p: any) => (p.dataIndex === 0 && rows.filter((x: any) => PINNED.includes(x.slug))[0] ? rows.filter((x: any) => PINNED.includes(x.slug))[p.dataIndex].label.replace('RTX ', '') : rows.filter((x: any) => PINNED.includes(x.slug))[p.dataIndex].label) } } as any]),
-        legend: { bottom: 0, right: 0, textStyle: { color: C.mut, fontSize: 10 }, itemWidth: 8, itemHeight: 8, show: false },
+        legend: { bottom: 0, right: 0, textStyle: { color: C.mut, fontSize: 11 }, itemWidth: 8, itemHeight: 8, show: false },
       });
     } else if (i === 1) {
       const r = withPinned(rows.map((x: any) => ({ slug: x.slug, name: x.label, value: Math.round((x.bw / x.p) * 1000), color: KIND_C[x.kind] })), 14, true);
@@ -308,7 +308,7 @@ function serverTrendPanel() {
     const dates = [...new Set(sv.flatMap((x: any) => x.history.map((h: any) => h[0])))].sort() as string[];
     b.innerHTML = '<div class="chart"></div>';
     mkChart($('.chart', b), {
-      legend: { top: 0, left: 0, right: 0, type: 'scroll', textStyle: { color: C.mut, fontSize: 10 }, itemWidth: 12, itemHeight: 3, pageTextStyle: { color: C.mut }, pageIconColor: C.cyan },
+      legend: { top: 0, left: 0, right: 0, type: 'scroll', textStyle: { color: C.mut, fontSize: 11 }, itemWidth: 12, itemHeight: 3, pageTextStyle: { color: C.mut }, pageIconColor: C.cyan },
       grid: { left: 6, right: 12, top: 30, bottom: 6, containLabel: true },
       xAxis: { type: 'category', data: dates, boundaryGap: false, ...AX, axisLabel: { ...AX.axisLabel, formatter: (v: string) => v.slice(5) } },
       yAxis: i === 0 ? { type: 'value', ...AX, scale: true, axisLabel: { ...AX.axisLabel, formatter: (v: number) => v.toFixed(0) } } : { type: 'log', ...AX, axisLabel: { ...AX.axisLabel, formatter: (v: number) => '$' + compact(v) } },
@@ -381,7 +381,7 @@ function ramPanel() {
     body(el).innerHTML = '<div class="chart"></div>';
     const s = (name: string, key: string, c: string) => ({ name, type: 'line', smooth: 0.25, showSymbol: false, data: r.items.map((x: any) => x[key] || null), color: c, lineStyle: { width: 2, shadowBlur: 10, shadowColor: c }, areaStyle: { color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [{ offset: 0, color: c + '40' }, { offset: 1, color: c + '00' }]) } });
     mkChart($('.chart', el), {
-      legend: { top: 0, right: 0, textStyle: { color: C.mut, fontSize: 10 }, itemWidth: 12, itemHeight: 3 },
+      legend: { top: 0, right: 0, textStyle: { color: C.mut, fontSize: 11 }, itemWidth: 12, itemHeight: 3 },
       grid: { left: 6, right: 10, top: 26, bottom: 6, containLabel: true },
       xAxis: { type: 'category', data: r.items.map((x: any) => x.date), boundaryGap: false, ...AX, axisLabel: { ...AX.axisLabel, formatter: (v: string) => v.slice(5) } },
       yAxis: { type: 'value', ...AX, axisLabel: { ...AX.axisLabel, formatter: (v: number) => '$' + v } },
@@ -411,7 +411,7 @@ function ssdPanel() {
   const items = s.items.filter((x: any) => x.nvme1 || x.nvme2 || x.nvme4);
   const ln = (name: string, key: string, c: string) => ({ name, type: 'line', smooth: 0.25, showSymbol: false, connectNulls: true, data: items.map((x: any) => x[key]), color: c, lineStyle: { width: 2, shadowBlur: 8, shadowColor: c } });
   mkChart($('.chart', el), {
-    legend: { top: 0, right: 0, textStyle: { color: C.mut, fontSize: 10 }, itemWidth: 12, itemHeight: 3 },
+    legend: { top: 0, right: 0, textStyle: { color: C.mut, fontSize: 11 }, itemWidth: 12, itemHeight: 3 },
     grid: { left: 6, right: 10, top: 26, bottom: 6, containLabel: true },
     xAxis: { type: 'category', data: items.map((x: any) => x.date), boundaryGap: false, ...AX, axisLabel: { ...AX.axisLabel, formatter: (v: string) => v.slice(5) } },
     yAxis: { type: 'value', ...AX, scale: true, axisLabel: { ...AX.axisLabel, formatter: (v: number) => '$' + v } },
