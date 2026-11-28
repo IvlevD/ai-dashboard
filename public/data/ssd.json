@@ -1,6 +1,6 @@
 {
- "asOf": "2026-11-27",
- "fetchedAt": "2026-11-28T07:50:17.236Z",
+ "asOf": "2026-11-28",
+ "fetchedAt": "2026-11-28T17:33:35.825Z",
  "status": "live",
  "source": "RAMList SSD Price Index (median $/TB, new drives, US retail; 100 = Sep 2 2026)",
  "sourceUrl": "https://ramlist.com/ssd-price-index",
@@ -795,6 +795,15 @@
    "nvme2": 164,
    "nvme4": 150,
    "sata1": 159,
+   "sata2": 120
+  },
+  {
+   "date": "2026-11-28",
+   "index": 91.92,
+   "nvme1": 188.99,
+   "nvme2": 165,
+   "nvme4": 150,
+   "sata1": 159.99,
    "sata2": 120
   }
  ]

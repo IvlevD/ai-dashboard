@@ -1,57 +1,75 @@
 {
- "asOf": "2026-11-27T23:06:29.000Z",
- "fetchedAt": "2026-11-28T07:50:18.799Z",
+ "asOf": "2026-11-28T17:20:55.000Z",
+ "fetchedAt": "2026-11-28T17:33:37.161Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
+   "source": "Tom's Hardware",
+   "title": "Memory shortage could ease years earlier than RAM makers claim — TrendForce says RAM pricing will stabilize in 2027 and drop in 2028",
+   "url": "https://www.tomshardware.com/pc-components/dram/memory-shortage-could-ease-years-earlier-than-ram-makers-claim-trendforce-says-ram-pricing-will-stabilize-in-2027-and-drop-in-2028",
+   "date": "2026-11-28T17:20:55.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Silently degrading the model's capabilities IS sabotage",
+   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+   "date": "2026-11-28T15:55:54.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang",
+   "date": "2026-11-28T15:22:32.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+   "url": "https://github.com/RiccardoSottini/AffrescoUI",
+   "date": "2026-11-28T14:09:39.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Sakana AI&#8217;s CEO says its homegrown models are about more than Japan&#8217;s national security",
+   "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+   "date": "2026-11-28T14:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Caveman repurposes old mining rig for local AI, pools 72GB VRAM across mismatched GPUs",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/caveman-repurposes-old-mining-rig-for-local-ai-pools-72gb-vram-across-mismatched-gpus-pcie-x1-slot-hits-just-10-percent-load-while-running-a-120b-model",
+   "date": "2026-11-28T14:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "FCC approves Elon Musk’s 1-million-satellite 'Starmind' orbital data center plan",
+   "url": "https://www.tomshardware.com/tech-industry/space/fcc-approves-elon-musks-1-million-satellite-starmind-orbital-data-center-plan-first-747-sized-compute-unit-due-by-2033-despite-kessler-syndrome-fears",
+   "date": "2026-11-28T13:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "AI enthusiast deletes Linux for a 24KB pure assembly OS that boots in 74 milliseconds",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+   "date": "2026-11-28T12:00:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "date": "2026-11-28T11:57:04.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Claude Code sabotage: preliminary benchmarking",
+   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+   "date": "2026-11-28T10:37:40.000Z"
+  },
+  {
    "source": "Hacker News",
    "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
    "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
    "date": "2026-11-27T23:06:29.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "AMD's ultimate Ryzen 9 9950X3D2 CPU is down to its lowest price with $140 savings",
-   "url": "https://www.tomshardware.com/pc-components/cpus/amds-ultimate-ryzen-9-9950x3d2-cpu-is-down-to-its-lowest-price-with-usd140-savings-single-cache-ryzen-9-9950x3d-is-also-on-a-deep-usd115-discount",
-   "date": "2026-11-27T21:29:33.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
-   "url": "https://sessiongraph.ai/",
-   "date": "2026-11-27T21:07:34.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
-   "url": "https://github.com/skeeto/prospero",
-   "date": "2026-11-27T20:23:14.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-   "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-   "date": "2026-11-27T19:42:25.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Michael Nielsen took down his book on neural nets",
-   "url": "https://neuralnetworksanddeeplearning.com/",
-   "date": "2026-11-27T19:31:01.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Get 38% off an RTX 5070-powered HP Omen 35L gaming desktop sporting an Intel Core Ultra 7 CPU and 32GB of DDR5",
-   "url": "https://www.tomshardware.com/desktops/gaming-pcs/get-a-staggering-usd1-400-off-an-rtx-5070-powered-hp-omen-35l-gaming-desktop-sporting-an-intel-core-ultra-7-cpu-and-32gb-of-ddr5-at-38-percent-discount-this-performant-mid-tower-prebuilt-pc-packs-a-punch",
-   "date": "2026-11-27T18:20:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "China’s AI hardware push is moving beyond GPUs to the PCBs underneath them — Beijing races to corner the market on copper foil and micro-drill bits as board complexity explodes",
-   "url": "https://www.tomshardware.com/tech-industry/manufacturing/chinas-ai-hardware-push-is-moving-beyond-gpus-to-the-pcbs-underneath-them-beijing-races-to-corner-the-market-on-copper-foil-and-micro-drill-bits-as-board-complexity-explodes",
-   "date": "2026-11-27T17:00:00.000Z"
   },
   {
    "source": "The Verge AI",
@@ -76,6 +94,12 @@
    "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
    "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
    "date": "2026-11-26T09:54:40.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "The Comprehensive Guide to Encrypted Inference with Tees",
+   "url": "https://trynito.ai/blog/encrypted-inference-tees",
+   "date": "2026-11-26T01:28:40.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -240,12 +264,6 @@
    "date": "2026-11-24T17:17:09.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "Meta brings its Muse AI assistant directly into Instagram DMs",
-   "url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
-   "date": "2026-11-24T17:00:00.000Z"
-  },
-  {
    "source": "Ars Technica",
    "title": "Amazon says hackers&#039; AI agents found and exploited 0-day with little human input",
    "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
@@ -346,24 +364,6 @@
    "title": "Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility",
    "url": "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/",
    "date": "2026-11-12T20:16:24.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI",
-   "url": "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/",
-   "date": "2026-11-10T21:12:59.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Vulnerability that lets hackers SSH into Linux devices is under active exploitation",
-   "url": "https://arstechnica.com/security/2026/11/vulnerability-that-lets-hackers-ssh-into-linux-devices-is-under-active-exploitation/",
-   "date": "2026-11-09T19:41:34.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Chainalysis says hackers stole credentials and tokens for all of its customers",
-   "url": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
-   "date": "2026-11-06T20:56:41.000Z"
   }
  ]
 }
