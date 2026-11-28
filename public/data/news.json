@@ -1,10 +1,16 @@
 {
- "asOf": "2026-11-27T21:29:33.000Z",
- "fetchedAt": "2026-11-27T23:28:09.255Z",
+ "asOf": "2026-11-27T23:06:29.000Z",
+ "fetchedAt": "2026-11-28T07:50:18.799Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "Hacker News",
+   "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+   "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+   "date": "2026-11-27T23:06:29.000Z"
+  },
   {
    "source": "Tom's Hardware",
    "title": "AMD's ultimate Ryzen 9 9950X3D2 CPU is down to its lowest price with $140 savings",
@@ -52,24 +58,6 @@
    "title": "Android’s DIY widgets are a bit of vibe-coding fun",
    "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
    "date": "2026-11-27T14:00:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Claude sabotaging ML research tasks?",
-   "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-   "date": "2026-11-27T08:28:08.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Group chat where your AI talks behind your back",
-   "url": "https://construct22.com/",
-   "date": "2026-11-27T06:44:34.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "AI made self-hosting fun again",
-   "url": "https://janlukas.blog/posts/ai-self-hosting",
-   "date": "2026-11-26T21:47:45.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -364,6 +352,18 @@
    "title": "Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI",
    "url": "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/",
    "date": "2026-11-10T21:12:59.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Vulnerability that lets hackers SSH into Linux devices is under active exploitation",
+   "url": "https://arstechnica.com/security/2026/11/vulnerability-that-lets-hackers-ssh-into-linux-devices-is-under-active-exploitation/",
+   "date": "2026-11-09T19:41:34.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Chainalysis says hackers stole credentials and tokens for all of its customers",
+   "url": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
+   "date": "2026-11-06T20:56:41.000Z"
   }
  ]
 }
