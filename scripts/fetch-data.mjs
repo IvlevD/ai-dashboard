@@ -208,6 +208,8 @@ const GPUS = [
   ['tesla-v100-32', 'Tesla V100 32GB', 'server', 32], ['tesla-t4', 'Tesla T4', 'server', 16], ['instinct-mi50-16', 'Instinct MI50 16GB', 'server', 16],
   ['instinct-mi50-32', 'Instinct MI50 32GB', 'server', 32], ['a100-40', 'A100 40GB', 'server', 40], ['a40', 'A40 48GB', 'server', 48],
   ['quadro-rtx-8000', 'Quadro RTX 8000', 'workstation', 48], ['rtx-a6000', 'RTX A6000', 'workstation', 48], ['rtx-a5000', 'RTX A5000', 'workstation', 24], ['rtx-6000-ada', 'RTX 6000 Ada', 'workstation', 48],
+  // 8 GB SKU; VRAM stored as 64 GB (unlocked). GPU Sold started tracking this slug in late 2026.
+  ['cmp-170hx', 'CMP 170HX', 'mining', 64],
 ];
 async function usedGpus() {
   const items = [];
@@ -223,10 +225,12 @@ async function usedGpus() {
       const median = m ? num(m[1]) : null; // null => no reliable "typical" price today
       const last = history.at(-1);
       const weekAgo = history.at(-8);
-      items.push({ slug, label, kind, vram, median, lastTape: last?.median ?? null, lastDate: last?.date ?? null,
+      const item = { slug, label, kind, vram, median, lastTape: last?.median ?? null, lastDate: last?.date ?? null,
         range: r ? [num(r[1]), num(r[2])] : null, sales: m ? +m[2] : null, windowDays: m ? +m[3] : null,
         change7d: last && weekAgo ? +(((last.median - weekAgo.median) / weekAgo.median) * 100).toFixed(1) : null,
-        history: history.map((h) => [h.date, h.median, h.n]), url: `https://gpusold.com/gpu/${slug}` });
+        history: history.map((h) => [h.date, h.median, h.n]), url: `https://gpusold.com/gpu/${slug}` };
+      if (slug === 'cmp-170hx') item.vramNote = '64 GB after the cmpunlocker driver patch (8 GB SKU); 8 GB stock. The 10 GB SKU unlocks to 40 GB.';
+      items.push(item);
     } catch (e) { console.warn('  gpu', slug, e.message); }
     await sleep(400);
   }
@@ -248,7 +252,7 @@ async function ssdIndex() {
   return { asOf: items.at(-1).date, fetchedAt: now(), status: 'live', source: 'RAMList SSD Price Index (median $/TB, new drives, US retail; 100 = Sep 2 2026)', sourceUrl: 'https://ramlist.com/ssd-price-index', items };
 }
 
-// ---------------- NVIDIA CMP 170HX (not tracked by GPU Sold) — community price log on cmp.wiki ----------------
+// ---------------- NVIDIA CMP 170HX — cmp.wiki community price log (fallback if GPU Sold has no page) ----------------
 // Uses only rows a member reported as an actual transaction (kind "paid" or "sold"), single USD price, any variant.
 async function cmp170hx() {
   const html = await get('https://cmp.wiki/prices/', { timeout: 45000 });
