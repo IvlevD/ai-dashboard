@@ -1,15 +1,81 @@
 {
- "asOf": "2026-11-29T04:07:39.000Z",
- "fetchedAt": "2026-11-29T07:28:40.336Z",
+ "asOf": "2026-11-29T17:12:02.000Z",
+ "fetchedAt": "2026-11-29T17:52:36.475Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
    "source": "Hacker News",
-   "title": "Show HN: Interactive model benchmarks from routing real development work",
-   "url": "https://oreshkin-model-atlas.cybertest.workers.dev/",
-   "date": "2026-11-29T04:07:39.000Z"
+   "title": "Claude can directly insert backdoors in VLMs using weight-space programming",
+   "url": "https://arxiv.org/abs/2611.27425",
+   "date": "2026-11-29T17:12:02.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+   "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+   "date": "2026-11-29T16:24:27.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "North Korea shows off 'Fountain of Wisdom' AI chatbot",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/north-korea-shows-off-new-fountain-of-wisdom-ai-chatbot-homegrown-llm-bans-socio-political-queries-and-warns-users-they-are-fully-responsible-for-consequences",
+   "date": "2026-11-29T16:22:19.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+   "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+   "date": "2026-11-29T15:36:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Google account banned due to Gemini usage",
+   "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+   "date": "2026-11-29T14:01:07.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Bilibili creator proves Gigabyte GPU RGB effects cause gaming performance drops",
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/bilibili-creator-proves-gigabyte-gpu-rgb-effects-cause-gaming-performance-drops-gigabyte-china-allegedly-told-investigators-it-fired-the-entire-gcc-team",
+   "date": "2026-11-29T13:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "AI data centers are moving into downtown skyscrapers",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-are-moving-into-downtown-skyscrapers-developers-propose-11-to-13-story-urban-towers-despite-heavy-floor-retrofits-and-electrical-grid-strain",
+   "date": "2026-11-29T12:50:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Fire-suited robot dog withstood 1,832 Fahrenheit blaze in tests",
+   "url": "https://www.tomshardware.com/tech-industry/robotics/fire-suited-robot-dog-withstood-1-832-fahrenheit-blaze-in-tests-operated-for-10-minutes-in-the-extreme-heat-without-damage-lightweight-6mm-material-will-soon-be-tested-for-human-firefighters",
+   "date": "2026-11-29T12:30:44.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Flood of AI-coded games cancels this year’s Atari Homebrew Awards",
+   "url": "https://www.tomshardware.com/video-games/retro-gaming/flood-of-ai-coded-games-cancels-this-years-atari-homebrew-awards-some-developers-were-pumping-out-multiple-games-a-week-and-theres-no-reliable-way-to-separate-human-from-ai",
+   "date": "2026-11-29T12:30:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Bitluni builds a 20-cent USB GPU from a single microcontroller",
+   "url": "https://www.tomshardware.com/video-games/retro-gaming/bitluni-builds-a-20-cent-usb-gpu-from-a-single-microcontroller-uses-pwm-tricks-and-sram-caching-for-a-24x-speed-boost-outputs-rick-astley-animations-to-a-crt-tv",
+   "date": "2026-11-29T11:30:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "3D-printed molar clip turns silent mouth movements into AI prompts",
+   "url": "https://www.tomshardware.com/peripherals/wearable-tech/this-tooth-mounted-device-recognizes-silent-speech-and-could-be-a-discreet-way-to-use-voice-commands-or-talk-to-ai-early-invisispeech-tests-finds-the-device-correctly-recognizes-speech-over-90-percent-of-the-time",
+   "date": "2026-11-29T11:00:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+   "date": "2026-11-29T10:46:31.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -30,52 +96,16 @@
    "date": "2026-11-28T17:46:47.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Memory shortage could ease years earlier than RAM makers claim — TrendForce says RAM pricing will stabilize in 2027 and drop in 2028",
-   "url": "https://www.tomshardware.com/pc-components/dram/memory-shortage-could-ease-years-earlier-than-ram-makers-claim-trendforce-says-ram-pricing-will-stabilize-in-2027-and-drop-in-2028",
-   "date": "2026-11-28T17:20:55.000Z"
-  },
-  {
    "source": "Hacker News",
    "title": "Silently degrading the model's capabilities is sabotage",
    "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
    "date": "2026-11-28T15:55:54.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang",
-   "date": "2026-11-28T15:22:32.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Sakana AI&#8217;s CEO says its homegrown models are about more than Japan&#8217;s national security",
    "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
    "date": "2026-11-28T14:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Caveman repurposes old mining rig for local AI, pools 72GB VRAM across mismatched GPUs",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/caveman-repurposes-old-mining-rig-for-local-ai-pools-72gb-vram-across-mismatched-gpus-pcie-x1-slot-hits-just-10-percent-load-while-running-a-120b-model",
-   "date": "2026-11-28T14:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "FCC approves Elon Musk’s 1-million-satellite 'Starmind' orbital data center plan",
-   "url": "https://www.tomshardware.com/tech-industry/space/fcc-approves-elon-musks-1-million-satellite-starmind-orbital-data-center-plan-first-747-sized-compute-unit-due-by-2033-despite-kessler-syndrome-fears",
-   "date": "2026-11-28T13:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "AI enthusiast deletes Linux for a 24KB pure assembly OS that boots in 74 milliseconds",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
-   "date": "2026-11-28T12:00:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-   "date": "2026-11-28T10:37:40.000Z"
   },
   {
    "source": "The Verge AI",
@@ -228,12 +258,6 @@
    "date": "2026-11-24T21:32:38.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
-   "url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
-   "date": "2026-11-24T21:19:52.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "Jensen Huang reportedly tells Nvidia staff it&#8217;s ‘not true’ Trump got him rehired",
    "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
@@ -340,30 +364,6 @@
    "title": "Windows 0-day dropped by disgruntled researcher hands hackers System rights",
    "url": "https://arstechnica.com/security/2026/11/windows-0-day-dropped-by-disgruntled-researcher-hands-hackers-system-rights/",
    "date": "2026-11-13T16:26:32.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility",
-   "url": "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/",
-   "date": "2026-11-12T20:16:24.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI",
-   "url": "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/",
-   "date": "2026-11-10T21:12:59.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Vulnerability that lets hackers SSH into Linux devices is under active exploitation",
-   "url": "https://arstechnica.com/security/2026/11/vulnerability-that-lets-hackers-ssh-into-linux-devices-is-under-active-exploitation/",
-   "date": "2026-11-09T19:41:34.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Chainalysis says hackers stole credentials and tokens for all of its customers",
-   "url": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
-   "date": "2026-11-06T20:56:41.000Z"
   }
  ]
 }
