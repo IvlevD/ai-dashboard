@@ -1,15 +1,15 @@
 {
- "asOf": "2026-11-28T21:07:14.000Z",
- "fetchedAt": "2026-11-28T23:41:54.824Z",
+ "asOf": "2026-11-29T04:07:39.000Z",
+ "fetchedAt": "2026-11-29T07:28:40.336Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
    "source": "Hacker News",
-   "title": "Connect to a livestream and make a robot toss balls",
-   "url": "https://balltoss.comma.ai/",
-   "date": "2026-11-28T21:07:14.000Z"
+   "title": "Show HN: Interactive model benchmarks from routing real development work",
+   "url": "https://oreshkin-model-atlas.cybertest.workers.dev/",
+   "date": "2026-11-29T04:07:39.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -48,12 +48,6 @@
    "date": "2026-11-28T15:22:32.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-   "url": "https://github.com/RiccardoSottini/AffrescoUI",
-   "date": "2026-11-28T14:09:39.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Sakana AI&#8217;s CEO says its homegrown models are about more than Japan&#8217;s national security",
    "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
@@ -76,12 +70,6 @@
    "title": "AI enthusiast deletes Linux for a 24KB pure assembly OS that boots in 74 milliseconds",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
    "date": "2026-11-28T12:00:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-   "date": "2026-11-28T11:57:04.000Z"
   },
   {
    "source": "Hacker News",
@@ -364,6 +352,18 @@
    "title": "Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI",
    "url": "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/",
    "date": "2026-11-10T21:12:59.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Vulnerability that lets hackers SSH into Linux devices is under active exploitation",
+   "url": "https://arstechnica.com/security/2026/11/vulnerability-that-lets-hackers-ssh-into-linux-devices-is-under-active-exploitation/",
+   "date": "2026-11-09T19:41:34.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Chainalysis says hackers stole credentials and tokens for all of its customers",
+   "url": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
+   "date": "2026-11-06T20:56:41.000Z"
   }
  ]
 }
