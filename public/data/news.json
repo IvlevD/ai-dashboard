@@ -1,15 +1,63 @@
 {
- "asOf": "2026-11-29T17:12:02.000Z",
- "fetchedAt": "2026-11-29T17:52:36.475Z",
+ "asOf": "2026-11-29T23:39:37.000Z",
+ "fetchedAt": "2026-11-30T00:17:36.139Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
    "source": "Hacker News",
-   "title": "Claude can directly insert backdoors in VLMs using weight-space programming",
-   "url": "https://arxiv.org/abs/2611.27425",
-   "date": "2026-11-29T17:12:02.000Z"
+   "title": "Claude and I Found a Dwarf Planet Candidate",
+   "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+   "date": "2026-11-29T23:39:37.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Best Cyber Monday gaming GPU deals 2026",
+   "url": "https://www.tomshardware.com/pc-components/gpus/best-gaming-graphics-card-gpu-deals-nvidia-rtx-amd-intel",
+   "date": "2026-11-29T22:51:12.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+   "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+   "date": "2026-11-29T21:54:57.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "The End of Robot Learning and the Last Research Agenda",
+   "url": "https://vedder.io/misc/end_of_robot_learning.html",
+   "date": "2026-11-29T21:48:10.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+   "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+   "date": "2026-11-29T21:46:02.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Jensen Huang scheduled to testify before Congress this week",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+   "date": "2026-11-29T21:43:48.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+   "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+   "date": "2026-11-29T21:29:31.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Intel's flagship Core i9-14900K drops to all-time low price of $359.99",
+   "url": "https://www.tomshardware.com/pc-components/cpus/intels-flagship-core-i9-14900k-drops-to-all-time-low-price-of-usd359-99-deal-on-raptor-lake-refresh-cpu-beats-previous-best-by-usd40",
+   "date": "2026-11-29T19:00:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+   "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+   "date": "2026-11-29T18:28:11.000Z"
   },
   {
    "source": "Hacker News",
@@ -28,12 +76,6 @@
    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
    "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
    "date": "2026-11-29T15:36:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Google account banned due to Gemini usage",
-   "url": "https://twitter.com/complex_maths/status/2126864616538165581",
-   "date": "2026-11-29T14:01:07.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -94,12 +136,6 @@
    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
    "date": "2026-11-28T17:46:47.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Silently degrading the model's capabilities is sabotage",
-   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-   "date": "2026-11-28T15:55:54.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -246,28 +282,10 @@
    "date": "2026-11-24T21:48:27.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "Even the best AI agents struggle with everyday life",
-   "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-   "date": "2026-11-24T21:33:29.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
-   "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
-   "date": "2026-11-24T21:32:38.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "Jensen Huang reportedly tells Nvidia staff it&#8217;s ‘not true’ Trump got him rehired",
    "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
    "date": "2026-11-24T20:02:03.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "David Fincher is being dragged for suspected use of AI in his latest film",
-   "url": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
-   "date": "2026-11-24T18:15:00.000Z"
   },
   {
    "source": "Ars Technica",
@@ -346,24 +364,6 @@
    "title": "The open-source movement wants Jensen Huang back",
    "url": "https://www.technologyreview.com/2026/11/16/1148624/the-open-source-movement-wants-jensen-huang-back/",
    "date": "2026-11-16T18:38:47.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Building trustworthy AI by fencing it in, not predicting it",
-   "url": "https://www.technologyreview.com/2026/11/16/1148565/building-trustworthy-ai-by-fencing-it-in-not-predicting-it/",
-   "date": "2026-11-16T16:04:28.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Building AI that can work across the enterprise",
-   "url": "https://www.technologyreview.com/2026/11/16/1146070/building-ai-that-can-work-across-the-enterprise/",
-   "date": "2026-11-16T13:00:00.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Windows 0-day dropped by disgruntled researcher hands hackers System rights",
-   "url": "https://arstechnica.com/security/2026/11/windows-0-day-dropped-by-disgruntled-researcher-hands-hackers-system-rights/",
-   "date": "2026-11-13T16:26:32.000Z"
   }
  ]
 }
