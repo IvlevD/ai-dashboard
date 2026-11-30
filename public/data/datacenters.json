@@ -1,6 +1,6 @@
 {
- "asOf": "2026-11-30T00:17:35.367Z",
- "fetchedAt": "2026-11-30T00:17:35.367Z",
+ "asOf": "2026-11-30T13:42:07.794Z",
+ "fetchedAt": "2026-11-30T13:42:07.794Z",
  "status": "live",
  "source": "Epoch AI — Frontier Data Centers dataset (CC BY 4.0)",
  "sourceUrl": "https://epoch.ai/data/data-centers",
@@ -40,6 +40,17 @@
    "project": "Project Rainier"
   },
   {
+   "name": "Meta Prometheus",
+   "h100e": 770146,
+   "powerMW": 676,
+   "costB": 25.6,
+   "owner": "Meta",
+   "users": "Meta",
+   "chips": "B300",
+   "country": "United States",
+   "project": "Prometheus"
+  },
+  {
    "name": "Microsoft Fairwater Atlanta",
    "h100e": 768769,
    "powerMW": 636,
@@ -71,17 +82,6 @@
    "chips": "H100,B300",
    "country": "Malaysia",
    "project": ""
-  },
-  {
-   "name": "Meta Prometheus",
-   "h100e": 536343,
-   "powerMW": 471,
-   "costB": 17.8,
-   "owner": "Meta",
-   "users": "Meta",
-   "chips": "B300",
-   "country": "United States",
-   "project": "Prometheus"
   },
   {
    "name": "DayOne Kempas",

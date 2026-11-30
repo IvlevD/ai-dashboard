@@ -1,13 +1,73 @@
 {
- "asOf": "2026-11-29T23:39:37.000Z",
- "fetchedAt": "2026-11-30T00:17:36.139Z",
+ "asOf": "2026-11-30T13:25:33.000Z",
+ "fetchedAt": "2026-11-30T13:42:08.583Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
+   "source": "Tom's Hardware",
+   "title": "Google continues Belgium AI data center construction without a permit; authorities order halt",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/google-continues-belgium-data-center-construction-without-permit-strike-two-from-googles-earlier-illegal-tree-cutting-in-finland",
+   "date": "2026-11-30T13:25:33.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+   "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+   "date": "2026-11-30T13:14:30.000Z"
+  },
+  {
    "source": "Hacker News",
-   "title": "Claude and I Found a Dwarf Planet Candidate",
+   "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+   "url": "https://weights-as-code.pages.dev/",
+   "date": "2026-11-30T13:00:19.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Greater Zurich: A frontier lab for physical AI",
+   "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+   "date": "2026-11-30T13:00:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "AI is Now Smarter than Me",
+   "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+   "date": "2026-11-30T12:56:40.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+   "url": "https://github.com/QuixiAI/nvdriver",
+   "date": "2026-11-30T12:24:47.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "People report Claude sabotages any ML-related projects/tasks",
+   "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+   "date": "2026-11-30T12:09:28.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
+   "url": "https://github.com/0xSufi/fieldforge",
+   "date": "2026-11-30T12:05:44.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Grab this CyberPowerPC 9800X3D gaming rig at a nearly pre-AI shortage price",
+   "url": "https://www.tomshardware.com/desktops/gaming-pcs/grab-this-cyberpowerpc-9800x3d-gaming-rig-at-a-nearly-pre-ai-shortage-price-radeon-rx-9070-gre-powered-gaming-pc-is-just-usd1599",
+   "date": "2026-11-30T11:51:51.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "AI learns from us. How can we learn from AI?",
+   "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+   "date": "2026-11-30T10:00:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Claude and I found a dwarf planet candidate",
    "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
    "date": "2026-11-29T23:39:37.000Z"
   },
@@ -24,18 +84,6 @@
    "date": "2026-11-29T21:54:57.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "The End of Robot Learning and the Last Research Agenda",
-   "url": "https://vedder.io/misc/end_of_robot_learning.html",
-   "date": "2026-11-29T21:48:10.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-   "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-   "date": "2026-11-29T21:46:02.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "Jensen Huang scheduled to testify before Congress this week",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
@@ -48,76 +96,22 @@
    "date": "2026-11-29T21:29:31.000Z"
   },
   {
+   "source": "Hacker News",
+   "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+   "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+   "date": "2026-11-29T19:54:02.000Z"
+  },
+  {
    "source": "Tom's Hardware",
    "title": "Intel's flagship Core i9-14900K drops to all-time low price of $359.99",
    "url": "https://www.tomshardware.com/pc-components/cpus/intels-flagship-core-i9-14900k-drops-to-all-time-low-price-of-usd359-99-deal-on-raptor-lake-refresh-cpu-beats-previous-best-by-usd40",
    "date": "2026-11-29T19:00:00.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-   "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-   "date": "2026-11-29T18:28:11.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-   "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-   "date": "2026-11-29T16:24:27.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "North Korea shows off 'Fountain of Wisdom' AI chatbot",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/north-korea-shows-off-new-fountain-of-wisdom-ai-chatbot-homegrown-llm-bans-socio-political-queries-and-warns-users-they-are-fully-responsible-for-consequences",
-   "date": "2026-11-29T16:22:19.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
    "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
    "date": "2026-11-29T15:36:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Bilibili creator proves Gigabyte GPU RGB effects cause gaming performance drops",
-   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/bilibili-creator-proves-gigabyte-gpu-rgb-effects-cause-gaming-performance-drops-gigabyte-china-allegedly-told-investigators-it-fired-the-entire-gcc-team",
-   "date": "2026-11-29T13:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "AI data centers are moving into downtown skyscrapers",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-are-moving-into-downtown-skyscrapers-developers-propose-11-to-13-story-urban-towers-despite-heavy-floor-retrofits-and-electrical-grid-strain",
-   "date": "2026-11-29T12:50:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Fire-suited robot dog withstood 1,832 Fahrenheit blaze in tests",
-   "url": "https://www.tomshardware.com/tech-industry/robotics/fire-suited-robot-dog-withstood-1-832-fahrenheit-blaze-in-tests-operated-for-10-minutes-in-the-extreme-heat-without-damage-lightweight-6mm-material-will-soon-be-tested-for-human-firefighters",
-   "date": "2026-11-29T12:30:44.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Flood of AI-coded games cancels this year’s Atari Homebrew Awards",
-   "url": "https://www.tomshardware.com/video-games/retro-gaming/flood-of-ai-coded-games-cancels-this-years-atari-homebrew-awards-some-developers-were-pumping-out-multiple-games-a-week-and-theres-no-reliable-way-to-separate-human-from-ai",
-   "date": "2026-11-29T12:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Bitluni builds a 20-cent USB GPU from a single microcontroller",
-   "url": "https://www.tomshardware.com/video-games/retro-gaming/bitluni-builds-a-20-cent-usb-gpu-from-a-single-microcontroller-uses-pwm-tricks-and-sram-caching-for-a-24x-speed-boost-outputs-rick-astley-animations-to-a-crt-tv",
-   "date": "2026-11-29T11:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "3D-printed molar clip turns silent mouth movements into AI prompts",
-   "url": "https://www.tomshardware.com/peripherals/wearable-tech/this-tooth-mounted-device-recognizes-silent-speech-and-could-be-a-discreet-way-to-use-voice-commands-or-talk-to-ai-early-invisispeech-tests-finds-the-device-correctly-recognizes-speech-over-90-percent-of-the-time",
-   "date": "2026-11-29T11:00:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-   "date": "2026-11-29T10:46:31.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -282,12 +276,6 @@
    "date": "2026-11-24T21:48:27.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "Jensen Huang reportedly tells Nvidia staff it&#8217;s ‘not true’ Trump got him rehired",
-   "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
-   "date": "2026-11-24T20:02:03.000Z"
-  },
-  {
    "source": "Ars Technica",
    "title": "Amazon says hackers&#039; AI agents found and exploited 0-day with little human input",
    "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
@@ -364,6 +352,18 @@
    "title": "The open-source movement wants Jensen Huang back",
    "url": "https://www.technologyreview.com/2026/11/16/1148624/the-open-source-movement-wants-jensen-huang-back/",
    "date": "2026-11-16T18:38:47.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Building trustworthy AI by fencing it in, not predicting it",
+   "url": "https://www.technologyreview.com/2026/11/16/1148565/building-trustworthy-ai-by-fencing-it-in-not-predicting-it/",
+   "date": "2026-11-16T16:04:28.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Windows 0-day dropped by disgruntled researcher hands hackers System rights",
+   "url": "https://arstechnica.com/security/2026/11/windows-0-day-dropped-by-disgruntled-researcher-hands-hackers-system-rights/",
+   "date": "2026-11-13T16:26:32.000Z"
   }
  ]
 }
