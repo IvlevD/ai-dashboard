@@ -1,6 +1,6 @@
 {
- "asOf": "2026-11-30T13:42:07.794Z",
- "fetchedAt": "2026-11-30T13:42:07.794Z",
+ "asOf": "2026-12-01T05:48:08.496Z",
+ "fetchedAt": "2026-12-01T05:48:08.496Z",
  "status": "live",
  "source": "Epoch AI — Frontier Data Centers dataset (CC BY 4.0)",
  "sourceUrl": "https://epoch.ai/data/data-centers",
@@ -106,6 +106,17 @@
    "project": "Microsoft AI WAN"
   },
   {
+   "name": "Google Fort Wayne",
+   "h100e": 383022,
+   "powerMW": 173,
+   "costB": 6.6,
+   "owner": "Google",
+   "users": "Google DeepMind",
+   "chips": "",
+   "country": "United States",
+   "project": ""
+  },
+  {
    "name": "Google Columbus",
    "h100e": 331986,
    "powerMW": 303,
@@ -150,6 +161,17 @@
    "project": ""
   },
   {
+   "name": "Google Red Oak",
+   "h100e": 279434,
+   "powerMW": 154,
+   "costB": 5.8,
+   "owner": "Google",
+   "users": "",
+   "chips": "TPU v6e",
+   "country": "United States",
+   "project": ""
+  },
+  {
    "name": "Colossus 1",
    "h100e": 275796,
    "powerMW": 340,
@@ -181,6 +203,17 @@
    "chips": "B200",
    "country": "United States",
    "project": ""
+  },
+  {
+   "name": "OpenAI Stargate UAE",
+   "h100e": 252653,
+   "powerMW": 200,
+   "costB": 7.6,
+   "owner": "G42",
+   "users": "OpenAI",
+   "chips": "B300",
+   "country": "United Arab Emirates",
+   "project": "Stargate"
   },
   {
    "name": "QTS Richmond 1",
@@ -300,39 +333,6 @@
    "owner": "Google",
    "users": "Google DeepMind",
    "chips": "TPU v5e,TPU v5p,TPU v6e,TPU v7",
-   "country": "United States",
-   "project": ""
-  },
-  {
-   "name": "Google Lincoln",
-   "h100e": 197575,
-   "powerMW": 141,
-   "costB": 5.3,
-   "owner": "Google",
-   "users": "",
-   "chips": "TPU v6e,TPU v7",
-   "country": "United States",
-   "project": ""
-  },
-  {
-   "name": "QTS Richmond 2",
-   "h100e": 182921,
-   "powerMW": 180,
-   "costB": 6.8,
-   "owner": "",
-   "users": "",
-   "chips": "",
-   "country": "United States",
-   "project": ""
-  },
-  {
-   "name": "Google The Dalles",
-   "h100e": 175341,
-   "powerMW": 154,
-   "costB": 5.8,
-   "owner": "Google",
-   "users": "",
-   "chips": "TPU v6e,TPU v5p,TPU v5e,TPU v7",
    "country": "United States",
    "project": ""
   }
