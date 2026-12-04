@@ -1,10 +1,88 @@
 {
- "asOf": "2026-12-04T14:45:00.000Z",
- "fetchedAt": "2026-12-04T14:51:59.998Z",
+ "asOf": "2026-12-04T22:07:35.000Z",
+ "fetchedAt": "2026-12-04T22:30:30.028Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "TechCrunch AI",
+   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+   "date": "2026-12-04T22:07:35.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Intel’s Nova Lake processors will not require new CPU cooler — chips require new motherboard, but existing LGA 1851 hardware gets compatibility support",
+   "url": "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support",
+   "date": "2026-12-04T21:30:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "date": "2026-12-04T21:02:42.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Japanese artist creates 600 million fake records with AI to poison the well of stolen data sold online",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/japanese-artist-creates-600-million-fake-records-with-ai-to-poison-the-well-of-stolen-data-sold-online-spoof-database-hosted-on-deliberately-flimsy-website-envision-every-country-having-fictional-information-in-the-future",
+   "date": "2026-12-04T21:00:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+   "url": "https://offlaneai.com/",
+   "date": "2026-12-04T20:58:12.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "C64 3D first person game written in assembly by an LLM",
+   "url": "https://github.com/needlestack/lest-c64",
+   "date": "2026-12-04T19:33:25.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Measuring model capabilities for pacing the frontier",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "date": "2026-12-04T19:32:35.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Who Is Accountable for the Acts of AI Systems?",
+   "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+   "date": "2026-12-04T19:20:57.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Jensen Huang&#8217;s testimony has made Nvidia&#8217;s mess a lot bigger",
+   "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+   "date": "2026-12-04T18:52:15.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+   "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+   "date": "2026-12-04T18:45:03.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Claude still falls for old jailbreak exploits",
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "date": "2026-12-04T18:03:19.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "url": "https://an.dywa.ng/ecc.html",
+   "date": "2026-12-04T16:00:11.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Intel Foundry customers mulling equity investments, CFO reveals",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered",
+   "date": "2026-12-04T15:30:00.000Z"
+  },
   {
    "source": "Tom's Hardware",
    "title": "AMD’s rebadged Steam Deck chip begins to appear in budget Chinese laptops",
@@ -60,24 +138,6 @@
    "date": "2026-12-04T10:00:00.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "An OS with no threads: The Actor Model",
-   "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-   "date": "2026-12-04T09:34:13.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Intellectual Debt After Generative AI",
-   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-   "date": "2026-12-04T07:24:44.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "I quit big tech to build with AI",
-   "url": "https://drawsolve.com/blog/building-with-ai",
-   "date": "2026-12-04T00:55:48.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
@@ -108,22 +168,10 @@
    "date": "2026-12-03T22:22:38.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Honeypots that hack the hacking agent back",
-   "url": "https://github.com/NebuSec/ArtexPot",
-   "date": "2026-12-03T21:20:34.000Z"
-  },
-  {
    "source": "Tom's Hardware",
    "title": "Congressman accuses Nvidia, Trump of violating constitutional restrictions on GPU export fees to China — ‘They were trying to do something illegal,’ says Gregory Meeks",
    "url": "https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks",
    "date": "2026-12-03T21:00:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-   "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-   "date": "2026-12-03T20:30:54.000Z"
   },
   {
    "source": "The Verge AI",
@@ -174,12 +222,6 @@
    "date": "2026-12-03T17:36:34.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Prelude 9B open European model",
-   "url": "https://openeurollm.eu/blog/prelude-announcement",
-   "date": "2026-12-03T17:32:51.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "LinkedIn still has a ton of AI posts",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
@@ -204,12 +246,6 @@
    "date": "2026-12-03T16:24:27.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-   "date": "2026-12-03T15:52:34.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
    "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
@@ -220,12 +256,6 @@
    "title": "Dew&#8217;s new web browser is an Arc alternative with AI agents",
    "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
    "date": "2026-12-03T15:17:42.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-   "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-   "date": "2026-12-03T15:16:24.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -264,22 +294,10 @@
    "date": "2026-12-03T12:30:00.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "New open-source Linux Nvidia GPU driver unlocks hidden performance and features",
-   "url": "https://www.tomshardware.com/pc-components/gpus/new-open-source-linux-nvidia-gpu-driver-unlocks-hidden-performance-and-features-26-percent-vram-bandwidth-boost-on-tesla-v100-cards-unlocks-sr-iov-vgpu-and-peer-to-peer-pcie-driver-written-in-rust",
-   "date": "2026-12-03T10:30:00.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
    "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
    "date": "2026-12-03T02:10:36.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Leaked AMD Zen 6 'Olympic Ridge' overclocking features reveal per-chiplet control and individual core clock floors — potentially significant features for stability and higher overclocking limits",
-   "url": "https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits",
-   "date": "2026-12-02T21:30:00.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -304,24 +322,6 @@
    "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
    "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
    "date": "2026-12-02T16:55:23.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-   "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-   "date": "2026-12-02T16:00:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-   "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-   "date": "2026-12-02T14:35:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "AWS is making Anthropic Claude available on-premises for the first time",
-   "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-   "date": "2026-12-02T14:00:00.000Z"
   },
   {
    "source": "Ars Technica",
