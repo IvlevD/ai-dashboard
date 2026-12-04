@@ -1,10 +1,76 @@
 {
- "asOf": "2026-12-04T00:55:48.000Z",
- "fetchedAt": "2026-12-04T04:18:14.231Z",
+ "asOf": "2026-12-04T14:45:00.000Z",
+ "fetchedAt": "2026-12-04T14:51:59.998Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "Tom's Hardware",
+   "title": "AMD’s rebadged Steam Deck chip begins to appear in budget Chinese laptops",
+   "url": "https://www.tomshardware.com/laptops/amds-rebadged-steam-deck-chip-begins-to-appear-in-budget-chinese-laptops-processor-resurfaces-as-ryzen-5-7525u-cpu-for-the-budget-market",
+   "date": "2026-12-04T14:45:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "US senators grill Jensen Huang on chip smuggling during brutal hearing",
+   "url": "https://www.tomshardware.com/tech-industry/big-tech/us-senators-grill-jensen-huang-on-chip-smuggling-during-brutal-hearing-your-only-priority-is-nvidias-profits-and-u-s-national-security-be-damned",
+   "date": "2026-12-04T14:16:19.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "DoorDash systems were hacked using ‘automated AI tools’",
+   "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+   "date": "2026-12-04T13:57:34.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+   "date": "2026-12-04T13:35:38.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "The biggest obstacle to runaway AI is paying for compute",
+   "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+   "date": "2026-12-04T13:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "32-year-old 1994 Jeep Cherokee transformed into an AI-controlled car with Claude-designed central computer",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/1994-jeep-cherokee-hacked-with-claude-now-has-ai-controlled-electronics-chatgpt-or-any-ai-can-be-used-to-operate-wipers-and-lights-monitor-fuel-and-more",
+   "date": "2026-12-04T12:10:12.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+   "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+   "date": "2026-12-04T12:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Chinese satellite firm used 16 Nvidia A800 GPUs to train military-spotting AI before selling a satellite to Iran",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-satellite-firm-used-16-nvidia-a800-gpus-to-train-military-spotting-ai-before-selling-a-satellite-to-iran-tehran-used-it-to-target-u-s-bases-in-saudi-arabia-and-jordan",
+   "date": "2026-12-04T10:30:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Overclocker uses Claude to crack a three-year-old RTX 3050 bottleneck",
+   "url": "https://www.tomshardware.com/pc-components/gpus/overclocker-uses-claude-to-crack-a-three-year-old-rtx-3050-bottleneck-ai-built-cuda-tools-expose-a-hidden-37-5-w-vbios-power-limit",
+   "date": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "An OS with no threads: The Actor Model",
+   "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+   "date": "2026-12-04T09:34:13.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Intellectual Debt After Generative AI",
+   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "date": "2026-12-04T07:24:44.000Z"
+  },
   {
    "source": "Hacker News",
    "title": "I quit big tech to build with AI",
@@ -16,12 +82,6 @@
    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
    "date": "2026-12-04T00:35:52.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Personal Finance in Claude",
-   "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-   "date": "2026-12-04T00:23:05.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -168,12 +228,6 @@
    "date": "2026-12-03T15:16:24.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "The head of Zocdoc is preparing for a world without websites",
-   "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
-   "date": "2026-12-03T15:00:00.000Z"
-  },
-  {
    "source": "Tom's Hardware",
    "title": "Nvidia made a secret agreement with the Chinese Communist Party, House Select claims",
    "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more",
@@ -216,12 +270,6 @@
    "date": "2026-12-03T10:30:00.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-   "date": "2026-12-03T10:28:30.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
    "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
@@ -232,12 +280,6 @@
    "title": "Leaked AMD Zen 6 'Olympic Ridge' overclocking features reveal per-chiplet control and individual core clock floors — potentially significant features for stability and higher overclocking limits",
    "url": "https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits",
    "date": "2026-12-02T21:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "AMD CTO says high RAM prices ‘will free up more memory for servers’ as desktop PC market declines",
-   "url": "https://www.tomshardware.com/pc-components/cpus/amd-cto-says-high-ram-prices-will-free-up-for-memory-for-servers-as-desktop-pc-market-declines-warns-of-decline-across-its-entire-set-of-skus-due-to-memory-shortage",
-   "date": "2026-12-02T21:00:00.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -252,12 +294,6 @@
    "date": "2026-12-02T19:29:16.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Iran threatens to attack AI data centers; disgruntled US residents send addresses of facilities to target",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
-   "date": "2026-12-02T17:38:11.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
    "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
@@ -270,22 +306,10 @@
    "date": "2026-12-02T16:55:23.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Nvidia VP who had affair with Jensen Huang on leave, report claims",
-   "url": "https://www.tomshardware.com/tech-industry/nvidia-vp-who-had-affair-with-jensen-huang-on-leave-report-claims-kimberly-powell-not-seen-since-revelation-of-relationship-with-ceo",
-   "date": "2026-12-02T16:30:00.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Instagram cracks down on undisclosed realistic AI-generated content",
    "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
    "date": "2026-12-02T16:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Vibe-coded AI project brings native Corsair iCUE Link RGB support to Fan Control",
-   "url": "https://www.tomshardware.com/pc-components/case-fans/vibe-coded-ai-project-brings-native-corsair-icue-link-rgb-support-to-fan-control-no-background-apps-required-unifies-corsair-cooling-and-rgb-management",
-   "date": "2026-12-02T14:43:46.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -298,24 +322,6 @@
    "title": "AWS is making Anthropic Claude available on-premises for the first time",
    "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
    "date": "2026-12-02T14:00:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Ambani&#8217;s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-   "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-   "date": "2026-12-02T13:01:50.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Jensen Huang’s five-page statement sheds light on Nvidia’s next steps in the AI race",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/jensen-huangs-five-page-statement-sheds-light-on-nvidias-next-steps-in-the-ai-race-securing-a-future-for-open-weight-ai-and-keeping-cuda-relevant",
-   "date": "2026-12-02T11:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Georgia city manager used ChatGPT to draft a data center ordinance with a zoning district the city reportedly doesn't have",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/georgia-city-manager-had-chatgpt-write-a-data-center-ordinance-the-council-later-rescinded-reword-this-without-sound-ing-like-we-broke-the-law-manager-reportedly-prompted-after-skipping-public-hearing",
-   "date": "2026-12-02T11:00:00.000Z"
   },
   {
    "source": "Ars Technica",
@@ -358,12 +364,6 @@
    "title": "Amazon takes another shot at productivity software, this time with AI agents",
    "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
    "date": "2026-11-30T20:13:36.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "AI has helped crack the No. 1 problem in math. What now?",
-   "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-   "date": "2026-11-30T18:19:07.000Z"
   }
  ]
 }
