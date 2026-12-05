@@ -1,10 +1,76 @@
 {
- "asOf": "2026-12-05T01:56:13.000Z",
- "fetchedAt": "2026-12-05T07:47:11.011Z",
+ "asOf": "2026-12-05T17:24:50.000Z",
+ "fetchedAt": "2026-12-05T18:00:18.956Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "Hacker News",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+   "date": "2026-12-05T17:24:50.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "date": "2026-12-05T17:22:31.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Jensen Huang does not recall",
+   "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+   "date": "2026-12-05T16:45:11.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
+   "url": "https://mistral.ai/products/vibe/",
+   "date": "2026-12-05T15:38:36.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+   "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+   "date": "2026-12-05T15:34:07.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Best Buy slashes $890 off the RTX 5070-powered HP HyperX Omen 15 gaming laptop — 16-core Ryzen 9 8940HX, 180 Hz 2.5K display, and upgradeable memory",
+   "url": "https://www.tomshardware.com/laptops/gaming-laptops/best-buy-slashes-usd890-off-the-rtx-5070-powered-hp-hyperx-omen-15-gaming-laptop-16-core-ryzen-9-8940hx-180-hz-2-5k-display-and-upgradeable-memory",
+   "date": "2026-12-05T15:11:20.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+   "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+   "date": "2026-12-05T15:00:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+   "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+   "date": "2026-12-05T14:23:49.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "OpenAI mcpfs: MCP Filesystem Tools",
+   "url": "https://github.com/openai/mcpfs",
+   "date": "2026-12-05T13:06:08.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Car owner uses Claude AI to correctly diagnose car problem from 2-minute audio recording",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis",
+   "date": "2026-12-05T12:42:33.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Pipeline feeding xAI’s Colossus 2 data center vents 219 tonnes of natural gas to the atmosphere in 20 minutes",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge",
+   "date": "2026-12-05T12:00:00.000Z"
+  },
   {
    "source": "Hacker News",
    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
@@ -18,12 +84,6 @@
    "date": "2026-12-05T01:29:08.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "My OpenAI Dot made a discovery without me asking",
-   "url": "https://echo.ls/dots-cwc/",
-   "date": "2026-12-05T00:32:42.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
@@ -34,12 +94,6 @@
    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
    "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
    "date": "2026-12-04T22:07:35.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-   "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-   "date": "2026-12-04T22:01:24.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -60,12 +114,6 @@
    "date": "2026-12-04T21:00:00.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Measuring model capabilities for pacing the frontier",
-   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-   "date": "2026-12-04T19:32:35.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Jensen Huang&#8217;s testimony has made Nvidia&#8217;s mess a lot bigger",
    "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
@@ -76,18 +124,6 @@
    "title": "Trump is flip-flopping on Jensen Huang — or is he?",
    "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
    "date": "2026-12-04T18:45:03.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Claude still falls for old jailbreak exploits",
-   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-   "date": "2026-12-04T18:03:19.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-   "url": "https://an.dywa.ng/ecc.html",
-   "date": "2026-12-04T16:00:11.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -138,18 +174,6 @@
    "date": "2026-12-04T10:30:00.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Overclocker uses Claude to crack a three-year-old RTX 3050 bottleneck",
-   "url": "https://www.tomshardware.com/pc-components/gpus/overclocker-uses-claude-to-crack-a-three-year-old-rtx-3050-bottleneck-ai-built-cuda-tools-expose-a-hidden-37-5-w-vbios-power-limit",
-   "date": "2026-12-04T10:00:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "An OS with no threads: The Actor Model",
-   "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-   "date": "2026-12-04T09:34:13.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
@@ -180,12 +204,6 @@
    "date": "2026-12-03T22:22:38.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Congressman accuses Nvidia, Trump of violating constitutional restrictions on GPU export fees to China — ‘They were trying to do something illegal,’ says Gregory Meeks",
-   "url": "https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks",
-   "date": "2026-12-03T21:00:00.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "OpenAI slapped with a human rights complaint over its climate pollution",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
@@ -208,12 +226,6 @@
    "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
    "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
    "date": "2026-12-03T19:28:02.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Cloudflare accelerates full shift to post-quantum encryption amid AI-driven cracking fears — TLS certificates to be replaced with quantum-safe Merkle Tree Certificates in 2027",
-   "url": "https://www.tomshardware.com/tech-industry/cyber-security/cloudflare-accelerates-full-shift-to-post-quantum-encryption-amid-ai-driven-cracking-fears-tls-certificates-to-be-replaced-with-quantum-safe-merkle-tree-certificates-in-2027",
-   "date": "2026-12-03T19:19:11.000Z"
   },
   {
    "source": "The Verge AI",
@@ -252,12 +264,6 @@
    "date": "2026-12-03T16:27:49.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-   "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-   "date": "2026-12-03T16:24:27.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
    "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
@@ -268,12 +274,6 @@
    "title": "Dew&#8217;s new web browser is an Arc alternative with AI agents",
    "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
    "date": "2026-12-03T15:17:42.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Nvidia made a secret agreement with the Chinese Communist Party, House Select claims",
-   "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more",
-   "date": "2026-12-03T14:30:00.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -294,18 +294,6 @@
    "date": "2026-12-03T14:00:00.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Anthropic paper leaves RSA encryption intact as global cybersecurity panic intensifies",
-   "url": "https://www.tomshardware.com/tech-industry/cyber-security/anthropic-paper-leaves-rsa-encryption-intact-as-global-cybersecurity-panic-intensifies-november-30-study-addresses-theoretical-attacks-on-post-quantum-algorithms",
-   "date": "2026-12-03T13:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Nvidia debuts new AI models at GTC Washington, including Nemotron 4 Super and Jev-like decision model",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls",
-   "date": "2026-12-03T12:30:00.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
    "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
@@ -316,12 +304,6 @@
    "title": "Bernie Sanders declares AI a &#8216;national emergency&#8217; and calls upon Congress to &#8216;prevent a catastrophe for humanity&#8217;",
    "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
    "date": "2026-12-02T20:46:53.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-   "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-   "date": "2026-12-02T19:29:16.000Z"
   },
   {
    "source": "Ars Technica",
@@ -364,6 +346,24 @@
    "title": "Amazon takes another shot at productivity software, this time with AI agents",
    "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
    "date": "2026-11-30T20:13:36.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "AI has helped crack the No. 1 problem in math. What now?",
+   "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+   "date": "2026-11-30T18:19:07.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Here’s what you need to know about AI’s potential threat to encryption",
+   "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+   "date": "2026-11-30T16:40:30.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Greater Zurich: A frontier lab for physical AI",
+   "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+   "date": "2026-11-30T13:00:00.000Z"
   }
  ]
 }

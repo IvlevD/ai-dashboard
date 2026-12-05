@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-04T00:00:00.000Z",
- "fetchedAt": "2026-12-05T07:48:08.962Z",
+ "fetchedAt": "2026-12-05T18:01:16.055Z",
  "status": "live",
  "delayed": true,
  "source": "CNBC quote service + Nasdaq chart API (unofficial, may be delayed)",
