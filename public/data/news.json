@@ -1,10 +1,34 @@
 {
- "asOf": "2026-12-04T22:07:35.000Z",
- "fetchedAt": "2026-12-04T22:30:30.028Z",
+ "asOf": "2026-12-05T01:56:13.000Z",
+ "fetchedAt": "2026-12-05T07:47:11.011Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "Hacker News",
+   "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "date": "2026-12-05T01:56:13.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "date": "2026-12-05T01:29:08.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "My OpenAI Dot made a discovery without me asking",
+   "url": "https://echo.ls/dots-cwc/",
+   "date": "2026-12-05T00:32:42.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "date": "2026-12-05T00:14:47.000Z"
+  },
   {
    "source": "TechCrunch AI",
    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
@@ -12,8 +36,14 @@
    "date": "2026-12-04T22:07:35.000Z"
   },
   {
+   "source": "Hacker News",
+   "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+   "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+   "date": "2026-12-04T22:01:24.000Z"
+  },
+  {
    "source": "Tom's Hardware",
-   "title": "Intel’s Nova Lake processors will not require new CPU cooler — chips require new motherboard, but existing LGA 1851 hardware gets compatibility support",
+   "title": "Intel’s Nova Lake processors will not require new CPU cooler",
    "url": "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support",
    "date": "2026-12-04T21:30:00.000Z"
   },
@@ -31,27 +61,9 @@
   },
   {
    "source": "Hacker News",
-   "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
-   "url": "https://offlaneai.com/",
-   "date": "2026-12-04T20:58:12.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "C64 3D first person game written in assembly by an LLM",
-   "url": "https://github.com/needlestack/lest-c64",
-   "date": "2026-12-04T19:33:25.000Z"
-  },
-  {
-   "source": "Hacker News",
    "title": "Measuring model capabilities for pacing the frontier",
    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
    "date": "2026-12-04T19:32:35.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Who Is Accountable for the Acts of AI Systems?",
-   "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
-   "date": "2026-12-04T19:20:57.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -102,12 +114,6 @@
    "date": "2026-12-04T13:57:34.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-   "date": "2026-12-04T13:35:38.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "The biggest obstacle to runaway AI is paying for compute",
    "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
@@ -136,6 +142,12 @@
    "title": "Overclocker uses Claude to crack a three-year-old RTX 3050 bottleneck",
    "url": "https://www.tomshardware.com/pc-components/gpus/overclocker-uses-claude-to-crack-a-three-year-old-rtx-3050-bottleneck-ai-built-cuda-tools-expose-a-hidden-37-5-w-vbios-power-limit",
    "date": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "An OS with no threads: The Actor Model",
+   "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+   "date": "2026-12-04T09:34:13.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -310,18 +322,6 @@
    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
    "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
    "date": "2026-12-02T19:29:16.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-   "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-   "date": "2026-12-02T17:02:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-   "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-   "date": "2026-12-02T16:55:23.000Z"
   },
   {
    "source": "Ars Technica",
