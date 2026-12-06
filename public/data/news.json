@@ -1,39 +1,69 @@
 {
- "asOf": "2026-12-06T03:58:28.000Z",
- "fetchedAt": "2026-12-06T07:34:56.565Z",
+ "asOf": "2026-12-06T17:08:35.000Z",
+ "fetchedAt": "2026-12-06T17:53:40.869Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
    "source": "Hacker News",
-   "title": "Time to Replace the Managers with AI?",
-   "url": "https://openexecutive.ai",
-   "date": "2026-12-06T03:58:28.000Z"
+   "title": "Mid-conversation system instructions in the Gemini API",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "date": "2026-12-06T17:08:35.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+   "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+   "date": "2026-12-06T16:32:36.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "YouTube is demonetizing AI music",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+   "date": "2026-12-06T16:21:15.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions",
+   "url": "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage",
+   "date": "2026-12-06T16:06:54.000Z"
   },
   {
    "source": "Hacker News",
-   "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-   "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-   "date": "2026-12-06T02:30:00.000Z"
+   "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+   "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+   "date": "2026-12-06T14:46:23.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Steam game lets you build your own GPU from scratch",
+   "url": "https://www.tomshardware.com/video-games/pc-gaming/steam-game-lets-you-build-your-own-gpu-from-scratch-title-turns-engineering-problems-into-a-factory-simulation-while-teaching-you-about-logic",
+   "date": "2026-12-06T14:20:41.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "LLM UI Smells and How to Avoid Them",
+   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "date": "2026-12-06T13:36:11.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux",
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations",
+   "date": "2026-12-06T12:00:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+   "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+   "date": "2026-12-06T07:53:47.000Z"
   },
   {
    "source": "Hacker News",
    "title": "The bitter lesson for agent memory",
    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
    "date": "2026-12-06T00:06:28.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-   "url": "https://ghollbeck.github.io/claude-coke-blog/",
-   "date": "2026-12-06T00:06:27.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "I gave Claude a $100 drone and some instructions",
-   "url": "https://oleksgorpynich.com/blog/claude-drone",
-   "date": "2026-12-05T23:13:03.000Z"
   },
   {
    "source": "The Verge AI",
@@ -60,22 +90,10 @@
    "date": "2026-12-05T18:51:03.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "date": "2026-12-05T17:22:31.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Jensen Huang does not recall",
    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
    "date": "2026-12-05T16:45:11.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Mistral Vibe: The coding agent for chonky codebases",
-   "url": "https://mistral.ai/products/vibe/",
-   "date": "2026-12-05T15:38:36.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -150,24 +168,6 @@
    "date": "2026-12-04T18:45:03.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Intel Foundry customers mulling equity investments, CFO reveals",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered",
-   "date": "2026-12-04T15:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "AMD’s rebadged Steam Deck chip begins to appear in budget Chinese laptops",
-   "url": "https://www.tomshardware.com/laptops/amds-rebadged-steam-deck-chip-begins-to-appear-in-budget-chinese-laptops-processor-resurfaces-as-ryzen-5-7525u-cpu-for-the-budget-market",
-   "date": "2026-12-04T14:45:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "US senators grill Jensen Huang on chip smuggling during brutal hearing",
-   "url": "https://www.tomshardware.com/tech-industry/big-tech/us-senators-grill-jensen-huang-on-chip-smuggling-during-brutal-hearing-your-only-priority-is-nvidias-profits-and-u-s-national-security-be-damned",
-   "date": "2026-12-04T14:16:19.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "DoorDash systems were hacked using ‘automated AI tools’",
    "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
@@ -180,16 +180,16 @@
    "date": "2026-12-04T13:00:00.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "32-year-old 1994 Jeep Cherokee transformed into an AI-controlled car with Claude-designed central computer",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/1994-jeep-cherokee-hacked-with-claude-now-has-ai-controlled-electronics-chatgpt-or-any-ai-can-be-used-to-operate-wipers-and-lights-monitor-fuel-and-more",
-   "date": "2026-12-04T12:10:12.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
    "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
    "date": "2026-12-04T12:00:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+   "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+   "date": "2026-12-04T01:36:36.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -246,12 +246,6 @@
    "date": "2026-12-03T19:28:02.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-   "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-   "date": "2026-12-03T18:00:00.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "&#8216;The board did not ask me to leave,’ Jensen Huang says",
    "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
@@ -280,12 +274,6 @@
    "title": "Dew&#8217;s new web browser is an Arc alternative with AI agents",
    "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
    "date": "2026-12-03T15:17:42.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-   "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-   "date": "2026-12-03T14:20:33.000Z"
   },
   {
    "source": "MIT Tech Review AI",
@@ -364,6 +352,18 @@
    "title": "AI learns from us. How can we learn from AI?",
    "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
    "date": "2026-11-30T10:00:00.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Backblaze explains why it&#039;s sharing customer information with advertisers",
+   "url": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
+   "date": "2026-11-25T18:38:29.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Amazon says hackers&#039; AI agents found and exploited 0-day with little human input",
+   "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
+   "date": "2026-11-24T12:30:05.000Z"
   }
  ]
 }
