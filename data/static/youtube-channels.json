@@ -1,0 +1,20 @@
+{
+ "note": "Allowlist for the Trending AI videos panel. Channel IDs verified Nov 12 2026 against each channel's RSS feed title. aiFilter=true keeps only uploads whose title matches the keywords.",
+ "windowDays": 7,
+ "maxItems": 24,
+ "keywords": ["ai", "a\\.i\\.", "agi", "asi", "llm", "llms", "gpt", "chatgpt", "openai", "anthropic", "claude", "gemini", "deepmind", "grok", "xai", "llama", "qwen", "deepseek", "mistral", "kimi", "nvidia", "gpu", "model", "models", "agent", "agents", "agentic", "neural", "machine learning", "deep learning", "transformer", "superintelligence", "intelligence", "robot", "robots", "robotics", "copilot", "cursor", "vibe cod", "prompt", "inference", "training", "compute", "data ?cent", "sam altman", "altman", "hassabis", "sutskever", "karpathy", "musk", "zuckerberg", "jensen"],
+ "channels": [
+  {"id": "UCbfYPyITQ-7l4upoX8nvctg", "name": "Two Minute Papers", "handle": "@TwoMinutePapers"},
+  {"id": "UCZHmQk67mSJgfCCTn7xBfew", "name": "Yannic Kilcher", "handle": "@YannicKilcher"},
+  {"id": "UCXUPKJO5MZQN11PqgIvyuvQ", "name": "Andrej Karpathy", "handle": "@AndrejKarpathy"},
+  {"id": "UCNJ1Ymd5yFuUPtn21xtRbbw", "name": "AI Explained", "handle": "@aiexplained-official"},
+  {"id": "UCawZsQWqfGSbCI5yjkdVkTA", "name": "Matthew Berman", "handle": "@matthew_berman"},
+  {"id": "UCqcbQf6yw5KzRoDDcZ_wBSw", "name": "Wes Roth", "handle": "@WesRoth"},
+  {"id": "UCgfe2ooZD3VJPB6aJAnuQng", "name": "bycloud", "handle": "@bycloudAI"},
+  {"id": "UC55ODQSvARtgSyc8ThfiepQ", "name": "Sam Witteveen", "handle": "@samwitteveenai"},
+  {"id": "UCpV_X0VrL8-jg3t6wYGS-1g", "name": "1littlecoder", "handle": "@1littlecoder"},
+  {"id": "UCsBjURrPoezykLs9EqgamOA", "name": "Fireship", "handle": "@Fireship", "aiFilter": true},
+  {"id": "UCSHZKyawb77ixDdsGog4iWA", "name": "Lex Fridman", "handle": "@lexfridman", "aiFilter": true},
+  {"id": "UCXl4i9dYBrFOabk0xGmbkRA", "name": "Dwarkesh Patel", "handle": "@DwarkeshPatel"}
+ ]
+}

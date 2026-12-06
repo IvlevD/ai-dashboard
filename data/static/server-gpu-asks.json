@@ -1,0 +1,12 @@
+{
+ "asOf": "2026-11-11", "status": "snapshot",
+ "source": "CresvaMent daily index of US eBay ASKING prices (not sold prices)",
+ "sourceUrl": "https://cresvament.com/used-datacenter-gpu-prices",
+ "items": [
+  {"label":"A30 24GB","ask":2850,"chg":"+0.1% since Nov 3"},
+  {"label":"L4 24GB","ask":3990,"chg":"-9.3% since Oct 29"},
+  {"label":"L40S 48GB","ask":6495,"chg":"-16.7% since Nov 3"},
+  {"label":"A100 40GB PCIe","ask":8055,"chg":"+3.9% since Oct 29"},
+  {"label":"A100 80GB PCIe","ask":18999,"chg":"0.0% since Oct 29"}
+ ]
+}

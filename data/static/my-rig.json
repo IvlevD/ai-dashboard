@@ -1,0 +1,12 @@
+{
+ "status": "config",
+ "asOf": "2026-11-14",
+ "note": "Daniel's own hardware, as he described it on Nov 14 2026. GPU VRAM sizes are the cards' standard specs. Used values come from gpus-used.json when a matching slug exists.",
+ "items": [
+  {"name": "Mac Studio M5 Ultra", "kind": "mac", "role": "MLX / Hermes", "cpu": "36-core CPU", "gpu": "80-core GPU", "unifiedGB": 256, "storage": "1 TB", "slug": null},
+  {"name": "Ryzen PC", "kind": "pc", "role": "Omarchy / Ollama", "cpu": "AMD Ryzen 7 9850", "ramGB": 32, "gpu": "RTX 5070 Ti", "vramGB": 16, "slug": "rtx-5070-ti"},
+  {"name": "MacBook Pro 16\" M3 Pro", "kind": "mac", "role": null, "cpu": "M3 Pro", "unifiedGB": 18, "slug": null},
+  {"name": "Dell R730", "kind": "server", "role": "Proxmox", "cpu": "2× Xeon E5-2698 v4 (40C/80T)", "ramGB": 128, "ramNote": "ECC REG", "gpu": "EVGA RTX 3090 FTW3 Ultra", "vramGB": 24, "slug": "rtx-3090-24"},
+  {"name": "i7 PC", "kind": "pc", "role": null, "cpu": "Intel i7-4790 @ 3.60 GHz", "ramGB": 32, "gpu": "RTX 3060", "vramGB": 12, "slug": "rtx-3060-12"}
+ ]
+}
