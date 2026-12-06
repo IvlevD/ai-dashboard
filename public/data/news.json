@@ -1,15 +1,45 @@
 {
- "asOf": "2026-12-05T17:24:50.000Z",
- "fetchedAt": "2026-12-05T18:00:18.956Z",
+ "asOf": "2026-12-05T22:46:47.000Z",
+ "fetchedAt": "2026-12-06T00:06:01.256Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
+   "source": "The Verge AI",
+   "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+   "date": "2026-12-05T22:46:47.000Z"
+  },
+  {
    "source": "Hacker News",
-   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
-   "date": "2026-12-05T17:24:50.000Z"
+   "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+   "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+   "date": "2026-12-05T21:20:56.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Anthropic is not living up to its ideals",
+   "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+   "date": "2026-12-05T20:43:01.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "date": "2026-12-05T20:22:40.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "date": "2026-12-05T19:49:32.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "date": "2026-12-05T18:51:03.000Z"
   },
   {
    "source": "Hacker News",
@@ -28,12 +58,6 @@
    "title": "Mistral Vibe: The coding agent for chonky codebases",
    "url": "https://mistral.ai/products/vibe/",
    "date": "2026-12-05T15:38:36.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
-   "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
-   "date": "2026-12-05T15:34:07.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -70,12 +94,6 @@
    "title": "Pipeline feeding xAI’s Colossus 2 data center vents 219 tonnes of natural gas to the atmosphere in 20 minutes",
    "url": "https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge",
    "date": "2026-12-05T12:00:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-   "date": "2026-12-05T01:56:13.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -168,12 +186,6 @@
    "date": "2026-12-04T12:00:00.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Chinese satellite firm used 16 Nvidia A800 GPUs to train military-spotting AI before selling a satellite to Iran",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-satellite-firm-used-16-nvidia-a800-gpus-to-train-military-spotting-ai-before-selling-a-satellite-to-iran-tehran-used-it-to-target-u-s-bases-in-saudi-arabia-and-jordan",
-   "date": "2026-12-04T10:30:00.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
@@ -234,22 +246,10 @@
    "date": "2026-12-03T18:00:00.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "My AI shopping agent failed me on Black Friday",
-   "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-   "date": "2026-12-03T17:42:52.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "&#8216;The board did not ask me to leave,’ Jensen Huang says",
    "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
    "date": "2026-12-03T17:36:34.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "LinkedIn still has a ton of AI posts",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
-   "date": "2026-12-03T17:30:05.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -292,18 +292,6 @@
    "title": "Building for two complementary modes of AI work",
    "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
    "date": "2026-12-03T14:00:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-   "date": "2026-12-03T02:10:36.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Bernie Sanders declares AI a &#8216;national emergency&#8217; and calls upon Congress to &#8216;prevent a catastrophe for humanity&#8217;",
-   "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-   "date": "2026-12-02T20:46:53.000Z"
   },
   {
    "source": "Ars Technica",
@@ -364,6 +352,18 @@
    "title": "Greater Zurich: A frontier lab for physical AI",
    "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
    "date": "2026-11-30T13:00:00.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "AI learns from us. How can we learn from AI?",
+   "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+   "date": "2026-11-30T10:00:00.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Backblaze explains why it&#039;s sharing customer information with advertisers",
+   "url": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
+   "date": "2026-11-25T18:38:29.000Z"
   }
  ]
 }
