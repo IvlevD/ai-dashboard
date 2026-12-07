@@ -1,21 +1,123 @@
 {
- "asOf": "2026-12-07T07:28:53.000Z",
- "fetchedAt": "2026-12-07T08:22:02.046Z",
+ "asOf": "2026-12-07T22:00:00.000Z",
+ "fetchedAt": "2026-12-07T22:52:53.955Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
-   "source": "Hacker News",
-   "title": "The Nvidia Trainwreck",
-   "url": "https://www.youtube.com/watch?v=e0gg-QU7tTo",
-   "date": "2026-12-07T07:28:53.000Z"
+   "source": "Tom's Hardware",
+   "title": "Investor reportedly sues Nvidia over Jensen Huang’s reinstatement, claiming he lied to the board for a year",
+   "url": "https://www.tomshardware.com/tech-industry/investor-reportedly-sues-nvidia-over-jensen-huangs-reinstatement-claiming-he-lied-to-the-board-for-a-year-the-board-acts-at-his-direction-the-complaint-alleges",
+   "date": "2026-12-07T22:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Intel Core 2000 'Raptor Lake Next' desktop and mobile SKU leak reveals almost identical specs to older Raptor Lake CPUs — chips said to offer affordable DDR4-compatible alternatives to Nova Lake chips",
+   "url": "https://www.tomshardware.com/pc-components/cpus/intel-core-2000-raptor-lake-next-desktop-and-mobile-sku-leak-reveals-almost-identical-specs-to-older-raptor-lake-cpus-chips-said-to-offer-affordable-ddr4-compatible-alternatives-to-nova-lake-chips",
+   "date": "2026-12-07T21:30:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Nvidia&#8217;s secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "date": "2026-12-07T21:23:35.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Suno wants to redefine what counts as AI-generated music with new label",
+   "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+   "date": "2026-12-07T20:00:00.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+   "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+   "date": "2026-12-07T18:28:21.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+   "date": "2026-12-07T18:26:12.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+   "date": "2026-12-07T15:47:33.000Z"
   },
   {
    "source": "Hacker News",
-   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-   "url": "https://twitter.com/game00dev/status/2129709935953076495",
-   "date": "2026-12-06T22:53:09.000Z"
+   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+   "url": "https://news.ycombinator.com/item?id=50796504",
+   "date": "2026-12-07T15:39:06.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "MiniMax says its M4 model on Huawei’s Ascend 950DT matches rivals on Nvidia’s GB300 in tokens per chip",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits",
+   "date": "2026-12-07T15:00:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+   "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+   "date": "2026-12-07T14:09:15.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Cohere updates its open source transcription model, launches a nano version",
+   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+   "date": "2026-12-07T14:00:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+   "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+   "date": "2026-12-07T13:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Intel lists Hyper-Threading bug as 'No Fix' for 12th, 13th, and 14th Gen Core CPUs",
+   "url": "https://www.tomshardware.com/pc-components/cpus/intel-lists-hyper-threading-bug-as-no-fix-for-12th-13th-and-14th-gen-core-cpus-an-abnormal-thread-delay-can-cause-unexpected-behavior-but-a-bios-update-may-mitigate-it",
+   "date": "2026-12-07T12:50:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Welcome to the age of AI paranoia",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+   "date": "2026-12-07T12:30:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Dev let Claude fly a $100 sensorless drone with no floor plan to find a hidden picture",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/dev-let-claude-fly-a-usd100-sensorless-drone-with-no-floor-plan-to-find-a-hidden-picture-5-6-second-ai-thinking-time-slows-each-step-to-9-seconds",
+   "date": "2026-12-07T12:25:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "'Remember his face': TSMC leader puts CEOs of ASML, Lam Research, and Applied Materials on the spot for global compute shortage",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/remember-his-face-tsmc-leader-puts-ceos-of-asml-lam-research-and-applied-materials-on-the-spot-for-global-compute-shortage-points-out-that-fab-chipmaking-tool-shortages-are-root-cause-of-maxed-out-wafer-supply",
+   "date": "2026-12-07T12:03:08.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "OpenAI&#8217;s chief scientist: “We must establish a stopping point”",
+   "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "date": "2026-12-07T11:21:08.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Japanese researchers use AI to discover new materials for 60TB+ hard drives in just 14 experiments",
+   "url": "https://www.tomshardware.com/pc-components/hdds/japanese-researchers-use-ai-to-discover-new-materials-for-60tb-hard-drives-in-just-14-experiments-machine-learning-sifts-480-combinations-for-over-3-tbit-in2-magnetic-media",
+   "date": "2026-12-07T10:30:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "AMD’s upcoming FSR Diamond might compete with DLSS 5",
+   "url": "https://www.tomshardware.com/pc-components/gpus/amds-upcoming-fsr-diamond-might-compete-with-dlss-5-amd-wants-to-give-gamers-affordable-photorealism-potentially-offering-neural-rendering-to-older-gpus",
+   "date": "2026-12-07T10:00:00.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -25,7 +127,7 @@
   },
   {
    "source": "TechCrunch AI",
-   "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+   "title": "&#8216;SNL&#8217; lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
    "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
    "date": "2026-12-06T21:03:40.000Z"
   },
@@ -34,18 +136,6 @@
    "title": "Attorney General Todd Blanche doesn&#8217;t think Nvidia committed any crimes",
    "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
    "date": "2026-12-06T20:29:22.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "NSA weighing restrictions on AI-powered cryptography work",
-   "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-   "date": "2026-12-06T20:29:13.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-   "date": "2026-12-06T20:21:36.000Z"
   },
   {
    "source": "The Verge AI",
@@ -79,27 +169,9 @@
   },
   {
    "source": "Hacker News",
-   "title": "LLM UI smells and how to avoid them",
-   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-   "date": "2026-12-06T13:36:11.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux",
-   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations",
-   "date": "2026-12-06T12:00:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
-   "url": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
-   "date": "2026-12-06T07:53:47.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "The bitter lesson for agent memory",
-   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-   "date": "2026-12-06T00:06:28.000Z"
+   "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+   "date": "2026-12-06T00:55:53.000Z"
   },
   {
    "source": "The Verge AI",
@@ -132,28 +204,10 @@
    "date": "2026-12-05T16:45:11.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Best Buy slashes $890 off the RTX 5070-powered HP HyperX Omen 15 gaming laptop — 16-core Ryzen 9 8940HX, 180 Hz 2.5K display, and upgradeable memory",
-   "url": "https://www.tomshardware.com/laptops/gaming-laptops/best-buy-slashes-usd890-off-the-rtx-5070-powered-hp-hyperx-omen-15-gaming-laptop-16-core-ryzen-9-8940hx-180-hz-2-5k-display-and-upgradeable-memory",
-   "date": "2026-12-05T15:11:20.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
    "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
    "date": "2026-12-05T15:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Car owner uses Claude AI to correctly diagnose car problem from 2-minute audio recording",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis",
-   "date": "2026-12-05T12:42:33.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Pipeline feeding xAI’s Colossus 2 data center vents 219 tonnes of natural gas to the atmosphere in 20 minutes",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge",
-   "date": "2026-12-05T12:00:00.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -174,22 +228,10 @@
    "date": "2026-12-04T22:07:35.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Intel’s Nova Lake processors will not require new CPU cooler",
-   "url": "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support",
-   "date": "2026-12-04T21:30:00.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
    "date": "2026-12-04T21:02:42.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Japanese artist creates 600 million fake records with AI to poison the well of stolen data sold online",
-   "url": "https://www.tomshardware.com/tech-industry/cyber-security/japanese-artist-creates-600-million-fake-records-with-ai-to-poison-the-well-of-stolen-data-sold-online-spoof-database-hosted-on-deliberately-flimsy-website-envision-every-country-having-fictional-information-in-the-future",
-   "date": "2026-12-04T21:00:00.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -228,58 +270,10 @@
    "date": "2026-12-04T00:35:52.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-   "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-   "date": "2026-12-04T00:14:12.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Silicon Valley, is this your king?",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-   "date": "2026-12-03T23:15:00.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Rumors of the encryption AI apocalypse keep coming",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-   "date": "2026-12-03T22:59:14.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-   "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-   "date": "2026-12-03T22:22:38.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "The most important indicator in AI hasn&#8217;t turned red yet",
-   "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-   "date": "2026-12-03T19:59:55.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-   "date": "2026-12-03T19:52:11.000Z"
-  },
-  {
    "source": "Ars Technica",
    "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
    "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
    "date": "2026-12-03T19:28:02.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "&#8216;The board did not ask me to leave,’ Jensen Huang says",
-   "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-   "date": "2026-12-03T17:36:34.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-   "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-   "date": "2026-12-03T16:40:08.000Z"
   },
   {
    "source": "MIT Tech Review AI",
@@ -348,22 +342,28 @@
    "date": "2026-11-30T16:40:30.000Z"
   },
   {
-   "source": "MIT Tech Review AI",
-   "title": "Greater Zurich: A frontier lab for physical AI",
-   "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-   "date": "2026-11-30T13:00:00.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "AI learns from us. How can we learn from AI?",
-   "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-   "date": "2026-11-30T10:00:00.000Z"
-  },
-  {
    "source": "Ars Technica",
    "title": "Backblaze explains why it&#039;s sharing customer information with advertisers",
    "url": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
    "date": "2026-11-25T18:38:29.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Amazon says hackers&#039; AI agents found and exploited 0-day with little human input",
+   "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
+   "date": "2026-11-24T12:30:05.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
+   "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
+   "date": "2026-11-20T20:59:08.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Man hired by Russia spied on Silicon Valley tech and defense company, feds say",
+   "url": "https://arstechnica.com/security/2026/11/man-charged-with-spying-on-silicon-valley-tech-and-defense-company-for-russia/",
+   "date": "2026-11-19T20:29:46.000Z"
   }
  ]
 }
