@@ -1,13 +1,43 @@
 {
- "asOf": "2026-12-08T23:06:51.000Z",
- "fetchedAt": "2026-12-08T23:34:05.762Z",
+ "asOf": "2026-12-09T10:30:00.000Z",
+ "fetchedAt": "2026-12-09T11:24:16.237Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
+   "source": "Tom's Hardware",
+   "title": "AI trained on thousands of Counter-Strike 2 matches defeats Elite game bots using only human-visible info",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-trained-on-thousands-of-counter-strike-2-beats-the-highest-difficulty-bots-in-the-game-syte-80m-gaming-ai-sees-only-what-a-human-would-while-playing-and-has-realistic-reaction-times",
+   "date": "2026-12-09T10:30:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "AI lab develops generative AI for creating Minecraft worlds at block resolution",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-lab-develops-generative-ai-for-creating-minecraft-worlds-at-block-resolution-dream-cubed-is-a-large-scale-dataset-and-models-trained-on-billions-of-cubesis-it",
+   "date": "2026-12-09T10:00:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "The Intel 8087 chip: logarithm algorithms",
+   "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+   "date": "2026-12-09T06:28:47.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Building a networking switch ASIC chip",
+   "url": "https://essenceia.github.io/projects/expresso/",
+   "date": "2026-12-09T03:59:54.000Z"
+  },
+  {
    "source": "TechCrunch AI",
-   "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+   "title": "Elon Musk&#8217;s Tesla-SpaceX mega-merger was never going to add up",
+   "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+   "date": "2026-12-08T23:54:44.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
    "date": "2026-12-08T23:06:51.000Z"
   },
@@ -66,6 +96,12 @@
    "date": "2026-12-08T19:40:46.000Z"
   },
   {
+   "source": "Hacker News",
+   "title": "I am curious about the anti-AI motivations",
+   "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+   "date": "2026-12-08T18:25:27.000Z"
+  },
+  {
    "source": "The Verge AI",
    "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
    "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
@@ -88,12 +124,6 @@
    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
    "date": "2026-12-08T18:00:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Copilot Fusion",
-   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-   "date": "2026-12-08T17:50:55.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -145,14 +175,14 @@
   },
   {
    "source": "TechCrunch AI",
-   "title": "Nori launches an AI agent to help families manage their everyday lives",
-   "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+   "title": "Nothing&#8217;s $199 notetaking earbuds are the company&#8217;s first bet at AI productivity",
+   "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
    "date": "2026-12-08T16:00:00.000Z"
   },
   {
    "source": "TechCrunch AI",
-   "title": "Nothing&#8217;s $199 notetaking earbuds are the company&#8217;s first bet at AI productivity",
-   "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+   "title": "Nori launches an AI agent to help families manage their everyday lives",
+   "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
    "date": "2026-12-08T16:00:00.000Z"
   },
   {
@@ -169,7 +199,7 @@
   },
   {
    "source": "TechCrunch AI",
-   "title": "Roblox brings its AI game creation tool Build to the US",
+   "title": "Roblox brings its AI game-creation tool Build to the US",
    "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
    "date": "2026-12-08T15:41:08.000Z"
   },
@@ -193,7 +223,7 @@
   },
   {
    "source": "TechCrunch AI",
-   "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+   "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
    "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
    "date": "2026-12-08T14:00:00.000Z"
   },
@@ -306,12 +336,6 @@
    "date": "2026-12-07T15:47:33.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-   "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-   "date": "2026-12-07T14:09:15.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "Welcome to the age of AI paranoia",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
@@ -340,30 +364,6 @@
    "title": "Building for two complementary modes of AI work",
    "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
    "date": "2026-12-03T14:00:00.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Forget the hyperbole. Here&#039;s what Anthropic&#039;s encryption paper really means.",
-   "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-   "date": "2026-12-01T19:17:08.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Building the next cognitive network",
-   "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-   "date": "2026-12-01T15:00:00.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Securing the enterprise with AI detection and response",
-   "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-   "date": "2026-12-01T13:00:00.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Raising the stakes for enterprise networks with AI modernization",
-   "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-   "date": "2026-12-01T12:00:00.000Z"
   }
  ]
 }
