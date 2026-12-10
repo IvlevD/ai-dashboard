@@ -1,10 +1,136 @@
 {
- "asOf": "2026-12-10T02:00:00.000Z",
- "fetchedAt": "2026-12-10T03:02:39.220Z",
+ "asOf": "2026-12-10T17:37:01.000Z",
+ "fetchedAt": "2026-12-10T18:12:40.345Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "The Verge AI",
+   "title": "Cryptography for normies",
+   "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+   "date": "2026-12-10T17:37:01.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Gemini Transcribe 1",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "date": "2026-12-10T17:17:34.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Instinct brings its AI agent to Google Messages with RCS support",
+   "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+   "date": "2026-12-10T16:39:55.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Nvidia warns it may face export control fines over shipments to Taiwan customer",
+   "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-warns-it-may-face-export-control-fines-over-shipments-to-taiwan-customer-company-vows-to-self-report-any-violations-says-penalties-reasonably-possible-and-could-be-material",
+   "date": "2026-12-10T16:19:17.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Does YC still accepts NON AI startups since most of the hype is all about AI?",
+   "url": "https://news.ycombinator.com/item?id=50840177",
+   "date": "2026-12-10T16:14:23.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+   "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+   "date": "2026-12-10T16:00:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+   "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+   "date": "2026-12-10T15:20:13.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "HP confirms next-gen AMD Zen 6 mobile processors will arrive by summer next year",
+   "url": "https://www.tomshardware.com/pc-components/cpus/hp-confirms-next-gen-amd-zen-6-mobile-processors-will-arrive-by-summer-next-year-elitebook-x-g3-launches-with-amd-and-intel-nova-lake-in-2027",
+   "date": "2026-12-10T15:02:43.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Meet the man who designed Anthropic’s wild corporate structure",
+   "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+   "date": "2026-12-10T15:00:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+   "date": "2026-12-10T14:58:02.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "$107 million lawsuit claims Anthropic CEO Dario Amodei admitted to authorizing torrented music for use training AI",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/lawsuit-claims-anthropic-ceo-dario-amodei-admitted-to-authorizing-torrented-music-for-use-training-ai-being-sued-for-usd107-million-over-700-works-identified-as-torrented-with-a-further-20-000-allegedly-illegally-used-for-ai-training",
+   "date": "2026-12-10T14:20:44.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "I wore Google’s trendy new AI glasses for a week",
+   "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+   "date": "2026-12-10T14:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Nvidia smuggling whistleblower claims they were fired by Supermicro a month after raising export control concerns",
+   "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-smuggling-whistleblower-claims-they-were-fired-by-supermicro-a-month-after-raising-export-control-concerns-former-sales-director-was-fired-because-of-subpar-performance-company-claims",
+   "date": "2026-12-10T13:22:54.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+   "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+   "date": "2026-12-10T13:00:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Qwen-SVG",
+   "url": "https://github.com/QwenLM/Qwen-SVG",
+   "date": "2026-12-10T12:50:21.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "SpaceX wins 7-2 zoning vote for $50 billion, 6-gigawatt Colossus 3 AI data center in Arizona despite huge public opposition",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife",
+   "date": "2026-12-10T12:35:47.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Rapidus teams up with Nvidia to challenge TSMC — Japan-backed startup to focus on speed instead of volume",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume",
+   "date": "2026-12-10T11:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Nvidia's Reflex 2 with Frame Warp latency-reduction tech finally debuts in The Finals",
+   "url": "https://www.tomshardware.com/video-games/pc-gaming/nvidias-reflex-2-with-frame-warp-latency-reduction-tech-finally-debuts-in-the-finals-reprojection-powered-technique-arrives-nearly-two-years-after-its-announcement",
+   "date": "2026-12-10T10:41:38.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Nvidia creates in-house intelligence team to try to beat investigative reporters to the punch",
+   "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-creates-in-house-intelligence-team-to-try-to-beat-investigative-reporters-to-the-punch-general-counsel-tim-teter-hopes-gins-will-interdict-and-intercept-future-stories",
+   "date": "2026-12-10T10:00:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+   "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+   "date": "2026-12-10T08:34:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+   "url": "https://github.com/facebookresearch/universal-brain",
+   "date": "2026-12-10T02:39:35.000Z"
+  },
   {
    "source": "TechCrunch AI",
    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
@@ -12,10 +138,10 @@
    "date": "2026-12-10T02:00:00.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
+   "source": "TechCrunch AI",
+   "title": "Nvidia just issued a slew of new warnings about problems with its business",
    "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-   "date": "2026-12-10T00:38:34.000Z"
+   "date": "2026-12-10T00:38:14.000Z"
   },
   {
    "source": "The Verge AI",
@@ -36,12 +162,6 @@
    "date": "2026-12-09T22:19:32.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Anthropic announces Explore, a Claude artifacts app store",
-   "url": "https://claude.com/resources/articles/explore-artifacts",
-   "date": "2026-12-09T21:50:25.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Nvidia has reduced CEO Jensen Huang&#8217;s salary to $1",
    "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
@@ -58,12 +178,6 @@
    "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
    "date": "2026-12-09T21:17:22.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "How much water and electricity does AI use?",
-   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-   "date": "2026-12-09T21:02:22.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -88,12 +202,6 @@
    "title": "Claude&#8217;s new explore page will let you find artifacts created by your colleagues",
    "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
    "date": "2026-12-09T19:00:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-   "date": "2026-12-09T18:24:12.000Z"
   },
   {
    "source": "The Verge AI",
@@ -144,12 +252,6 @@
    "date": "2026-12-09T15:25:26.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Theta – A foundation model trained on neural network weights directly",
-   "url": "https://weightspacelabs.ai/theta/",
-   "date": "2026-12-09T14:59:58.000Z"
-  },
-  {
    "source": "MIT Tech Review AI",
    "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
    "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
@@ -174,28 +276,10 @@
    "date": "2026-12-09T14:22:13.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else&#8217;s too",
-   "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-   "date": "2026-12-09T14:00:00.000Z"
-  },
-  {
    "source": "Tom's Hardware",
    "title": "Microsoft says AI is 'veering off course' and 'will not save itself'",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/microsoft-says-ai-is-veering-off-course-and-will-not-save-itself-firm-calls-for-government-power-to-halt-frontier-ai-releases-and-banking-style-know-your-customer-checks-for-cloud-compute",
    "date": "2026-12-09T13:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "MiniMax open-sources MFlashKV, software that lets AI chips read SSDs directly",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-ai-lab-open-sources-method-to-offload-ai-memory-bottleneck-from-hbm-to-ssds-minimaxs-mflashkv-allows-company-to-retain-performance-similar-to-hbm-at-176x-lower-cost",
-   "date": "2026-12-09T13:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Elon Musk's SpaceXSI AI data center emitting so much pollution the nitrogen dioxide plume is visible from space",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musks-spacexsi-ai-data-center-emitting-so-much-pollution-the-nitrogen-dioxide-plume-is-visible-from-space-69-portable-gas-turbines-emit-19x-the-permitted-rate-mississippi-gas-turbines-were-driving-1-200-kg-per-hour-of-emissions",
-   "date": "2026-12-09T12:28:20.000Z"
   },
   {
    "source": "The Verge AI",
@@ -204,64 +288,10 @@
    "date": "2026-12-09T12:00:00.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "Reflection Robotics&#8217; new model aims to one-shot electronics manufacturing",
-   "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-   "date": "2026-12-09T12:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Multiple Megaspeed employees at heart of Nvidia chip smuggling scandal report to Chinese intelligence, report claims",
-   "url": "https://www.tomshardware.com/tech-industry/policy/multiple-megaspeed-employees-at-heart-of-nvidia-chip-smuggling-scandal-report-to-chinese-intelligence-report-claims-trump-repeatedly-spoke-of-jensen-huangs-woman-problems-rather-than-national-security",
-   "date": "2026-12-09T12:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "AI trained on thousands of Counter-Strike 2 matches defeats Elite game bots using only human-visible info",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-trained-on-thousands-of-counter-strike-2-beats-the-highest-difficulty-bots-in-the-game-syte-80m-gaming-ai-sees-only-what-a-human-would-while-playing-and-has-realistic-reaction-times",
-   "date": "2026-12-09T10:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "AI lab develops generative AI for creating Minecraft worlds at block resolution",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-lab-develops-generative-ai-for-creating-minecraft-worlds-at-block-resolution-dream-cubed-is-a-large-scale-dataset-and-models-trained-on-billions-of-cubesis-it",
-   "date": "2026-12-09T10:00:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Elon Musk&#8217;s Tesla-SpaceX mega-merger was never going to add up",
-   "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
-   "date": "2026-12-08T23:54:44.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-   "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-   "date": "2026-12-08T23:06:51.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
    "date": "2026-12-08T21:31:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Chinese electronics CEO indicted over claims he worked with Megaspeed to finance Nvidia chip smuggling",
-   "url": "https://www.tomshardware.com/tech-industry/big-tech/chinese-electronics-ceo-indicted-over-claims-he-worked-with-megaspeed-to-finance-nvidia-chip-smuggling-unsealed-indictment-the-first-to-directly-allege-megaspeed-involved-in-export-control-dodging",
-   "date": "2026-12-08T21:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "64 Nvidia B300 servers routed through Japan for smuggling into China, Taiwan indictments reveal",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/64-nvidia-b300-servers-routed-through-japan-for-smuggling-into-china-taiwan-indictments-reveal-8-units-evade-authorities-56-intercepted-due-to-documentation-issues",
-   "date": "2026-12-08T21:00:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-   "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-   "date": "2026-12-08T20:32:13.000Z"
   },
   {
    "source": "Ars Technica",
@@ -276,46 +306,10 @@
    "date": "2026-12-08T19:40:46.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-   "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-   "date": "2026-12-08T18:21:20.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Canva’s new AI agent can design across its entire platform",
-   "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-   "date": "2026-12-08T18:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Nvidia CEO Jensen Huang's open-weight AI push, not a sex scandal, sparked takedown effort, open-source pioneer claims",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-ceo-jensen-huangs-open-weight-ai-push-not-a-sex-scandal-sparked-takedown-effort-open-source-pioneer-claims-eric-raymond-says-local-ai-is-openai-and-anthropics-worst-nightmare",
-   "date": "2026-12-08T17:00:07.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-   "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-   "date": "2026-12-08T17:00:00.000Z"
-  },
-  {
    "source": "MIT Tech Review AI",
    "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
    "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
    "date": "2026-12-08T17:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Intel Core Ultra 9 4950K shows off its large NPU in Geekbench AI leak",
-   "url": "https://www.tomshardware.com/pc-components/cpus/intel-core-ultra-9-4950k-shows-off-its-large-npu-in-geekbench-ai-leak-28-core-nova-lake-cpu-surfaces-in-benchmark-rankings-ahead-of-release",
-   "date": "2026-12-08T16:09:46.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Cohesity’s new 430TB QLC flash appliance wants to supplant HDDs in the data center with a rapid all-flash array",
-   "url": "https://www.tomshardware.com/pc-components/ssds/cohesitys-new-430tb-qlc-flash-appliance-wants-to-supplant-hdds-in-the-data-center-with-a-rapid-all-flash-array-company-claims-new-cx10k-unit-can-restore-vms-five-times-faster-than-previous-generation-device",
-   "date": "2026-12-08T16:00:00.000Z"
   },
   {
    "source": "MIT Tech Review AI",
@@ -364,6 +358,12 @@
    "title": "Securing the enterprise with AI detection and response",
    "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
    "date": "2026-12-01T13:00:00.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Raising the stakes for enterprise networks with AI modernization",
+   "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+   "date": "2026-12-01T12:00:00.000Z"
   }
  ]
 }
