@@ -1,21 +1,75 @@
 {
- "asOf": "2026-12-10T17:37:01.000Z",
- "fetchedAt": "2026-12-10T18:12:40.345Z",
+ "asOf": "2026-12-11T09:07:13.000Z",
+ "fetchedAt": "2026-12-11T09:16:03.060Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
    "source": "The Verge AI",
+   "title": "After outcry, Chamberlain decides it doesn’t own your data",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+   "date": "2026-12-11T09:07:13.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+   "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+   "date": "2026-12-11T07:41:20.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Nvidia&#8217;s stock gives back its Huang bump entirely",
+   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+   "date": "2026-12-11T00:55:42.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+   "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+   "date": "2026-12-10T21:59:56.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+   "date": "2026-12-10T21:28:16.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Here is Jensen Huang&#8217;s plan to stop Nvidia chip diversion",
+   "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+   "date": "2026-12-10T21:20:03.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Google engineer resigns over ‘reckless pace of AI development’",
+   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+   "date": "2026-12-10T21:14:59.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+   "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+   "date": "2026-12-10T21:02:53.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Google’s new Gemini transcription models are built right into the app",
+   "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+   "date": "2026-12-10T19:29:32.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Gemini in Chrome can now automatically apply saved AI skills",
+   "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+   "date": "2026-12-10T18:49:39.000Z"
+  },
+  {
+   "source": "The Verge AI",
    "title": "Cryptography for normies",
    "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
    "date": "2026-12-10T17:37:01.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Gemini Transcribe 1",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-   "date": "2026-12-10T17:17:34.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -28,12 +82,6 @@
    "title": "Nvidia warns it may face export control fines over shipments to Taiwan customer",
    "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-warns-it-may-face-export-control-fines-over-shipments-to-taiwan-customer-company-vows-to-self-report-any-violations-says-penalties-reasonably-possible-and-could-be-material",
    "date": "2026-12-10T16:19:17.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Does YC still accepts NON AI startups since most of the hype is all about AI?",
-   "url": "https://news.ycombinator.com/item?id=50840177",
-   "date": "2026-12-10T16:14:23.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -90,12 +138,6 @@
    "date": "2026-12-10T13:00:00.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Qwen-SVG",
-   "url": "https://github.com/QwenLM/Qwen-SVG",
-   "date": "2026-12-10T12:50:21.000Z"
-  },
-  {
    "source": "Tom's Hardware",
    "title": "SpaceX wins 7-2 zoning vote for $50 billion, 6-gigawatt Colossus 3 AI data center in Arizona despite huge public opposition",
    "url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife",
@@ -118,18 +160,6 @@
    "title": "Nvidia creates in-house intelligence team to try to beat investigative reporters to the punch",
    "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-creates-in-house-intelligence-team-to-try-to-beat-investigative-reporters-to-the-punch-general-counsel-tim-teter-hopes-gins-will-interdict-and-intercept-future-stories",
    "date": "2026-12-10T10:00:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
-   "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
-   "date": "2026-12-10T08:34:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-   "url": "https://github.com/facebookresearch/universal-brain",
-   "date": "2026-12-10T02:39:35.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -216,12 +246,6 @@
    "date": "2026-12-09T17:50:19.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "ChatGPT is once again Apple&#8217;s most downloaded free iPhone app in the US",
-   "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-   "date": "2026-12-09T17:47:47.000Z"
-  },
-  {
    "source": "Tom's Hardware",
    "title": "Kodak bringing back 100-year-old microfilm to preserve records from AI cyberattacks",
    "url": "https://www.tomshardware.com/tech-industry/cyber-security/kodak-brings-back-100-year-old-microfilm-to-preserve-records-from-ai-cyberattacks-new-products-will-provide-centuries-of-record-keeping-for-government-agencies-universities-and-libraries",
@@ -234,40 +258,10 @@
    "date": "2026-12-09T17:34:17.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-   "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-   "date": "2026-12-09T17:00:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-   "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-   "date": "2026-12-09T16:30:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-   "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-   "date": "2026-12-09T15:25:26.000Z"
-  },
-  {
    "source": "MIT Tech Review AI",
    "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
    "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
    "date": "2026-12-09T14:54:05.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Google is rolling out its Gemini AI agent for work",
-   "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-   "date": "2026-12-09T14:30:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-   "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-   "date": "2026-12-09T14:30:00.000Z"
   },
   {
    "source": "MIT Tech Review AI",
@@ -276,34 +270,10 @@
    "date": "2026-12-09T14:22:13.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Microsoft says AI is 'veering off course' and 'will not save itself'",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/microsoft-says-ai-is-veering-off-course-and-will-not-save-itself-firm-calls-for-government-power-to-halt-frontier-ai-releases-and-banking-style-know-your-customer-checks-for-cloud-compute",
-   "date": "2026-12-09T13:30:00.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-   "date": "2026-12-09T12:00:00.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-   "date": "2026-12-08T21:31:00.000Z"
-  },
-  {
    "source": "Ars Technica",
    "title": "Microsoft president says AI models converse using \"language\" humans don&#039;t understand",
    "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
    "date": "2026-12-08T19:44:47.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-   "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-   "date": "2026-12-08T19:40:46.000Z"
   },
   {
    "source": "MIT Tech Review AI",
@@ -364,6 +334,36 @@
    "title": "Raising the stakes for enterprise networks with AI modernization",
    "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
    "date": "2026-12-01T12:00:00.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "VMware migration reduces Romanoff Renovations&#039; IT costs by 40 percent",
+   "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+   "date": "2026-11-30T23:29:26.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Amazon takes another shot at productivity software, this time with AI agents",
+   "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+   "date": "2026-11-30T20:13:36.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Backblaze explains why it&#039;s sharing customer information with advertisers",
+   "url": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
+   "date": "2026-11-25T18:38:29.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Amazon says hackers&#039; AI agents found and exploited 0-day with little human input",
+   "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
+   "date": "2026-11-24T12:30:05.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
+   "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
+   "date": "2026-11-20T20:59:08.000Z"
   }
  ]
 }
