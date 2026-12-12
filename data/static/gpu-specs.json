@@ -1,0 +1,49 @@
+{
+ "status": "spec",
+ "asOf": "manufacturer specs",
+ "source": "Manufacturer memory-bandwidth specs (as listed in the TechPowerUp GPU Database)",
+ "sourceUrl": "https://www.techpowerup.com/gpu-specs/",
+ "note": "Memory bandwidth is the main limit on single-user LLM token generation speed, so GB/s per dollar is used as the local-AI value metric.",
+ "items": {
+  "rtx-3060-12": 360,
+  "rtx-3090-24": 936,
+  "rtx-3090-ti": 1008,
+  "rtx-4060-ti-16": 288,
+  "rtx-4070-ti-super": 672,
+  "rtx-4080-super": 736,
+  "rtx-4090-24": 1008,
+  "rtx-5060-ti-16": 448,
+  "rtx-5070": 672,
+  "rtx-5070-ti": 896,
+  "rtx-5080": 960,
+  "rtx-5090": 1792,
+  "rx-7900-xtx": 960,
+  "rx-9070-xt": 640,
+  "arc-b580": 456,
+  "arc-a770-16": 560,
+  "tesla-p40": 346,
+  "tesla-p100-16": 732,
+  "tesla-v100-16": 900,
+  "tesla-v100-32": 900,
+  "tesla-t4": 320,
+  "instinct-mi50-16": 1024,
+  "instinct-mi50-32": 1024,
+  "a100-40": 1555,
+  "a40": 696,
+  "quadro-rtx-8000": 672,
+  "rtx-a6000": 768,
+  "rtx-a5000": 768,
+  "rtx-6000-ada": 960,
+  "cmp-170hx": 1493
+ },
+ "itemSources": {
+  "cmp-170hx": {
+   "note": "8 GB SKU stock spec: HBM2e, 4096-bit, 1458 MHz = 1,493 GB/s (GPU-Z reading). TechPowerUp blocked automated fetches, so the figure comes from askgeek and gamegpu. The 10 GB SKU is about 1.56 TB/s (5120-bit).",
+   "urls": [
+    "https://askgeek.io/en/gpus/NVIDIA/CMP-170HX-8-GB",
+    "https://en.gamegpu.com/news/zhelezo/nvidia-cmp-170hx-pervye-testy-proizvoditelnosti-samoj-effektivnoj-serii-cmp-dlya-majninga-ethereum",
+    "https://it-still-boots.github.io/cmp-170hx-docs/hardware/specifications/"
+   ]
+  }
+ }
+}

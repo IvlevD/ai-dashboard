@@ -1,0 +1,85 @@
+{
+ "asOf": "2026-11-12",
+ "status": "snapshot",
+ "source": "Lowest new in-stock US price \u2014 rtx.live (RTX 50) and BasketPrice (others); MSRP = launch price",
+ "sourceUrl": "https://rtx.live/",
+ "sources": [
+  {
+   "label": "rtx.live",
+   "url": "https://rtx.live/"
+  },
+  {
+   "label": "BasketPrice GPU",
+   "url": "https://www.basketprice.com/gpu"
+  },
+  {
+   "label": "IT Creations (RTX 3090 new)",
+   "url": "https://www.itcreations.com/product/132529"
+  },
+  {
+   "label": "NVIDIA RTX 30 launch prices",
+   "url": "https://www.nvidia.com/en-us/geforce/news/introducing-rtx-30-series-graphics-cards/"
+  }
+ ],
+ "items": [
+  {
+   "label": "RTX 5090",
+   "slug": "rtx-5090",
+   "msrp": 1999,
+   "newLow": 6200,
+   "newSrc": "rtx.live (Newegg)"
+  },
+  {
+   "label": "RTX 3090",
+   "slug": "rtx-3090-24",
+   "msrp": 1499,
+   "msrpSrc": "NVIDIA launch price, Sep 1 2020",
+   "newLow": 2895,
+   "newSrc": "IT Creations, MSI Ventus 3X, new condition, in stock (checked Nov 11 2026)",
+   "newUrl": "https://www.itcreations.com/product/132529",
+   "note": "Out of production since 2022; mainstream retail stock is gone. Remaining new cards are reseller and marketplace leftovers (Newegg marketplace listings about $2,789\u20133,099 on Nov 12 2026), so this is a leftover-stock price, not a retail price."
+  },
+  {
+   "label": "RTX 5080",
+   "slug": "rtx-5080",
+   "msrp": 999,
+   "newLow": 1700,
+   "newSrc": "rtx.live (Best Buy)"
+  },
+  {
+   "label": "RTX 5070 Ti",
+   "slug": "rtx-5070-ti",
+   "msrp": 749,
+   "newLow": 1180,
+   "newSrc": "rtx.live (Amazon)"
+  },
+  {
+   "label": "RTX 5070",
+   "slug": "rtx-5070",
+   "msrp": 549,
+   "newLow": 800,
+   "newSrc": "rtx.live"
+  },
+  {
+   "label": "RTX 5060 Ti 16GB",
+   "slug": "rtx-5060-ti-16",
+   "msrp": 429,
+   "newLow": 769.99,
+   "newSrc": "rtx.live (PNY listing)"
+  },
+  {
+   "label": "RX 9070 XT",
+   "slug": "rx-9070-xt",
+   "msrp": 599,
+   "newLow": 959.99,
+   "newSrc": "BasketPrice"
+  },
+  {
+   "label": "RTX 3060 12GB",
+   "slug": "rtx-3060-12",
+   "msrp": 329,
+   "newLow": 459.99,
+   "newSrc": "BasketPrice"
+  }
+ ]
+}
