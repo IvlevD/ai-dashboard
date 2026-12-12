@@ -1,15 +1,69 @@
 {
- "asOf": "2026-12-12T01:34:36.000Z",
- "fetchedAt": "2026-12-12T02:33:50.183Z",
+ "asOf": "2026-12-12T18:00:00.000Z",
+ "fetchedAt": "2026-12-12T18:14:56.852Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
+   "source": "TechCrunch AI",
+   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "date": "2026-12-12T18:00:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "date": "2026-12-12T17:27:55.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Intel's first gaming-optimized chip with massive L3 cache breaks cover in early Geekbench results., challenges AMD's X3D",
+   "url": "https://www.tomshardware.com/pc-components/cpus/intels-next-gen-core-ultra-9-4970k-bfc-cpu-breaks-cover-in-early-geekbench-results-unreleased-bllc-chip-leads-9950x3d2-in-single-threaded-perf-but-trails-in-multi-threaded-work",
+   "date": "2026-12-12T15:40:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Billionaire AI mogul Dario Amodei says he talks to his horse when making big decisions",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/billionaire-ai-mogul-dario-amodei-says-he-talks-to-his-horse-when-making-big-decisions-you-can-just-ask-them-what-they-think-and-read-the-expression-on-their-face",
+   "date": "2026-12-12T14:19:45.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Corsair packs $1,000 64GB memory kit in crumpled paper and leaves it in mailbox",
+   "url": "https://www.tomshardware.com/pc-components/ram/corsair-packs-usd1-000-64gb-memory-kit-in-crumpled-paper-and-leaves-it-in-mailbox-carrier-drops-ddr5-in-mailbox-despite-absolutely-required-mandatory-in-person-signature",
+   "date": "2026-12-12T14:05:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+   "date": "2026-12-12T12:35:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Ukrainian AI-guided drone smashes head-on into jet-powered 350+ mph Russian Shahed in first-of-its-kind kill",
+   "url": "https://www.tomshardware.com/tech-industry/drones/ukrainian-ai-guided-drone-shoots-down-jet-powered-russian-shahed-head-on-in-first-of-its-kind-engagement-ministry-of-defense-says-this-marks-a-frontal-interception-first-against-this-deadly-high-speed-uav",
+   "date": "2026-12-12T12:05:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "AI fan films have none of their low-budget predecessors’ human charm",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+   "date": "2026-12-12T12:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas operations",
+   "url": "https://www.tomshardware.com/tech-industry/manufacturing/elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-from-samsungs-texas-operations-usd200-000-pay-offers-and-stock-options-threaten-taylor-fabs-2027-2nm-ramp",
+   "date": "2026-12-12T11:05:00.000Z"
+  },
+  {
    "source": "Hacker News",
-   "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-   "url": "https://eraofai.org/",
-   "date": "2026-12-12T01:34:36.000Z"
+   "title": "Search smuggling: AI rigs its research to prove its point",
+   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+   "date": "2026-12-12T06:09:21.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -28,12 +82,6 @@
    "title": "VMware now requires “entitlement-verified logins” to access support articles",
    "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
    "date": "2026-12-11T21:21:37.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-   "date": "2026-12-11T21:12:51.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -70,12 +118,6 @@
    "title": "Elon Musk plans to build massive 64-foot-tall wall around Colossus AI data center power plant to reduce noise pollution",
    "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-plans-to-build-massive-64ft-wall-around-colossus-ai-data-center-power-plant-to-reduce-noise-pollution-barriers-will-be-taller-than-mexico-border-wall-and-great-wall-of-china",
    "date": "2026-12-11T17:27:18.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-   "url": "https://arxiv.org/abs/2509.24372",
-   "date": "2026-12-11T17:12:56.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -204,22 +246,10 @@
    "date": "2026-12-10T18:49:39.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "Cryptography for normies",
-   "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-   "date": "2026-12-10T17:37:01.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Instinct brings its AI agent to Google Messages with RCS support",
    "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
    "date": "2026-12-10T16:39:55.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Nvidia warns it may face export control fines over shipments to Taiwan customer",
-   "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-warns-it-may-face-export-control-fines-over-shipments-to-taiwan-customer-company-vows-to-self-report-any-violations-says-penalties-reasonably-possible-and-could-be-material",
-   "date": "2026-12-10T16:19:17.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -234,40 +264,16 @@
    "date": "2026-12-10T15:20:13.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "HP confirms next-gen AMD Zen 6 mobile processors will arrive by summer next year",
-   "url": "https://www.tomshardware.com/pc-components/cpus/hp-confirms-next-gen-amd-zen-6-mobile-processors-will-arrive-by-summer-next-year-elitebook-x-g3-launches-with-amd-and-intel-nova-lake-in-2027",
-   "date": "2026-12-10T15:02:43.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
    "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
    "date": "2026-12-10T14:58:02.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "$107 million lawsuit claims Anthropic CEO Dario Amodei admitted to authorizing torrented music for use training AI",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/lawsuit-claims-anthropic-ceo-dario-amodei-admitted-to-authorizing-torrented-music-for-use-training-ai-being-sued-for-usd107-million-over-700-works-identified-as-torrented-with-a-further-20-000-allegedly-illegally-used-for-ai-training",
-   "date": "2026-12-10T14:20:44.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Nvidia smuggling whistleblower claims they were fired by Supermicro a month after raising export control concerns",
-   "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-smuggling-whistleblower-claims-they-were-fired-by-supermicro-a-month-after-raising-export-control-concerns-former-sales-director-was-fired-because-of-subpar-performance-company-claims",
-   "date": "2026-12-10T13:22:54.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
    "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
    "date": "2026-12-10T13:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "SpaceX wins 7-2 zoning vote for $50 billion, 6-gigawatt Colossus 3 AI data center in Arizona despite huge public opposition",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife",
-   "date": "2026-12-10T12:35:47.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -286,18 +292,6 @@
    "title": "Former product chief at X launches trust infrastructure startup called Foil",
    "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
    "date": "2026-12-09T22:26:39.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-   "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-   "date": "2026-12-09T22:19:32.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Nvidia has reduced CEO Jensen Huang&#8217;s salary to $1",
-   "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-   "date": "2026-12-09T21:48:56.000Z"
   },
   {
    "source": "Ars Technica",
@@ -364,6 +358,12 @@
    "title": "Forget the hyperbole. Here&#039;s what Anthropic&#039;s encryption paper really means.",
    "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
    "date": "2026-12-01T19:17:08.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Building the next cognitive network",
+   "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+   "date": "2026-12-01T15:00:00.000Z"
   }
  ]
 }
