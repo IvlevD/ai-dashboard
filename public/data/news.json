@@ -1,10 +1,40 @@
 {
- "asOf": "2026-12-12T18:00:00.000Z",
- "fetchedAt": "2026-12-12T18:14:56.852Z",
+ "asOf": "2026-12-13T05:21:47.000Z",
+ "fetchedAt": "2026-12-13T07:36:01.382Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "Hacker News",
+   "title": "Memory safe C and C++, checked at compile time",
+   "url": "https://safe-c-project.github.io/",
+   "date": "2026-12-13T05:21:47.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+   "url": "https://math.mit.edu/~drew/erh/",
+   "date": "2026-12-12T22:48:46.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Google may have paused its work with data labeling startup Mercor",
+   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "date": "2026-12-12T20:50:56.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Two-thirds of planned Texas data centers don’t have customers yet as 'phantom' AI projects increase",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher",
+   "date": "2026-12-12T20:05:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Researchers derailed AI cyberattacks with video games",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "date": "2026-12-12T19:13:02.000Z"
+  },
   {
    "source": "TechCrunch AI",
    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
@@ -16,6 +46,12 @@
    "title": "OpenAI reportedly sees major revenue slowdown",
    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
    "date": "2026-12-12T17:27:55.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "OpenAI’s new water and power numbers are missing the big picture",
+   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "date": "2026-12-12T17:24:57.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -60,12 +96,6 @@
    "date": "2026-12-12T11:05:00.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Search smuggling: AI rigs its research to prove its point",
-   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-   "date": "2026-12-12T06:09:21.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Zoox co-founder&#8217;s newest project is a shape-shifting delivery robot",
    "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
@@ -94,12 +124,6 @@
    "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
    "date": "2026-12-11T19:00:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "GPT-6.3 Astra",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-   "date": "2026-12-11T18:57:48.000Z"
   },
   {
    "source": "MIT Tech Review AI",
@@ -138,12 +162,6 @@
    "date": "2026-12-11T15:59:27.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Ask HN: Technical books for learning AI?",
-   "url": "https://news.ycombinator.com/item?id=50854831",
-   "date": "2026-12-11T15:57:15.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "The minimalist phones are starting to figure it out",
    "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
@@ -174,18 +192,6 @@
    "date": "2026-12-11T12:27:00.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Testing memory speeds on the Ryzen 9 9900X and Ryzen 7 9800X3D – from JEDEC to 8000 MT/s, is buying faster RAM worth it?",
-   "url": "https://www.tomshardware.com/pc-components/ddr5/testing-memory-speeds-on-the-ryzen-9-9900x-and-ryzen-7-9800x3d-from-jedec-to-8000-mt-s-is-buying-faster-ram-worth-it",
-   "date": "2026-12-11T11:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Save $1,500 on this RTX 5090 gaming PC with a 9800X3D, just 14% more than the GPU’s standalone cost",
-   "url": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd1-500-on-this-rtx-5090-gaming-pc-with-a-9800x3d-just-14-percent-more-than-the-gpus-standalone-cost-liquid-cooled-skytech-machine-ships-with-32gb-ddr5-and-a-2tb-ssd",
-   "date": "2026-12-11T11:04:16.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "After outcry, Chamberlain decides it doesn’t own your data",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
@@ -210,12 +216,6 @@
    "date": "2026-12-10T21:59:56.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-   "date": "2026-12-10T21:28:16.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Here is Jensen Huang&#8217;s plan to stop Nvidia chip diversion",
    "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
@@ -232,12 +232,6 @@
    "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
    "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
    "date": "2026-12-10T21:02:53.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Google’s new Gemini transcription models are built right into the app",
-   "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-   "date": "2026-12-10T19:29:32.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -286,12 +280,6 @@
    "title": "Nvidia just issued a slew of new warnings about problems with its business",
    "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
    "date": "2026-12-10T00:38:14.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Former product chief at X launches trust infrastructure startup called Foil",
-   "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-   "date": "2026-12-09T22:26:39.000Z"
   },
   {
    "source": "Ars Technica",
@@ -364,6 +352,18 @@
    "title": "Building the next cognitive network",
    "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
    "date": "2026-12-01T15:00:00.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Securing the enterprise with AI detection and response",
+   "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+   "date": "2026-12-01T13:00:00.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "VMware migration reduces Romanoff Renovations&#039; IT costs by 40 percent",
+   "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+   "date": "2026-11-30T23:29:26.000Z"
   }
  ]
 }
