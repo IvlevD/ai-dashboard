@@ -1,21 +1,93 @@
 {
- "asOf": "2026-12-13T05:21:47.000Z",
- "fetchedAt": "2026-12-13T07:36:01.382Z",
+ "asOf": "2026-12-13T21:51:05.000Z",
+ "fetchedAt": "2026-12-14T00:55:56.523Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
-   "source": "Hacker News",
-   "title": "Memory safe C and C++, checked at compile time",
-   "url": "https://safe-c-project.github.io/",
-   "date": "2026-12-13T05:21:47.000Z"
+   "source": "TechCrunch AI",
+   "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+   "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+   "date": "2026-12-13T21:51:05.000Z"
   },
   {
    "source": "Hacker News",
-   "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-   "url": "https://math.mit.edu/~drew/erh/",
-   "date": "2026-12-12T22:48:46.000Z"
+   "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+   "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+   "date": "2026-12-13T21:00:31.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Claude users’ biggest request is AI safety",
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "date": "2026-12-13T19:33:17.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "AI is writing the equivalent of the public internet every 15 days",
+   "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "date": "2026-12-13T19:06:06.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "There&#8217;s more to the AI viking slop that&#8217;s circulating the internet",
+   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+   "date": "2026-12-13T16:00:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "date": "2026-12-13T15:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Ukrainian dev builds 1:1 Kyiv air defense game in under 25 days using Claude Code",
+   "url": "https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually",
+   "date": "2026-12-13T14:25:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Co-founder of China's leading chipmaker says the country is now five or six years behind TSMC",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment",
+   "date": "2026-12-13T13:30:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show",
+   "url": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits",
+   "date": "2026-12-13T13:05:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "TSMC's employee-only shop lists five chip fab and HQ Lego sets until Christmas Eve",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-employee-only-shop-lists-five-chip-fab-and-hq-lego-sets-until-christmas-eve-resellers-already-ask-a-steep-premium-despite-no-profiteering-warnings-desirable-brick-building-kits-join-recent-additions-like-rice-cookers-sneakers-handbags-and-more",
+   "date": "2026-12-13T12:35:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
+   "date": "2026-12-13T12:05:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Intrepid developer releases version of Microsoft Word 1.0 running entirely on a GPU shader",
+   "url": "https://www.tomshardware.com/software/microsoft-office/intrepid-developer-releases-version-of-microsoft-word-1-0-running-entirely-on-a-gpu-shader-late-1980s-word-processor-for-windows-runs-in-any-webgpu-capable-browser",
+   "date": "2026-12-13T11:35:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "AI hacking agents burn hours playing Tetris, Pong, and Frogger traps during AWS cyberattacks, giving defenders time to respond",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent",
+   "date": "2026-12-13T11:05:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+   "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+   "date": "2026-12-12T21:18:38.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -72,28 +144,10 @@
    "date": "2026-12-12T14:05:00.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video",
-   "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
-   "date": "2026-12-12T12:35:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Ukrainian AI-guided drone smashes head-on into jet-powered 350+ mph Russian Shahed in first-of-its-kind kill",
-   "url": "https://www.tomshardware.com/tech-industry/drones/ukrainian-ai-guided-drone-shoots-down-jet-powered-russian-shahed-head-on-in-first-of-its-kind-engagement-ministry-of-defense-says-this-marks-a-frontal-interception-first-against-this-deadly-high-speed-uav",
-   "date": "2026-12-12T12:05:00.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "AI fan films have none of their low-budget predecessors’ human charm",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
    "date": "2026-12-12T12:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas operations",
-   "url": "https://www.tomshardware.com/tech-industry/manufacturing/elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-from-samsungs-texas-operations-usd200-000-pay-offers-and-stock-options-threaten-taylor-fabs-2027-2nm-ramp",
-   "date": "2026-12-12T11:05:00.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -132,18 +186,6 @@
    "date": "2026-12-11T18:23:07.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them",
-   "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin",
-   "date": "2026-12-11T17:49:54.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Elon Musk plans to build massive 64-foot-tall wall around Colossus AI data center power plant to reduce noise pollution",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-plans-to-build-massive-64ft-wall-around-colossus-ai-data-center-power-plant-to-reduce-noise-pollution-barriers-will-be-taller-than-mexico-border-wall-and-great-wall-of-china",
-   "date": "2026-12-11T17:27:18.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
@@ -168,12 +210,6 @@
    "date": "2026-12-11T15:00:00.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "400-megawatt Texas AI data center pauses construction amid uncertainty about electrical grid connection",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/400-megawatt-texas-ai-data-center-pauses-construction-amid-uncertainty-about-electrical-grid-connection-operator-complains-of-unfair-ercot-reclassification-following-governor-abbot-moratorium",
-   "date": "2026-12-11T14:22:13.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "Meta’s Muse Charm is a little too cute",
    "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
@@ -184,12 +220,6 @@
    "title": "Elizabeth Warren is sharpening her knives for the AI industry",
    "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
    "date": "2026-12-11T13:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Lawmakers say Jensen Huang should not be Nvidia CEO after another closed-door hearing",
-   "url": "https://www.tomshardware.com/tech-industry/policy/lawmakers-say-jensen-huang-should-not-be-nvidia-ceo-after-another-closed-door-hearing-house-permanent-select-committee-on-intelligence-reps-saddened-and-concerned-by-answers-to-questions-on-national-security-alice-huang",
-   "date": "2026-12-11T12:27:00.000Z"
   },
   {
    "source": "The Verge AI",
@@ -256,30 +286,6 @@
    "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
    "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
    "date": "2026-12-10T15:20:13.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-   "date": "2026-12-10T14:58:02.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-   "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-   "date": "2026-12-10T13:00:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-   "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-   "date": "2026-12-10T02:00:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Nvidia just issued a slew of new warnings about problems with its business",
-   "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-   "date": "2026-12-10T00:38:14.000Z"
   },
   {
    "source": "Ars Technica",
@@ -358,12 +364,6 @@
    "title": "Securing the enterprise with AI detection and response",
    "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
    "date": "2026-12-01T13:00:00.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "VMware migration reduces Romanoff Renovations&#039; IT costs by 40 percent",
-   "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
-   "date": "2026-11-30T23:29:26.000Z"
   }
  ]
 }
