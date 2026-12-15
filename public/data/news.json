@@ -1,15 +1,147 @@
 {
- "asOf": "2026-12-14T19:02:44.000Z",
- "fetchedAt": "2026-12-14T19:17:10.380Z",
+ "asOf": "2026-12-15T15:11:14.000Z",
+ "fetchedAt": "2026-12-15T15:25:39.376Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
+   "source": "TechCrunch AI",
+   "title": "Nvidia reportedly pauses AI chip shipments to China",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+   "date": "2026-12-15T15:11:14.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Hobbyist cracks predicting Russian Cold War-era Doomsday Radio using AI — LLMs absorbed 3,759 logged messages, and 1986 Soviet manual, but message meanings remain obscured",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/hobbyist-cracks-predicting-russian-cold-war-era-doomsday-radio-using-ai-llms-absorbed-3-759-logged-messages-and-1986-soviet-manual-but-message-meanings-remain-obscured",
+   "date": "2026-12-15T15:03:14.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Nvidia posts ‘en-VID-ee-uh’ pronunciation lesson after brutal grillings on Capitol Hill",
+   "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-decides-that-now-is-a-good-time-to-teach-us-how-to-pronounce-its-name-then-doubles-down-with-something-even-worse",
+   "date": "2026-12-15T14:11:16.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+   "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+   "date": "2026-12-15T14:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Epic Games COO blasted after claiming AI could build a GTA VI-scale game in ‘a few months’",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/epic-games-coo-blasted-after-claiming-ai-could-build-a-gta-vi-scale-game-in-a-few-months-says-he-plans-to-hone-the-fun-of-award-winning-game-using-ai-agents-and-hardware",
+   "date": "2026-12-15T13:54:37.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Google’s Antigravity AI tool patched after it was caught writing 287GB to an SSD in 3.5 hours, ate 20% of a drive's lifespan",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-antigravity-ai-tool-patched-after-it-was-caught-writing-287gb-to-an-ssd-in-3-5-hours-ate-20-percent-of-a-drives-lifespan-excessive-writes-and-rewrites-attributed-to-background-task-tracking",
+   "date": "2026-12-15T13:26:52.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Rapidus bets on Nvidia-powered digital twins to accelerate production amid 2nm production delays — virtual fab simulations compress development cycles before volume production begins",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-bets-on-nvidia-powered-digital-twins-to-accelerate-production-amid-2nm-production-delays-virtual-fab-simulations-compress-development-cycles-before-volume-production-begins",
+   "date": "2026-12-15T13:00:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "UK&#8217;s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+   "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+   "date": "2026-12-15T12:41:58.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Claude now lets you create widgets on iOS and Android",
+   "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+   "date": "2026-12-15T12:24:20.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "In 2026, AI entertainment was still too sloppy for its own good",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+   "date": "2026-12-15T12:00:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+   "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+   "date": "2026-12-15T12:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Nvidia suspends China shipments of AI chips permitted under US export rules, cancels planned RTX Pro 5500 servers",
+   "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business",
+   "date": "2026-12-15T11:55:26.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+   "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+   "date": "2026-12-15T11:30:59.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "China's DeepSeek trained its newest AI on Huawei’s Ascend 950DT alongside Nvidia GPUs",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor",
+   "date": "2026-12-15T11:05:00.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "AI taught robots to think. Now they need to learn to move.",
+   "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+   "date": "2026-12-15T08:24:23.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Oracle thumbs its nose at AI bears, says it&#8217;s &#8216;fully funded&#8217; through 2030 for its AI build-out",
+   "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+   "date": "2026-12-15T00:46:47.000Z"
+  },
+  {
    "source": "Hacker News",
-   "title": "OpenAI Skydive",
-   "url": "https://openai.com/index/meet-skydive/",
-   "date": "2026-12-14T19:02:44.000Z"
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "date": "2026-12-15T00:41:50.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+   "date": "2026-12-15T00:05:28.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+   "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+   "date": "2026-12-14T21:38:06.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+   "date": "2026-12-14T20:41:52.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Intel Nova Lake CPUs unlock native DDR5-8000, but 32GB kits start at $710",
+   "url": "https://www.tomshardware.com/pc-components/cpus/intel-nova-lake-cpus-unlock-native-ddr5-8000-your-ram-could-cost-more-than-the-cpu",
+   "date": "2026-12-14T20:00:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "OpenAI&#8217;s Skydive offers high-speed voice-controlled computer use",
+   "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+   "date": "2026-12-14T19:38:11.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Apple says Siri Recap and Live Rewind won&#8217;t ship with its latest software update",
+   "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+   "date": "2026-12-14T19:32:28.000Z"
   },
   {
    "source": "The Verge AI",
@@ -43,7 +175,7 @@
   },
   {
    "source": "MIT Tech Review AI",
-   "title": "The AI clone economy",
+   "title": "We might be easier to clone than we think",
    "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
    "date": "2026-12-14T18:07:49.000Z"
   },
@@ -52,12 +184,6 @@
    "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
    "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
    "date": "2026-12-14T17:37:01.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Show HN: Grad – open-source post-training stack for developers",
-   "url": "https://github.com/gradiated/grad",
-   "date": "2026-12-14T17:25:06.000Z"
   },
   {
    "source": "Hacker News",
@@ -73,21 +199,21 @@
   },
   {
    "source": "TechCrunch AI",
+   "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+   "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+   "date": "2026-12-14T17:00:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
    "title": "Google&#8217;s new Gemini agent takes on Muse and Instinct",
    "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
    "date": "2026-12-14T17:00:00.000Z"
   },
   {
    "source": "Hacker News",
-   "title": "Agent Orange Associated with Higher Myelodysplastic Syndromes in Vietnam Vets",
-   "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
-   "date": "2026-12-14T16:45:03.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
-   "url": "https://agentjam.com",
-   "date": "2026-12-14T15:50:47.000Z"
+   "title": "LLM Memory Calculator",
+   "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+   "date": "2026-12-14T16:01:18.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -109,15 +235,9 @@
   },
   {
    "source": "Hacker News",
-   "title": "Ask HN: How do you deal with AI anxiety?",
-   "url": "https://news.ycombinator.com/item?id=50890747",
-   "date": "2026-12-14T14:50:12.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
-   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-   "date": "2026-12-14T13:59:18.000Z"
+   "title": "DeepSeek-v4.1-Flash-1214",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+   "date": "2026-12-14T12:40:17.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -130,18 +250,6 @@
    "title": "Anthropic CEO Dario Amodei says the risk of human extinction from AI is actually ‘much lower’ than 10%, but warns AI is still unpredictable",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-ceo-dario-amodei-says-the-risk-of-human-extinction-from-ai-is-actually-much-lower-than-10-percent-but-warns-ai-is-still-unpredictable-claims-rival-tech-leaders-treat-safety-like-a-simple-bug-to-fix-and-calls-for-regulatory-speed-limit",
    "date": "2026-12-14T12:18:07.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Dev's open-source program lets Nvidia and AMD GPUs share VRAM directly in one PC",
-   "url": "https://www.tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare",
-   "date": "2026-12-14T11:05:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Open-source project splits one GeForce RTX 3090 between four virtual machines without Nvidia’s vGPU license",
-   "url": "https://www.tomshardware.com/pc-components/gpus/open-source-project-splits-one-geforce-rtx-3090-between-four-virtual-machines-without-nvidias-vgpu-license-developers-tests-show-near-passthrough-cuda-speed-but-a-third-less-opengl-performance",
-   "date": "2026-12-14T10:05:00.000Z"
   },
   {
    "source": "MIT Tech Review AI",
@@ -163,7 +271,7 @@
   },
   {
    "source": "TechCrunch AI",
-   "title": "There&#8217;s more to the AI viking slop that&#8217;s circulating on the internet",
+   "title": "There&#8217;s more to the AI Viking slop that&#8217;s circulating on the internet",
    "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
    "date": "2026-12-13T16:00:00.000Z"
   },
@@ -174,44 +282,14 @@
    "date": "2026-12-13T15:00:00.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Ukrainian dev builds 1:1 Kyiv air defense game in under 25 days using Claude Code",
-   "url": "https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually",
-   "date": "2026-12-13T14:25:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Co-founder of China's leading chipmaker says the country is now five or six years behind TSMC",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment",
-   "date": "2026-12-13T13:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show",
-   "url": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits",
-   "date": "2026-12-13T13:05:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "TSMC's employee-only shop lists five chip fab and HQ Lego sets until Christmas Eve",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-employee-only-shop-lists-five-chip-fab-and-hq-lego-sets-until-christmas-eve-resellers-already-ask-a-steep-premium-despite-no-profiteering-warnings-desirable-brick-building-kits-join-recent-additions-like-rice-cookers-sneakers-handbags-and-more",
-   "date": "2026-12-13T12:35:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
-   "date": "2026-12-13T12:05:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Intrepid developer releases version of Microsoft Word 1.0 running entirely on a GPU shader",
-   "url": "https://www.tomshardware.com/software/microsoft-office/intrepid-developer-releases-version-of-microsoft-word-1-0-running-entirely-on-a-gpu-shader-late-1980s-word-processor-for-windows-runs-in-any-webgpu-capable-browser",
-   "date": "2026-12-13T11:35:00.000Z"
+   "source": "Hacker News",
+   "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
+   "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html",
+   "date": "2026-12-13T04:18:08.000Z"
   },
   {
    "source": "TechCrunch AI",
-   "title": "Google may have paused its work with data labeling startup Mercor",
+   "title": "Google may have paused its work with data-labeling startup Mercor",
    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
    "date": "2026-12-12T20:50:56.000Z"
   },
@@ -232,18 +310,6 @@
    "title": "OpenAI reportedly sees major revenue slowdown",
    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
    "date": "2026-12-12T17:27:55.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "OpenAI’s new water and power numbers are missing the big picture",
-   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-   "date": "2026-12-12T17:24:57.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "AI fan films have none of their low-budget predecessors’ human charm",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-   "date": "2026-12-12T12:00:00.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -270,70 +336,10 @@
    "date": "2026-12-11T18:23:07.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-   "date": "2026-12-11T16:10:27.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-   "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-   "date": "2026-12-11T16:05:06.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Jensen Huang had another bad day in Congress",
-   "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-   "date": "2026-12-11T15:59:27.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-   "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-   "date": "2026-12-11T07:41:20.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Nvidia&#8217;s stock gives back its Huang bump entirely",
-   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-   "date": "2026-12-11T00:55:42.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Here is Jensen Huang&#8217;s plan to stop Nvidia chip diversion",
-   "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-   "date": "2026-12-10T21:20:03.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Google engineer resigns over ‘reckless pace of AI development’",
-   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-   "date": "2026-12-10T21:14:59.000Z"
-  },
-  {
    "source": "Ars Technica",
    "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
    "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
    "date": "2026-12-10T21:02:53.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Gemini in Chrome can now automatically apply saved AI skills",
-   "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-   "date": "2026-12-10T18:49:39.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Instinct brings its AI agent to Google Messages with RCS support",
-   "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-   "date": "2026-12-10T16:39:55.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-   "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-   "date": "2026-12-10T16:00:00.000Z"
   },
   {
    "source": "Ars Technica",
@@ -358,12 +364,6 @@
    "title": "Microsoft president says AI models converse using \"language\" humans don&#039;t understand",
    "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
    "date": "2026-12-08T19:44:47.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-   "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-   "date": "2026-12-08T17:00:00.000Z"
   }
  ]
 }

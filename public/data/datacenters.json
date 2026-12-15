@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-14T19:17:05.676Z",
- "fetchedAt": "2026-12-14T19:17:05.676Z",
+ "asOf": "2026-12-15T15:25:37.783Z",
+ "fetchedAt": "2026-12-15T15:25:37.783Z",
  "status": "live",
  "source": "Epoch AI — Frontier Data Centers dataset (CC BY 4.0)",
  "sourceUrl": "https://epoch.ai/data/data-centers",
@@ -29,6 +29,17 @@
    "project": "Stargate"
   },
   {
+   "name": "Meta Prometheus",
+   "h100e": 962035,
+   "powerMW": 833,
+   "costB": 31.6,
+   "owner": "Meta",
+   "users": "Meta",
+   "chips": "B200,B300",
+   "country": "United States",
+   "project": "Prometheus"
+  },
+  {
    "name": "Anthropic-Amazon New Carlisle",
    "h100e": 818428,
    "powerMW": 1037,
@@ -38,17 +49,6 @@
    "chips": "Trainium2",
    "country": "United States",
    "project": "Project Rainier"
-  },
-  {
-   "name": "Meta Prometheus",
-   "h100e": 770146,
-   "powerMW": 676,
-   "costB": 25.6,
-   "owner": "Meta",
-   "users": "Meta",
-   "chips": "B300",
-   "country": "United States",
-   "project": "Prometheus"
   },
   {
    "name": "Microsoft Fairwater Atlanta",
