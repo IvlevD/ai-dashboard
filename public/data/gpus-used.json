@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-15",
- "fetchedAt": "2026-12-15T15:26:05.591Z",
+ "fetchedAt": "2026-12-16T08:35:19.373Z",
  "status": "live",
  "source": "GPU Sold — US eBay sold-listing medians, shipping included",
  "sourceUrl": "https://gpusold.com/",
@@ -10,15 +10,15 @@
    "label": "RTX 3060 12GB",
    "kind": "consumer",
    "vram": 12,
-   "median": 354,
+   "median": null,
    "lastTape": 354,
    "lastDate": "2026-12-15",
    "range": [
     340,
     365
    ],
-   "sales": 242,
-   "windowDays": 14,
+   "sales": null,
+   "windowDays": null,
    "change7d": 1.1,
    "history": [
     [
@@ -924,15 +924,15 @@
    "label": "RTX 3090",
    "kind": "consumer",
    "vram": 24,
-   "median": 1686,
+   "median": null,
    "lastTape": 1686,
    "lastDate": "2026-12-15",
    "range": [
     1560,
     1736
    ],
-   "sales": 231,
-   "windowDays": 14,
+   "sales": null,
+   "windowDays": null,
    "change7d": -0.1,
    "history": [
     [
@@ -2048,15 +2048,15 @@
    "label": "RTX 3090 Ti",
    "kind": "consumer",
    "vram": 24,
-   "median": 1895,
+   "median": null,
    "lastTape": 1895,
    "lastDate": "2026-12-15",
    "range": [
     1788,
     2000
    ],
-   "sales": 24,
-   "windowDays": 14,
+   "sales": null,
+   "windowDays": null,
    "change7d": 3.1,
    "history": [
     [
@@ -2657,15 +2657,15 @@
    "label": "RTX 4060 Ti 16GB",
    "kind": "consumer",
    "vram": 16,
-   "median": 650,
+   "median": null,
    "lastTape": 650,
    "lastDate": "2026-12-15",
    "range": [
     612,
     689
    ],
-   "sales": 31,
-   "windowDays": 14,
+   "sales": null,
+   "windowDays": null,
    "change7d": -4.4,
    "history": [
     [
@@ -3656,15 +3656,15 @@
    "label": "RTX 4070 Ti Super",
    "kind": "consumer",
    "vram": 16,
-   "median": 1058,
+   "median": null,
    "lastTape": 1058,
    "lastDate": "2026-12-15",
    "range": [
     994,
     1106
    ],
-   "sales": 24,
-   "windowDays": 14,
+   "sales": null,
+   "windowDays": null,
    "change7d": -0.4,
    "history": [
     [
@@ -4515,15 +4515,15 @@
    "label": "RTX 4080 Super",
    "kind": "consumer",
    "vram": 16,
-   "median": 1349,
+   "median": null,
    "lastTape": 1349,
    "lastDate": "2026-12-15",
    "range": [
     1294,
     1394
    ],
-   "sales": 19,
-   "windowDays": 14,
+   "sales": null,
+   "windowDays": null,
    "change7d": -0.3,
    "history": [
     [
@@ -5204,15 +5204,15 @@
    "label": "RTX 4090",
    "kind": "consumer",
    "vram": 24,
-   "median": 3198,
+   "median": null,
    "lastTape": 3198,
    "lastDate": "2026-12-15",
    "range": [
     3027,
     3295
    ],
-   "sales": 100,
-   "windowDays": 14,
+   "sales": null,
+   "windowDays": null,
    "change7d": 2.2,
    "history": [
     [
@@ -5888,15 +5888,15 @@
    "label": "RTX 5060 Ti 16GB",
    "kind": "consumer",
    "vram": 16,
-   "median": 750,
+   "median": null,
    "lastTape": 750,
    "lastDate": "2026-12-15",
    "range": [
     731,
     760
    ],
-   "sales": 49,
-   "windowDays": 14,
+   "sales": null,
+   "windowDays": null,
    "change7d": 0.1,
    "history": [
     [
@@ -6517,15 +6517,15 @@
    "label": "RTX 5070",
    "kind": "consumer",
    "vram": 12,
-   "median": 840,
+   "median": null,
    "lastTape": 840,
    "lastDate": "2026-12-15",
    "range": [
     810,
     865
    ],
-   "sales": 120,
-   "windowDays": 14,
+   "sales": null,
+   "windowDays": null,
    "change7d": -0.6,
    "history": [
     [
@@ -7286,15 +7286,15 @@
    "label": "RTX 5070 Ti",
    "kind": "consumer",
    "vram": 16,
-   "median": 1361,
+   "median": null,
    "lastTape": 1361,
    "lastDate": "2026-12-15",
    "range": [
     1306,
     1406
    ],
-   "sales": 64,
-   "windowDays": 14,
+   "sales": null,
+   "windowDays": null,
    "change7d": 1.9,
    "history": [
     [
@@ -8075,15 +8075,15 @@
    "label": "RTX 5080",
    "kind": "consumer",
    "vram": 16,
-   "median": 1900,
+   "median": null,
    "lastTape": 1900,
    "lastDate": "2026-12-15",
    "range": [
     1766,
     2010
    ],
-   "sales": 63,
-   "windowDays": 14,
+   "sales": null,
+   "windowDays": null,
    "change7d": 0.1,
    "history": [
     [
@@ -8859,15 +8859,15 @@
    "label": "RTX 5090",
    "kind": "consumer",
    "vram": 32,
-   "median": 6475,
+   "median": null,
    "lastTape": 6475,
    "lastDate": "2026-12-15",
    "range": [
     6258,
     6525
    ],
-   "sales": 103,
-   "windowDays": 14,
+   "sales": null,
+   "windowDays": null,
    "change7d": 2,
    "history": [
     [
@@ -9503,15 +9503,15 @@
    "label": "RX 7900 XTX",
    "kind": "consumer",
    "vram": 24,
-   "median": 1273,
+   "median": null,
    "lastTape": 1273,
    "lastDate": "2026-12-15",
    "range": [
     1118,
     1311
    ],
-   "sales": 42,
-   "windowDays": 14,
+   "sales": null,
+   "windowDays": null,
    "change7d": 1.2,
    "history": [
     [
@@ -10087,15 +10087,15 @@
    "label": "RX 9070 XT",
    "kind": "consumer",
    "vram": 16,
-   "median": 925,
+   "median": null,
    "lastTape": 925,
    "lastDate": "2026-12-15",
    "range": [
     869,
     962
    ],
-   "sales": 65,
-   "windowDays": 14,
+   "sales": null,
+   "windowDays": null,
    "change7d": -1,
    "history": [
     [
@@ -10711,15 +10711,15 @@
    "label": "Arc B580",
    "kind": "consumer",
    "vram": 12,
-   "median": 408,
+   "median": null,
    "lastTape": 408,
    "lastDate": "2026-12-15",
    "range": [
     389,
     426
    ],
-   "sales": 26,
-   "windowDays": 14,
+   "sales": null,
+   "windowDays": null,
    "change7d": 4.3,
    "history": [
     [
@@ -11530,15 +11530,15 @@
    "label": "Arc A770 16GB",
    "kind": "consumer",
    "vram": 16,
-   "median": 395,
+   "median": null,
    "lastTape": 395,
    "lastDate": "2026-12-15",
    "range": [
     367,
     409
    ],
-   "sales": 13,
-   "windowDays": 14,
+   "sales": null,
+   "windowDays": null,
    "change7d": 0.8,
    "history": [
     [
@@ -12319,15 +12319,15 @@
    "label": "Tesla P40",
    "kind": "server",
    "vram": 24,
-   "median": 299,
+   "median": null,
    "lastTape": 299,
    "lastDate": "2026-12-15",
    "range": [
     286,
     310
    ],
-   "sales": 24,
-   "windowDays": 14,
+   "sales": null,
+   "windowDays": null,
    "change7d": -0.3,
    "history": [
     [
@@ -13539,15 +13539,15 @@
    "label": "Tesla V100 16GB",
    "kind": "server",
    "vram": 16,
-   "median": 376,
+   "median": null,
    "lastTape": 376,
    "lastDate": "2026-12-15",
    "range": [
     354,
     389
    ],
-   "sales": 18,
-   "windowDays": 14,
+   "sales": null,
+   "windowDays": null,
    "change7d": 2.5,
    "history": [
     [
@@ -14494,15 +14494,15 @@
    "label": "Tesla T4",
    "kind": "server",
    "vram": 16,
-   "median": 482,
+   "median": null,
    "lastTape": 482,
    "lastDate": "2026-12-15",
    "range": [
     462,
     496
    ],
-   "sales": 15,
-   "windowDays": 14,
+   "sales": null,
+   "windowDays": null,
    "change7d": -3.2,
    "history": [
     [
@@ -15183,15 +15183,15 @@
    "label": "Instinct MI50 16GB",
    "kind": "server",
    "vram": 16,
-   "median": 268,
+   "median": null,
    "lastTape": 268,
    "lastDate": "2026-12-15",
    "range": [
     250,
     300
    ],
-   "sales": 13,
-   "windowDays": 30,
+   "sales": null,
+   "windowDays": null,
    "change7d": 3.1,
    "history": [
     [
@@ -15662,15 +15662,15 @@
    "label": "Instinct MI50 32GB",
    "kind": "server",
    "vram": 32,
-   "median": 735,
+   "median": null,
    "lastTape": 735,
    "lastDate": "2026-12-15",
    "range": [
     713,
     826
    ],
-   "sales": 8,
-   "windowDays": 14,
+   "sales": null,
+   "windowDays": null,
    "change7d": 3.1,
    "history": [
     [
@@ -16497,15 +16497,15 @@
    "label": "A40 48GB",
    "kind": "server",
    "vram": 48,
-   "median": 3717,
+   "median": null,
    "lastTape": 3717,
    "lastDate": "2026-12-15",
    "range": [
     3011,
     3994
    ],
-   "sales": 17,
-   "windowDays": 30,
+   "sales": null,
+   "windowDays": null,
    "change7d": -3.4,
    "history": [
     [
@@ -16876,15 +16876,15 @@
    "label": "Quadro RTX 8000",
    "kind": "workstation",
    "vram": 48,
-   "median": 2224,
+   "median": null,
    "lastTape": 2224,
    "lastDate": "2026-12-15",
    "range": [
     2087,
     2381
    ],
-   "sales": 24,
-   "windowDays": 30,
+   "sales": null,
+   "windowDays": null,
    "change7d": 2.2,
    "history": [
     [
@@ -17585,15 +17585,15 @@
    "label": "RTX A6000",
    "kind": "workstation",
    "vram": 48,
-   "median": 4300,
+   "median": null,
    "lastTape": 4300,
    "lastDate": "2026-12-15",
    "range": [
     4199,
     4311
    ],
-   "sales": 13,
-   "windowDays": 14,
+   "sales": null,
+   "windowDays": null,
    "change7d": 0,
    "history": [
     [
@@ -18394,15 +18394,15 @@
    "label": "RTX A5000",
    "kind": "workstation",
    "vram": 24,
-   "median": 2125,
+   "median": null,
    "lastTape": 2125,
    "lastDate": "2026-12-15",
    "range": [
     2063,
     2233
    ],
-   "sales": 15,
-   "windowDays": 14,
+   "sales": null,
+   "windowDays": null,
    "change7d": -3.8,
    "history": [
     [
@@ -19188,15 +19188,15 @@
    "label": "RTX 6000 Ada",
    "kind": "workstation",
    "vram": 48,
-   "median": 7274,
+   "median": null,
    "lastTape": 7274,
    "lastDate": "2026-12-15",
    "range": [
     6850,
     7487
    ],
-   "sales": 10,
-   "windowDays": 30,
+   "sales": null,
+   "windowDays": null,
    "change7d": 5,
    "history": [
     [

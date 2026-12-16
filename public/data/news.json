@@ -1,10 +1,154 @@
 {
- "asOf": "2026-12-15T15:11:14.000Z",
- "fetchedAt": "2026-12-15T15:25:39.376Z",
+ "asOf": "2026-12-16T03:42:00.000Z",
+ "fetchedAt": "2026-12-16T08:35:04.769Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "TechCrunch AI",
+   "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+   "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+   "date": "2026-12-16T03:42:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "AI attack tools are making margin calls on tech debt",
+   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "date": "2026-12-16T03:26:39.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+   "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+   "date": "2026-12-16T01:02:34.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+   "date": "2026-12-15T23:48:41.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Goodfire, one of OpenAI&#8217;s safety auditors, raises $200M at $2.1B valuation",
+   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+   "date": "2026-12-15T23:35:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Gemini Decision 2",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "date": "2026-12-15T22:07:20.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "AI was cheap until we couldn't work without it",
+   "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+   "date": "2026-12-15T21:57:34.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Gemini’s computer use is now free on Mac",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+   "date": "2026-12-15T21:45:14.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+   "date": "2026-12-15T21:34:10.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "The New York Times reaches AI licensing deal with Google",
+   "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+   "date": "2026-12-15T21:09:49.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "A new kind of cyberattack is targeting coding agents",
+   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "date": "2026-12-15T20:49:47.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Will a cuter robot get physical AI into homes faster?",
+   "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+   "date": "2026-12-15T20:28:45.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Superheat touts prototype AI server that creates home hot water by generating inference tokens with two RTX 4090s",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/superheat-touts-prototype-ai-server-that-creates-home-hot-water-by-generating-inference-tokens-with-two-rtx-4090s-subscribers-pay-usd799-monthly-fee-offset-by-selling-tokens-through-companys-software-platform",
+   "date": "2026-12-15T20:03:56.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "AI agents are running into a busywork problem",
+   "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+   "date": "2026-12-15T19:48:51.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "AI is getting smarter — and better at hiding what it’s up to",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+   "date": "2026-12-15T19:00:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Muse AI now has a Windows app",
+   "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+   "date": "2026-12-15T18:46:25.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+   "date": "2026-12-15T18:12:17.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+   "url": "https://github.com/rfgplk/fibmalloc",
+   "date": "2026-12-15T17:26:23.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "AI agents at Anthropic now outnumber employees 8 to 1",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages",
+   "date": "2026-12-15T17:05:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+   "date": "2026-12-15T16:46:04.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+   "date": "2026-12-15T16:30:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+   "url": "https://jo3-l.dev/posts/chonky-sdk/",
+   "date": "2026-12-15T16:19:24.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Public’s new trading platform is built around AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+   "date": "2026-12-15T16:03:16.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+   "url": "https://github.com/cleett/amda",
+   "date": "2026-12-15T15:21:50.000Z"
+  },
   {
    "source": "TechCrunch AI",
    "title": "Nvidia reportedly pauses AI chip shipments to China",
@@ -13,9 +157,15 @@
   },
   {
    "source": "Tom's Hardware",
-   "title": "Hobbyist cracks predicting Russian Cold War-era Doomsday Radio using AI — LLMs absorbed 3,759 logged messages, and 1986 Soviet manual, but message meanings remain obscured",
+   "title": "Hobbyist cracks predicting Russian Cold War-era Doomsday Radio using AI",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/hobbyist-cracks-predicting-russian-cold-war-era-doomsday-radio-using-ai-llms-absorbed-3-759-logged-messages-and-1986-soviet-manual-but-message-meanings-remain-obscured",
    "date": "2026-12-15T15:03:14.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Go Contributions in the LLM Era",
+   "url": "https://go.dev/blog/llm-era",
+   "date": "2026-12-15T14:53:47.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -43,7 +193,7 @@
   },
   {
    "source": "Tom's Hardware",
-   "title": "Rapidus bets on Nvidia-powered digital twins to accelerate production amid 2nm production delays — virtual fab simulations compress development cycles before volume production begins",
+   "title": "Rapidus bets on Nvidia-powered digital twins to accelerate production amid 2nm production delays",
    "url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-bets-on-nvidia-powered-digital-twins-to-accelerate-production-amid-2nm-production-delays-virtual-fab-simulations-compress-development-cycles-before-volume-production-begins",
    "date": "2026-12-15T13:00:00.000Z"
   },
@@ -102,18 +252,6 @@
    "date": "2026-12-15T00:46:47.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-   "date": "2026-12-15T00:41:50.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-   "date": "2026-12-15T00:05:28.000Z"
-  },
-  {
    "source": "Ars Technica",
    "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
    "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
@@ -144,58 +282,16 @@
    "date": "2026-12-14T19:32:28.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-   "date": "2026-12-14T19:00:00.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Apple’s iOS 27.3 update expands Siri AI",
-   "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-   "date": "2026-12-14T18:32:19.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-   "url": "https://twitter.com/paulg/status/2132515722815316160",
-   "date": "2026-12-14T18:25:33.000Z"
-  },
-  {
    "source": "Tom's Hardware",
    "title": "Bipartisan SAFE and TRACE bills target AI with strict developer liability",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface",
    "date": "2026-12-14T18:23:09.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "Apple is delaying Siri Recap and Live Rewind",
-   "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-   "date": "2026-12-14T18:16:12.000Z"
-  },
-  {
    "source": "MIT Tech Review AI",
    "title": "We might be easier to clone than we think",
    "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
    "date": "2026-12-14T18:07:49.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-   "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-   "date": "2026-12-14T17:37:01.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Gemini Agent",
-   "url": "https://gemini.google/overview/agent/",
-   "date": "2026-12-14T17:12:31.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Gemini AI is getting a Muse-like agentic makeover",
-   "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-   "date": "2026-12-14T17:00:00.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -210,46 +306,10 @@
    "date": "2026-12-14T17:00:00.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "LLM Memory Calculator",
-   "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
-   "date": "2026-12-14T16:01:18.000Z"
-  },
-  {
    "source": "Tom's Hardware",
    "title": "TSMC targets 830x AI memory bandwidth leap by 2029 with 3D-stacked SRAM",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2",
    "date": "2026-12-14T15:37:18.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-   "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
-   "date": "2026-12-14T15:27:04.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Stack Overflow’s boss insists it isn’t dying",
-   "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
-   "date": "2026-12-14T15:00:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "DeepSeek-v4.1-Flash-1214",
-   "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-   "date": "2026-12-14T12:40:17.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Sapphire Japan warns that AMD Radeon graphics card prices will get another hike soon",
-   "url": "https://www.tomshardware.com/pc-components/gpus/sapphire-japan-warns-that-amd-radeon-graphics-card-prices-will-get-another-hike-soon-dont-wait-too-long-recommends-the-firms-social-media-team",
-   "date": "2026-12-14T12:26:39.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Anthropic CEO Dario Amodei says the risk of human extinction from AI is actually ‘much lower’ than 10%, but warns AI is still unpredictable",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-ceo-dario-amodei-says-the-risk-of-human-extinction-from-ai-is-actually-much-lower-than-10-percent-but-warns-ai-is-still-unpredictable-claims-rival-tech-leaders-treat-safety-like-a-simple-bug-to-fix-and-calls-for-regulatory-speed-limit",
-   "date": "2026-12-14T12:18:07.000Z"
   },
   {
    "source": "MIT Tech Review AI",
@@ -270,64 +330,10 @@
    "date": "2026-12-13T19:33:17.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "There&#8217;s more to the AI Viking slop that&#8217;s circulating on the internet",
-   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
-   "date": "2026-12-13T16:00:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-   "date": "2026-12-13T15:00:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
-   "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html",
-   "date": "2026-12-13T04:18:08.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Google may have paused its work with data-labeling startup Mercor",
-   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-   "date": "2026-12-12T20:50:56.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Researchers derailed AI cyberattacks with video games",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-   "date": "2026-12-12T19:13:02.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-   "date": "2026-12-12T18:00:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "OpenAI reportedly sees major revenue slowdown",
-   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-   "date": "2026-12-12T17:27:55.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Zoox co-founder&#8217;s newest project is a shape-shifting delivery robot",
-   "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-   "date": "2026-12-12T00:11:21.000Z"
-  },
-  {
    "source": "Ars Technica",
    "title": "VMware now requires “entitlement-verified logins” to access support articles",
    "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
    "date": "2026-12-11T21:21:37.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-   "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-   "date": "2026-12-11T20:57:05.000Z"
   },
   {
    "source": "MIT Tech Review AI",
@@ -358,12 +364,6 @@
    "title": "Fraud prevention as a catalyst for growth",
    "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
    "date": "2026-12-09T14:22:13.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Microsoft president says AI models converse using \"language\" humans don&#039;t understand",
-   "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-   "date": "2026-12-08T19:44:47.000Z"
   }
  ]
 }
