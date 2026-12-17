@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-15",
- "fetchedAt": "2026-12-17T01:47:28.900Z",
+ "asOf": "2026-12-17",
+ "fetchedAt": "2026-12-17T09:51:57.296Z",
  "status": "live",
  "source": "GPU Sold — US eBay sold-listing medians, shipping included",
  "sourceUrl": "https://gpusold.com/",
@@ -10713,14 +10713,14 @@
    "vram": 12,
    "median": null,
    "lastTape": 408,
-   "lastDate": "2026-12-15",
+   "lastDate": "2026-12-17",
    "range": [
-    389,
-    426
+    388,
+    430
    ],
    "sales": null,
    "windowDays": null,
-   "change7d": 4.3,
+   "change7d": 2,
    "history": [
     [
      "2026-07-09",
@@ -11519,8 +11519,18 @@
     ],
     [
      "2026-12-15",
+     409,
+     33
+    ],
+    [
+     "2026-12-16",
+     403,
+     32
+    ],
+    [
+     "2026-12-17",
      408,
-     26
+     28
     ]
    ],
    "url": "https://gpusold.com/gpu/arc-b580"
@@ -11531,15 +11541,15 @@
    "kind": "consumer",
    "vram": 16,
    "median": null,
-   "lastTape": 395,
-   "lastDate": "2026-12-15",
+   "lastTape": 397,
+   "lastDate": "2026-12-17",
    "range": [
-    367,
-    409
+    362,
+    407
    ],
    "sales": null,
    "windowDays": null,
-   "change7d": 0.8,
+   "change7d": 4.2,
    "history": [
     [
      "2026-07-11",
@@ -12310,6 +12320,16 @@
      "2026-12-15",
      395,
      13
+    ],
+    [
+     "2026-12-16",
+     395,
+     13
+    ],
+    [
+     "2026-12-17",
+     397,
+     14
     ]
    ],
    "url": "https://gpusold.com/gpu/arc-a770-16"
@@ -13540,15 +13560,15 @@
    "kind": "server",
    "vram": 16,
    "median": null,
-   "lastTape": 376,
-   "lastDate": "2026-12-15",
+   "lastTape": 377,
+   "lastDate": "2026-12-17",
    "range": [
     354,
     389
    ],
    "sales": null,
    "windowDays": null,
-   "change7d": 2.5,
+   "change7d": 4.1,
    "history": [
     [
      "2026-08-19",
@@ -14039,6 +14059,16 @@
      "2026-12-15",
      376,
      18
+    ],
+    [
+     "2026-12-16",
+     377,
+     16
+    ],
+    [
+     "2026-12-17",
+     377,
+     17
     ]
    ],
    "url": "https://gpusold.com/gpu/tesla-v100-16"
@@ -16500,10 +16530,7 @@
    "median": null,
    "lastTape": 3717,
    "lastDate": "2026-12-15",
-   "range": [
-    3011,
-    3994
-   ],
+   "range": null,
    "sales": null,
    "windowDays": null,
    "change7d": -3.4,
@@ -16877,15 +16904,15 @@
    "kind": "workstation",
    "vram": 48,
    "median": null,
-   "lastTape": 2266,
-   "lastDate": "2026-12-15",
+   "lastTape": 2157,
+   "lastDate": "2026-12-17",
    "range": [
-    2143,
-    2319
+    2099,
+    2310
    ],
    "sales": null,
    "windowDays": null,
-   "change7d": 4.1,
+   "change7d": -3,
    "history": [
     [
      "2026-07-30",
@@ -17576,6 +17603,16 @@
      "2026-12-15",
      2266,
      8
+    ],
+    [
+     "2026-12-16",
+     2177,
+     22
+    ],
+    [
+     "2026-12-17",
+     2157,
+     21
     ]
    ],
    "url": "https://gpusold.com/gpu/quadro-rtx-8000"
@@ -19189,15 +19226,15 @@
    "kind": "workstation",
    "vram": 48,
    "median": null,
-   "lastTape": 7274,
-   "lastDate": "2026-12-15",
+   "lastTape": 7199,
+   "lastDate": "2026-12-17",
    "range": [
     6850,
-    7487
+    7475
    ],
    "sales": null,
    "windowDays": null,
-   "change7d": 5,
+   "change7d": -1,
    "history": [
     [
      "2026-07-29",
@@ -19898,6 +19935,16 @@
      "2026-12-15",
      7274,
      10
+    ],
+    [
+     "2026-12-16",
+     7199,
+     11
+    ],
+    [
+     "2026-12-17",
+     7199,
+     11
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-6000-ada"
