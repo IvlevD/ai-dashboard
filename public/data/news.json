@@ -1,10 +1,106 @@
 {
- "asOf": "2026-12-17T17:42:57.000Z",
- "fetchedAt": "2026-12-17T17:55:39.635Z",
+ "asOf": "2026-12-17T21:56:23.000Z",
+ "fetchedAt": "2026-12-17T22:06:14.517Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "The Verge AI",
+   "title": "Congress found a guy they’re madder at than Jensen Huang",
+   "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+   "date": "2026-12-17T21:56:23.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "AI companies said the quiet part out loud",
+   "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+   "date": "2026-12-17T21:33:07.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+   "url": "https://www.workatastartup.com/jobs/131519",
+   "date": "2026-12-17T21:00:10.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Mercor acknowledges customers paused projects after security incident",
+   "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+   "date": "2026-12-17T20:58:38.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+   "date": "2026-12-17T20:52:29.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Lutnick says smuggled Nvidia chips went from Dell and Supermicro to China",
+   "url": "https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed",
+   "date": "2026-12-17T20:30:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Micron announces $25 billion HBM packaging facility in New York state",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs",
+   "date": "2026-12-17T20:00:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+   "date": "2026-12-17T19:55:41.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Small pipes could be a big business—if Autofac can automate it",
+   "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+   "date": "2026-12-17T19:30:32.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+   "date": "2026-12-17T18:53:08.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Mistral 5 Nano and Flash",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "date": "2026-12-17T18:33:57.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Mistral takes aim at China’s open AI dominance with two new models",
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "date": "2026-12-17T18:29:37.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "You can use Claude to dictate text in other apps and websites now",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+   "date": "2026-12-17T18:12:25.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Lovable now lets you vibe-code native iOS and Android apps",
+   "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+   "date": "2026-12-17T18:09:35.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Meta&#8217;s Muse wants to be the voice of your app",
+   "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+   "date": "2026-12-17T18:00:31.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Claude will now let you trigger tasks and write emails by voice",
+   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+   "date": "2026-12-17T18:00:08.000Z"
+  },
   {
    "source": "TechCrunch AI",
    "title": "Nvidia&#8217;s board told to testify publicly about chip smuggling next year",
@@ -18,28 +114,10 @@
    "date": "2026-12-17T17:05:34.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "The Shrinking Half-Life of an Inference Advantage",
-   "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
-   "date": "2026-12-17T17:02:18.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
    "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
    "date": "2026-12-17T17:00:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-   "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-   "date": "2026-12-17T16:45:43.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Mistral 5 Flash and Nano",
-   "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-   "date": "2026-12-17T16:05:10.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -52,12 +130,6 @@
    "title": "Free vibe coded project brings GPU enhancement and 10x frame generation to movies and videos on PC",
    "url": "https://www.tomshardware.com/software/video-editing-graphic-design/free-vibe-coded-project-brings-gpu-enhancement-and-10x-frame-generation-to-movies-and-videos-on-pc-mpc-hc-and-separate-browser-extension-work-on-hd-fhd-and-even-uhd",
    "date": "2026-12-17T15:45:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "New Mistral Model",
-   "url": "https://twitter.com/MistralAI/status/2133584867233268201",
-   "date": "2026-12-17T15:30:01.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -133,7 +205,7 @@
   },
   {
    "source": "Hacker News",
-   "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+   "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
    "url": "https://news.ycombinator.com/item?id=50933107",
    "date": "2026-12-17T09:18:12.000Z"
   },
@@ -180,18 +252,6 @@
    "date": "2026-12-16T20:38:07.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Intel's upcoming Nova Lake Core Ultra 7 4850K beats last-gen flagship 270K Plus by 10% in leaked multi-core test",
-   "url": "https://www.tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles",
-   "date": "2026-12-16T20:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Toronto passes 1-year ban on AI data centers following concerns about electricity bills, noise, among others",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium",
-   "date": "2026-12-16T20:00:00.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
    "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
@@ -210,52 +270,16 @@
    "date": "2026-12-16T18:20:59.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-   "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-   "date": "2026-12-16T18:00:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-   "date": "2026-12-16T17:39:53.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Hygon unveils 290-billion-transistor AI accelerator, claims up to 70% of the performance of GB300 at the cost of efficiency",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations",
-   "date": "2026-12-16T17:37:42.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "OpenAI thinks AI agents need to get simpler",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
    "date": "2026-12-16T16:33:19.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-   "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-   "date": "2026-12-16T15:54:58.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "Photoshop and Lightroom will let you disable generative AI",
    "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
    "date": "2026-12-16T15:45:27.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-   "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-   "date": "2026-12-16T15:34:04.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-   "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-   "date": "2026-12-16T14:00:00.000Z"
   },
   {
    "source": "MIT Tech Review AI",
@@ -276,46 +300,10 @@
    "date": "2026-12-16T13:13:06.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-   "date": "2026-12-16T13:00:00.000Z"
-  },
-  {
    "source": "MIT Tech Review AI",
    "title": "Making data security an advantage in the AI era",
    "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
    "date": "2026-12-16T13:00:00.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "AI shopping is glitchy, messy, and maybe great for business",
-   "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-   "date": "2026-12-16T12:00:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-   "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-   "date": "2026-12-16T03:42:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-   "date": "2026-12-15T23:48:41.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Goodfire, one of OpenAI&#8217;s safety auditors, raises $200M at $2.1B valuation",
-   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-   "date": "2026-12-15T23:35:00.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Gemini’s computer use is now free on Mac",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-   "date": "2026-12-15T21:45:14.000Z"
   },
   {
    "source": "MIT Tech Review AI",
@@ -364,6 +352,18 @@
    "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
    "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
    "date": "2026-12-09T19:24:38.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+   "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+   "date": "2026-12-09T14:54:05.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Fraud prevention as a catalyst for growth",
+   "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+   "date": "2026-12-09T14:22:13.000Z"
   }
  ]
 }
