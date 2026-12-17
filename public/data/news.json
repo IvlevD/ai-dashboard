@@ -1,10 +1,82 @@
 {
- "asOf": "2026-12-16T19:13:34.000Z",
- "fetchedAt": "2026-12-16T19:27:38.078Z",
+ "asOf": "2026-12-17T01:09:22.000Z",
+ "fetchedAt": "2026-12-17T01:47:02.430Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "TechCrunch AI",
+   "title": "Meta&#8217;s Muse can now make images and videos, so brace for holiday AI slop",
+   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "date": "2026-12-17T01:09:22.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "date": "2026-12-17T00:21:58.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "I don't want your goddamn Claude output",
+   "url": "https://news.ycombinator.com/item?id=50927814",
+   "date": "2026-12-16T23:28:40.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+   "url": "https://wisdomtable.ai/",
+   "date": "2026-12-16T23:02:25.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Google launches Titanium, its first dedicated frontier cyber model",
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "date": "2026-12-16T22:01:11.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "State AGs say they don’t need new laws to rein in frontier AI",
+   "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+   "date": "2026-12-16T20:48:54.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "date": "2026-12-16T20:40:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Muse arrives on Meta AI glasses in the US",
+   "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+   "date": "2026-12-16T20:38:07.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Intel's upcoming Nova Lake Core Ultra 7 4850K beats last-gen flagship 270K Plus by 10% in leaked multi-core test",
+   "url": "https://www.tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles",
+   "date": "2026-12-16T20:30:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "date": "2026-12-16T20:07:25.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Toronto passes 1-year ban on AI data centers following concerns about electricity bills, noise, among others",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium",
+   "date": "2026-12-16T20:00:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+   "date": "2026-12-16T19:15:05.000Z"
+  },
   {
    "source": "TechCrunch AI",
    "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
@@ -24,22 +96,10 @@
    "date": "2026-12-16T18:20:59.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Anthropic Economic Index Undercurrents",
-   "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
-   "date": "2026-12-16T18:13:35.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
    "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
    "date": "2026-12-16T18:00:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Toronto approves one-year data centre moratorium",
-   "url": "https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/",
-   "date": "2026-12-16T17:53:23.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -54,22 +114,10 @@
    "date": "2026-12-16T17:37:42.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-   "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-   "date": "2026-12-16T16:53:55.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "OpenAI thinks AI agents need to get simpler",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
    "date": "2026-12-16T16:33:19.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-   "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-   "date": "2026-12-16T16:24:50.000Z"
   },
   {
    "source": "Hacker News",
@@ -94,12 +142,6 @@
    "title": "Two stolen trailers containing $200 million in Nvidia chips recovered in California; police say investigation is ongoing",
    "url": "https://www.tomshardware.com/pc-components/gpus/two-stolen-trailers-containing-usd200-million-in-nvidia-chips-recovered-in-california-police-say-investigation-is-ongoing-two-arrested-after-tractor-trailer-reported-on-freeway-pulled-over",
    "date": "2026-12-16T16:03:03.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-   "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-   "date": "2026-12-16T15:54:59.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -234,12 +276,6 @@
    "date": "2026-12-16T03:42:00.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "AI attack tools are making margin calls on tech debt",
-   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-   "date": "2026-12-16T03:26:39.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
    "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
@@ -250,12 +286,6 @@
    "title": "Goodfire, one of OpenAI&#8217;s safety auditors, raises $200M at $2.1B valuation",
    "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
    "date": "2026-12-15T23:35:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Gemini Decision 2",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-   "date": "2026-12-15T22:07:20.000Z"
   },
   {
    "source": "The Verge AI",
@@ -306,40 +336,10 @@
    "date": "2026-12-15T19:00:00.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "AI agents at Anthropic now outnumber employees 8 to 1",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages",
-   "date": "2026-12-15T17:05:00.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Nvidia reportedly pauses AI chip shipments to China",
    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
    "date": "2026-12-15T15:11:14.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-   "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-   "date": "2026-12-15T14:00:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "UK&#8217;s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-   "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-   "date": "2026-12-15T12:41:58.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Claude now lets you create widgets on iOS and Android",
-   "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-   "date": "2026-12-15T12:24:20.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-   "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-   "date": "2026-12-15T12:00:00.000Z"
   },
   {
    "source": "MIT Tech Review AI",
@@ -348,22 +348,22 @@
    "date": "2026-12-15T08:24:23.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "Oracle thumbs its nose at AI bears, says it&#8217;s &#8216;fully funded&#8217; through 2030 for its AI build-out",
-   "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-   "date": "2026-12-15T00:46:47.000Z"
-  },
-  {
    "source": "Ars Technica",
    "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
    "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
    "date": "2026-12-14T21:38:06.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-   "date": "2026-12-14T20:41:52.000Z"
+   "source": "MIT Tech Review AI",
+   "title": "We might be easier to clone than we think",
+   "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+   "date": "2026-12-14T18:07:49.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+   "date": "2026-12-14T10:00:00.000Z"
   }
  ]
 }
