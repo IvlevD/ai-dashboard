@@ -1,10 +1,136 @@
 {
- "asOf": "2026-12-17T09:18:12.000Z",
- "fetchedAt": "2026-12-17T09:51:30.965Z",
+ "asOf": "2026-12-17T17:42:57.000Z",
+ "fetchedAt": "2026-12-17T17:55:39.635Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "TechCrunch AI",
+   "title": "Nvidia&#8217;s board told to testify publicly about chip smuggling next year",
+   "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+   "date": "2026-12-17T17:42:57.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Claude Conjectures",
+   "url": "https://www.anthropic.com/conjectures",
+   "date": "2026-12-17T17:05:34.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "The Shrinking Half-Life of an Inference Advantage",
+   "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
+   "date": "2026-12-17T17:02:18.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+   "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+   "date": "2026-12-17T17:00:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+   "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+   "date": "2026-12-17T16:45:43.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Mistral 5 Flash and Nano",
+   "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+   "date": "2026-12-17T16:05:10.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Lenovo could bring Nvidia's RTX Spark to its Legion gaming lineup",
+   "url": "https://www.tomshardware.com/laptops/gaming-laptops/lenovo-could-bring-nvidias-rtx-spark-to-its-legion-gaming-lineup-legion-7n-to-make-ces-2027-debut",
+   "date": "2026-12-17T15:59:48.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Free vibe coded project brings GPU enhancement and 10x frame generation to movies and videos on PC",
+   "url": "https://www.tomshardware.com/software/video-editing-graphic-design/free-vibe-coded-project-brings-gpu-enhancement-and-10x-frame-generation-to-movies-and-videos-on-pc-mpc-hc-and-separate-browser-extension-work-on-hd-fhd-and-even-uhd",
+   "date": "2026-12-17T15:45:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "New Mistral Model",
+   "url": "https://twitter.com/MistralAI/status/2133584867233268201",
+   "date": "2026-12-17T15:30:01.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Frontier labs aren&#8217;t opening up AI chatbots for user safety testing",
+   "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+   "date": "2026-12-17T15:21:16.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Foxconn fires subsidiary employees for stealing Nvidia B200 GPUs",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china",
+   "date": "2026-12-17T15:15:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+   "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+   "date": "2026-12-17T15:00:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Lutnick testifies on Megaspeed delay as senators ask, &#8216;Who knew what and when?&#8217;",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+   "date": "2026-12-17T14:30:22.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "$80 medical imaging GPU converted into a gaming card with 8GB of VRAM, runs Fortnite at 75 FPS",
+   "url": "https://www.tomshardware.com/pc-components/gpus/usd80-medical-imaging-gpu-converted-into-a-gaming-card-with-8gb-of-vram-runs-fortnite-at-75-fps-runs-games-on-windows-11-thanks-to-unofficial-radeon-id-driver-packager",
+   "date": "2026-12-17T13:35:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+   "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+   "date": "2026-12-17T13:30:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Leaked Intel Nova Lake ‘die shot’ shows off massive 144 MB game-boosting L3 cache",
+   "url": "https://www.tomshardware.com/pc-components/cpus/leaked-intel-nova-lake-die-shot-shows-off-massive-144-mb-game-boosting-l3-cache-bfc-cache-and-tiled-cpu-layout-to-challenge-amds-stacked-x3d-tech",
+   "date": "2026-12-17T13:14:59.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Retro enthusiast vibe codes prototype 3D engine for NES with GPT-6.3 Astra",
+   "url": "https://www.tomshardware.com/video-games/nintendo/retro-enthusiast-vibe-codes-prototype-3d-engine-for-nes-with-gpt-6-3-astra-bx3d-brings-mario64-style-action-to-the-43-year-old-8-bit-console",
+   "date": "2026-12-17T13:08:05.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Chinese state media claims Trump is open to expanding chip exports",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-state-media-claims-trump-is-open-to-expanding-chip-exports-no-u-s-confirmation-or-policy-changes-yet",
+   "date": "2026-12-17T12:40:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "US gov’t was warned of ‘systemic, industrial-scale’ smuggling of AI chips in Taiwan",
+   "url": "https://www.tomshardware.com/tech-industry/policy/us-govt-was-warned-of-systemic-industrial-scale-smuggling-of-ai-chips-in-taiwan-sensitive-memo-contradicts-commerce-sec-lutnicks-claims-of-toughest-export-enforcement-record",
+   "date": "2026-12-17T12:10:37.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "TSMC announces a $22.6 billion 2nm-capable fab in Texas",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab",
+   "date": "2026-12-17T11:25:00.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "These 10 charts show what changed in AI in 2026",
+   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+   "date": "2026-12-17T09:40:09.000Z"
+  },
   {
    "source": "Hacker News",
    "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
@@ -28,12 +154,6 @@
    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
    "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
    "date": "2026-12-17T00:21:58.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-   "url": "https://wisdomtable.ai/",
-   "date": "2026-12-16T23:02:25.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -64,12 +184,6 @@
    "title": "Intel's upcoming Nova Lake Core Ultra 7 4850K beats last-gen flagship 270K Plus by 10% in leaked multi-core test",
    "url": "https://www.tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles",
    "date": "2026-12-16T20:30:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Gemini Live 1 and Gemini Live Duplex 1",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-   "date": "2026-12-16T20:07:25.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -120,40 +234,10 @@
    "date": "2026-12-16T16:33:19.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "AI undermines decades of research on effective problem solving",
-   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-   "date": "2026-12-16T16:23:17.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Allstate has been attacked almost continuously by AI tools",
-   "url": "https://www.allstate.com/serviceupdate",
-   "date": "2026-12-16T16:22:03.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Gemini Titanium",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-   "date": "2026-12-16T16:03:28.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Two stolen trailers containing $200 million in Nvidia chips recovered in California; police say investigation is ongoing",
-   "url": "https://www.tomshardware.com/pc-components/gpus/two-stolen-trailers-containing-usd200-million-in-nvidia-chips-recovered-in-california-police-say-investigation-is-ongoing-two-arrested-after-tractor-trailer-reported-on-freeway-pulled-over",
-   "date": "2026-12-16T16:03:03.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
    "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
    "date": "2026-12-16T15:54:58.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Apple to procure American-made memory from Micron starting in 2028 and beyond 2030",
-   "url": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal",
-   "date": "2026-12-16T15:50:06.000Z"
   },
   {
    "source": "The Verge AI",
@@ -162,46 +246,10 @@
    "date": "2026-12-16T15:45:27.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Mexico exports feed US AI data center boom",
-   "url": "https://www.tomshardware.com/tech-industry/manufacturing/mexico-exports-feed-us-ai-data-center-boom-27-percent-of-the-companys-exports-are-now-electronics-including-servers-country-just-behind-taiwan-for-us-server-exports",
-   "date": "2026-12-16T15:38:57.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
    "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
    "date": "2026-12-16T15:34:04.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Nvidia Shield 2 running Android 16 with 4GB of RAM leaked in open-source YouTube code",
-   "url": "https://www.tomshardware.com/tech-industry/nvidia-shield-2-running-android-16-with-4gb-of-ram-leaked-in-open-source-youtube-code-github-commit-suggests-developers-are-already-testing-the-product",
-   "date": "2026-12-16T15:26:57.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Opensky – Open-source alternative to OpenAI Skydive",
-   "url": "https://github.com/saadkamal/opensky",
-   "date": "2026-12-16T15:19:06.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
-   "date": "2026-12-16T15:00:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Micron and Apple expand partnership with American-made memory",
-   "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-   "date": "2026-12-16T14:29:14.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openais-gpt-6-3-astra-model-can-guess-a-smartphone-password-by-watching-secret-video-input-successful-guess-achieved-in-four-out-of-five-tests-filmed-from-a-macbook-webcam",
-   "date": "2026-12-16T14:15:56.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -228,12 +276,6 @@
    "date": "2026-12-16T13:13:06.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "SK Hynix eyes up to $3.1 billion for its first Japanese chip packaging plant and R&D hub",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns",
-   "date": "2026-12-16T13:10:00.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
@@ -246,28 +288,10 @@
    "date": "2026-12-16T13:00:00.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Nvidia may not be restarting RTX 3070 Ti production after all",
-   "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-may-not-be-restarting-rtx-3070-ti-production-after-all-new-gpus-reportedly-use-2022-silicon-from-a-stalled-chip-order",
-   "date": "2026-12-16T12:45:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Tech engineer used an AI agent to complete an entire associate's degree 'without learning a single thing'",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tech-engineer-used-an-ai-agent-to-complete-an-entire-associates-degree-without-learning-a-single-thing-riley-walz-even-used-ai-assistance-to-dodge-one-on-one-instructor-meetings-meant-to-combat-cheating",
-   "date": "2026-12-16T12:20:00.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "AI shopping is glitchy, messy, and maybe great for business",
    "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
    "date": "2026-12-16T12:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Cloud backup firm Backblaze forced into buying hefty 20TB+ HDDs by AI-fuelled hardware shortages",
-   "url": "https://www.tomshardware.com/pc-components/storage/cloud-backup-firm-backblaze-forced-into-buying-hefty-20tb-hdds-by-ai-fuelled-hardware-shortages-96-percent-of-its-17-320-were-20tb-or-larger-in-q3",
-   "date": "2026-12-16T10:46:37.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -292,48 +316,6 @@
    "title": "Gemini’s computer use is now free on Mac",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
    "date": "2026-12-15T21:45:14.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-   "date": "2026-12-15T21:34:10.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "The New York Times reaches AI licensing deal with Google",
-   "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-   "date": "2026-12-15T21:09:49.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "A new kind of cyberattack is targeting coding agents",
-   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-   "date": "2026-12-15T20:49:47.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Will a cuter robot get physical AI into homes faster?",
-   "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-   "date": "2026-12-15T20:28:45.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Superheat touts prototype AI server that creates home hot water by generating inference tokens with two RTX 4090s",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/superheat-touts-prototype-ai-server-that-creates-home-hot-water-by-generating-inference-tokens-with-two-rtx-4090s-subscribers-pay-usd799-monthly-fee-offset-by-selling-tokens-through-companys-software-platform",
-   "date": "2026-12-15T20:03:56.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "AI agents are running into a busywork problem",
-   "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-   "date": "2026-12-15T19:48:51.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "AI is getting smarter — and better at hiding what it’s up to",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-   "date": "2026-12-15T19:00:00.000Z"
   },
   {
    "source": "MIT Tech Review AI",
@@ -364,6 +346,24 @@
    "title": "VMware now requires “entitlement-verified logins” to access support articles",
    "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
    "date": "2026-12-11T21:21:37.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Why dim software factories are the way forward",
+   "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+   "date": "2026-12-11T18:23:07.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+   "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+   "date": "2026-12-10T21:02:53.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+   "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+   "date": "2026-12-09T19:24:38.000Z"
   }
  ]
 }
