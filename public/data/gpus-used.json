@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-17",
- "fetchedAt": "2026-12-18T12:47:24.385Z",
+ "fetchedAt": "2026-12-18T19:46:22.560Z",
  "status": "live",
  "source": "GPU Sold — US eBay sold-listing medians, shipping included",
  "sourceUrl": "https://gpusold.com/",
@@ -2072,8 +2072,8 @@
    "lastTape": 1848,
    "lastDate": "2026-12-17",
    "range": [
-    1706,
-    2000
+    1726,
+    1999
    ],
    "sales": null,
    "windowDays": null,
@@ -2677,7 +2677,7 @@
     [
      "2026-12-17",
      1848,
-     24
+     28
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-3090-ti"
