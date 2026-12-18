@@ -1,10 +1,64 @@
 {
- "asOf": "2026-12-18T02:01:55.000Z",
- "fetchedAt": "2026-12-18T05:24:53.784Z",
+ "asOf": "2026-12-18T12:30:00.000Z",
+ "fetchedAt": "2026-12-18T12:47:04.111Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "Tom's Hardware",
+   "title": "Chinese AI hyperscalers seek to reduce memory purchases under long-term commitments",
+   "url": "https://www.tomshardware.com/pc-components/dram/chinese-ai-hyperscalers-seek-to-reduce-memory-purchases-under-long-term-commitments-3d-nand-and-dram-demand-sinks-due-to-tight-us-chip-export-restrictions",
+   "date": "2026-12-18T12:30:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Researchers use AI to piece together a millennia-old Babylonian text",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-use-ai-to-piece-together-a-millennia-old-babylonian-text-120-recovered-lines-suggest-the-epic-may-be-propaganda",
+   "date": "2026-12-18T12:30:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Mistral 5 Flash vies for the crown as top open AI model outside China with Nvidia’s help",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship",
+   "date": "2026-12-18T12:10:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Senate calls on Nvidia board members and general counsel to testify in China AI chip smuggling probe",
+   "url": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony",
+   "date": "2026-12-18T12:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Open-source AI tool compresses agent logs 1.4x tighter and 34x faster than top non-AI rival by using a small LLM",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/voyage-ais-open-source-compressor-uses-a-small-llm-to-shrink-1gb-of-ai-agent-logs-to-about-69mb-in-minutes-on-one-nvidia-h100-gzip-leaves-about-233mb-but-finishes-in-seconds",
+   "date": "2026-12-18T11:30:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "url": "https://hamel.dev/blog/posts/benchmarks/",
+   "date": "2026-12-18T08:44:07.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+   "url": "https://github.com/jonathanmuller/NoModem",
+   "date": "2026-12-18T05:40:48.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+   "url": "https://github.com/web-casa/divemakeup",
+   "date": "2026-12-18T05:30:04.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+   "url": "https://www.gr.inc/releases/relic",
+   "date": "2026-12-18T04:32:10.000Z"
+  },
   {
    "source": "The Verge AI",
    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
@@ -13,7 +67,7 @@
   },
   {
    "source": "TechCrunch AI",
-   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+   "title": "Thinking Machines launches its real-time AI model in limited preview",
    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
    "date": "2026-12-18T01:32:25.000Z"
   },
@@ -78,6 +132,12 @@
    "date": "2026-12-17T18:53:08.000Z"
   },
   {
+   "source": "Hacker News",
+   "title": "Mistral 5 Nano and Flash",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "date": "2026-12-17T18:33:57.000Z"
+  },
+  {
    "source": "TechCrunch AI",
    "title": "Mistral takes aim at China’s open AI dominance with two new models",
    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
@@ -114,8 +174,14 @@
    "date": "2026-12-17T17:42:57.000Z"
   },
   {
+   "source": "Hacker News",
+   "title": "Claude Conjectures",
+   "url": "https://www.anthropic.com/conjectures",
+   "date": "2026-12-17T17:05:34.000Z"
+  },
+  {
    "source": "TechCrunch AI",
-   "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+   "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
    "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
    "date": "2026-12-17T17:00:00.000Z"
   },
@@ -184,18 +250,6 @@
    "title": "Chinese state media claims Trump is open to expanding chip exports",
    "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-state-media-claims-trump-is-open-to-expanding-chip-exports-no-u-s-confirmation-or-policy-changes-yet",
    "date": "2026-12-17T12:40:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "US gov’t was warned of ‘systemic, industrial-scale’ smuggling of AI chips in Taiwan",
-   "url": "https://www.tomshardware.com/tech-industry/policy/us-govt-was-warned-of-systemic-industrial-scale-smuggling-of-ai-chips-in-taiwan-sensitive-memo-contradicts-commerce-sec-lutnicks-claims-of-toughest-export-enforcement-record",
-   "date": "2026-12-17T12:10:37.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "TSMC announces a $22.6 billion 2nm-capable fab in Texas",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab",
-   "date": "2026-12-17T11:25:00.000Z"
   },
   {
    "source": "MIT Tech Review AI",
@@ -310,60 +364,6 @@
    "title": "Why dim software factories are the way forward",
    "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
    "date": "2026-12-11T18:23:07.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-   "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-   "date": "2026-12-10T21:02:53.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
-   "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-   "date": "2026-12-09T19:24:38.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-   "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-   "date": "2026-12-09T14:54:05.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Fraud prevention as a catalyst for growth",
-   "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-   "date": "2026-12-09T14:22:13.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Microsoft president says AI models converse using \"language\" humans don&#039;t understand",
-   "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-   "date": "2026-12-08T19:44:47.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
-   "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
-   "date": "2026-12-03T19:28:02.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Forget the hyperbole. Here&#039;s what Anthropic&#039;s encryption paper really means.",
-   "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-   "date": "2026-12-01T19:17:08.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "VMware migration reduces Romanoff Renovations&#039; IT costs by 40 percent",
-   "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
-   "date": "2026-11-30T23:29:26.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Amazon takes another shot at productivity software, this time with AI agents",
-   "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-   "date": "2026-11-30T20:13:36.000Z"
   }
  ]
 }
