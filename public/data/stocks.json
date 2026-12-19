@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-18T21:15:00.000Z",
- "fetchedAt": "2026-12-19T00:42:21.322Z",
+ "asOf": "2026-12-18T00:00:00.000Z",
+ "fetchedAt": "2026-12-19T09:26:11.111Z",
  "status": "live",
  "delayed": true,
  "source": "CNBC quote service + Nasdaq chart API (unofficial, may be delayed)",
@@ -15,7 +15,7 @@
    "changePct": 2.5,
    "marketCap": "3.389T",
    "spark": [],
-   "marketTime": "2026-12-18T21:00:00.000Z"
+   "marketTime": "2026-12-18T00:00:00.000Z"
   },
   {
    "symbol": "AMD",
@@ -26,7 +26,7 @@
    "changePct": 1.12,
    "marketCap": "841.102B",
    "spark": [],
-   "marketTime": "2026-12-18T21:00:00.000Z"
+   "marketTime": "2026-12-18T00:00:00.000Z"
   },
   {
    "symbol": "AVGO",
@@ -37,7 +37,7 @@
    "changePct": 0.51,
    "marketCap": "1.871T",
    "spark": [],
-   "marketTime": "2026-12-18T21:00:00.000Z"
+   "marketTime": "2026-12-18T00:00:00.000Z"
   },
   {
    "symbol": "TSM",
@@ -48,7 +48,7 @@
    "changePct": -0.56,
    "marketCap": "1.842T",
    "spark": [],
-   "marketTime": "2026-12-18T21:10:00.000Z"
+   "marketTime": "2026-12-18T00:00:00.000Z"
   },
   {
    "symbol": "MSFT",
@@ -59,7 +59,7 @@
    "changePct": 2.95,
    "marketCap": "3.358T",
    "spark": [],
-   "marketTime": "2026-12-18T21:00:00.000Z"
+   "marketTime": "2026-12-18T00:00:00.000Z"
   },
   {
    "symbol": "GOOGL",
@@ -70,7 +70,7 @@
    "changePct": 0.92,
    "marketCap": "3.388T",
    "spark": [],
-   "marketTime": "2026-12-18T21:00:00.000Z"
+   "marketTime": "2026-12-18T00:00:00.000Z"
   },
   {
    "symbol": "META",
@@ -81,7 +81,7 @@
    "changePct": 1.23,
    "marketCap": "1.85T",
    "spark": [],
-   "marketTime": "2026-12-18T21:00:00.000Z"
+   "marketTime": "2026-12-18T00:00:00.000Z"
   },
   {
    "symbol": "AMZN",
@@ -92,7 +92,7 @@
    "changePct": 1.91,
    "marketCap": "2.859T",
    "spark": [],
-   "marketTime": "2026-12-18T21:00:00.000Z"
+   "marketTime": "2026-12-18T00:00:00.000Z"
   },
   {
    "symbol": "AAPL",
@@ -103,7 +103,7 @@
    "changePct": 2.75,
    "marketCap": "4.908T",
    "spark": [],
-   "marketTime": "2026-12-18T21:15:00.000Z"
+   "marketTime": "2026-12-18T00:00:00.000Z"
   },
   {
    "symbol": "ORCL",
@@ -114,7 +114,7 @@
    "changePct": 0.37,
    "marketCap": "378.178B",
    "spark": [],
-   "marketTime": "2026-12-18T21:10:00.000Z"
+   "marketTime": "2026-12-18T00:00:00.000Z"
   },
   {
    "symbol": "SMCI",
@@ -125,7 +125,7 @@
    "changePct": 2.44,
    "marketCap": "17.179B",
    "spark": [],
-   "marketTime": "2026-12-18T21:00:00.000Z"
+   "marketTime": "2026-12-18T00:00:00.000Z"
   },
   {
    "symbol": "ARM",
@@ -136,7 +136,7 @@
    "changePct": 1.38,
    "marketCap": "208.918B",
    "spark": [],
-   "marketTime": "2026-12-18T21:00:00.000Z"
+   "marketTime": "2026-12-18T00:00:00.000Z"
   },
   {
    "symbol": "MU",
@@ -147,7 +147,7 @@
    "changePct": -6.22,
    "marketCap": "1.033T",
    "spark": [],
-   "marketTime": "2026-12-18T21:00:00.000Z"
+   "marketTime": "2026-12-18T00:00:00.000Z"
   },
   {
    "symbol": "INTC",
@@ -158,7 +158,7 @@
    "changePct": 0.36,
    "marketCap": "312.522B",
    "spark": [],
-   "marketTime": "2026-12-18T21:00:00.000Z"
+   "marketTime": "2026-12-18T00:00:00.000Z"
   },
   {
    "symbol": "ASML",
@@ -169,7 +169,7 @@
    "changePct": 2.74,
    "marketCap": "556.771B",
    "spark": [],
-   "marketTime": "2026-12-18T21:00:00.000Z"
+   "marketTime": "2026-12-18T00:00:00.000Z"
   },
   {
    "symbol": "QCOM",
@@ -180,7 +180,7 @@
    "changePct": 0.5,
    "marketCap": "180.67B",
    "spark": [],
-   "marketTime": "2026-12-18T21:00:00.000Z"
+   "marketTime": "2026-12-18T00:00:00.000Z"
   },
   {
    "symbol": "MRVL",
@@ -191,7 +191,7 @@
    "changePct": -0.84,
    "marketCap": "153.861B",
    "spark": [],
-   "marketTime": "2026-12-18T21:00:00.000Z"
+   "marketTime": "2026-12-18T00:00:00.000Z"
   },
   {
    "symbol": "DELL",
@@ -202,7 +202,7 @@
    "changePct": 1.28,
    "marketCap": "220.886B",
    "spark": [],
-   "marketTime": "2026-12-18T21:10:00.000Z"
+   "marketTime": "2026-12-18T00:00:00.000Z"
   },
   {
    "symbol": "PLTR",
@@ -213,7 +213,7 @@
    "changePct": 4.86,
    "marketCap": "492.164B",
    "spark": [],
-   "marketTime": "2026-12-18T21:00:00.000Z"
+   "marketTime": "2026-12-18T00:00:00.000Z"
   },
   {
    "symbol": "CRWV",
@@ -224,7 +224,7 @@
    "changePct": 7.56,
    "marketCap": "31.164B",
    "spark": [],
-   "marketTime": "2026-12-18T21:15:00.000Z"
+   "marketTime": "2026-12-18T00:00:00.000Z"
   },
   {
    "symbol": "VRT",
@@ -235,7 +235,7 @@
    "changePct": 0.78,
    "marketCap": "73.858B",
    "spark": [],
-   "marketTime": "2026-12-18T21:10:00.000Z"
+   "marketTime": "2026-12-18T00:00:00.000Z"
   },
   {
    "symbol": "ANET",
@@ -246,7 +246,7 @@
    "changePct": 2.97,
    "marketCap": "285.782B",
    "spark": [],
-   "marketTime": "2026-12-18T21:10:00.000Z"
+   "marketTime": "2026-12-18T00:00:00.000Z"
   },
   {
    "symbol": "SNOW",
@@ -257,7 +257,7 @@
    "changePct": 3.45,
    "marketCap": "105.036B",
    "spark": [],
-   "marketTime": "2026-12-18T21:10:00.000Z"
+   "marketTime": "2026-12-18T00:00:00.000Z"
   },
   {
    "symbol": "TSLA",
@@ -268,7 +268,7 @@
    "changePct": 4.6,
    "marketCap": "1.555T",
    "spark": [],
-   "marketTime": "2026-12-18T21:15:00.000Z"
+   "marketTime": "2026-12-18T00:00:00.000Z"
   }
  ]
 }

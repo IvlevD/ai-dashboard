@@ -1,10 +1,16 @@
 {
- "asOf": "2026-12-18T23:43:27.000Z",
- "fetchedAt": "2026-12-19T00:30:26.868Z",
+ "asOf": "2026-12-19T01:45:19.000Z",
+ "fetchedAt": "2026-12-19T09:14:08.883Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "Hacker News",
+   "title": "Expanding our safeguards on AI research",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "date": "2026-12-19T01:45:19.000Z"
+  },
   {
    "source": "TechCrunch AI",
    "title": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
@@ -82,12 +88,6 @@
    "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
    "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
    "date": "2026-12-18T17:23:52.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Ask HN: What is the point of LICENCE in the AI age?",
-   "url": "https://news.ycombinator.com/item?id=50954030",
-   "date": "2026-12-18T16:59:32.000Z"
   },
   {
    "source": "Tom's Hardware",
