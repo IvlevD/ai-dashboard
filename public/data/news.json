@@ -1,10 +1,52 @@
 {
- "asOf": "2026-12-19T01:45:19.000Z",
- "fetchedAt": "2026-12-19T09:14:08.883Z",
+ "asOf": "2026-12-19T14:50:00.000Z",
+ "fetchedAt": "2026-12-19T15:00:20.964Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "Tom's Hardware",
+   "title": "Gaming PC stuffed inside an outdoor air conditioning unit runs 30C cooler on the RTX 3080 GPU",
+   "url": "https://www.tomshardware.com/pc-components/pc-cases/gaming-pc-stuffed-inside-an-outdoor-air-conditioning-unit-runs-30c-cooler-on-the-rtx-3080-gpu-intel-core-i9-14900k-cpu-temps-drop-to-20c",
+   "date": "2026-12-19T14:50:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Of course AI can’t make GTA VI",
+   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "date": "2026-12-19T14:00:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+   "date": "2026-12-19T13:39:22.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Our favorite Installer things of 2026",
+   "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "date": "2026-12-19T13:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Firm plans to turn 347 self-storage sites into tiny AI data centers with Microsoft partnership",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community",
+   "date": "2026-12-19T12:20:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Open-source tool brings multi-threaded PhysX effects to AMD and Intel gaming PCs",
+   "url": "https://www.tomshardware.com/video-games/pc-gaming/open-source-tool-brings-multi-threaded-physx-effects-to-amd-and-intel-gaming-pcs-boosts-metro-last-light-to-245-fps-and-beats-gpu-acceleration",
+   "date": "2026-12-19T11:55:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Free open-source tool revives Nvidia gaming laptops stuck at 210 MHz with impossible 752W power readings",
+   "url": "https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps",
+   "date": "2026-12-19T11:05:00.000Z"
+  },
   {
    "source": "Hacker News",
    "title": "Expanding our safeguards on AI research",
@@ -156,36 +198,6 @@
    "date": "2026-12-18T13:00:03.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Chinese AI hyperscalers seek to reduce memory purchases under long-term commitments",
-   "url": "https://www.tomshardware.com/pc-components/dram/chinese-ai-hyperscalers-seek-to-reduce-memory-purchases-under-long-term-commitments-3d-nand-and-dram-demand-sinks-due-to-tight-us-chip-export-restrictions",
-   "date": "2026-12-18T12:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Researchers use AI to piece together a millennia-old Babylonian text",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-use-ai-to-piece-together-a-millennia-old-babylonian-text-120-recovered-lines-suggest-the-epic-may-be-propaganda",
-   "date": "2026-12-18T12:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Mistral 5 Flash vies for the crown as top open AI model outside China with Nvidia’s help",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship",
-   "date": "2026-12-18T12:10:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Senate calls on Nvidia board members and general counsel to testify in China AI chip smuggling probe",
-   "url": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony",
-   "date": "2026-12-18T12:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Open-source AI tool compresses agent logs 1.4x tighter and 34x faster than top non-AI rival by using a small LLM",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/voyage-ais-open-source-compressor-uses-a-small-llm-to-shrink-1gb-of-ai-agent-logs-to-about-69mb-in-minutes-on-one-nvidia-h100-gzip-leaves-about-233mb-but-finishes-in-seconds",
-   "date": "2026-12-18T11:30:00.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
@@ -226,18 +238,6 @@
    "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
    "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
    "date": "2026-12-17T20:52:29.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Lutnick says smuggled Nvidia chips went from Dell and Supermicro to China",
-   "url": "https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed",
-   "date": "2026-12-17T20:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Micron announces $25 billion HBM packaging facility in New York state",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs",
-   "date": "2026-12-17T20:00:00.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -318,12 +318,6 @@
    "date": "2026-12-17T14:30:22.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-   "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-   "date": "2026-12-17T13:30:00.000Z"
-  },
-  {
    "source": "MIT Tech Review AI",
    "title": "These 10 charts show what changed in AI in 2026",
    "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
@@ -334,12 +328,6 @@
    "title": "How Higgsfield built a fast-growing business around AI video",
    "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
    "date": "2026-12-17T04:53:24.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "You can talk to Muse on Meta’s AI smart glasses now",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-   "date": "2026-12-16T18:30:00.000Z"
   },
   {
    "source": "MIT Tech Review AI",
@@ -364,6 +352,18 @@
    "title": "AI taught robots to think. Now they need to learn to move.",
    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
    "date": "2026-12-15T08:24:23.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+   "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+   "date": "2026-12-14T21:38:06.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "We might be easier to clone than we think",
+   "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+   "date": "2026-12-14T18:07:49.000Z"
   }
  ]
 }
