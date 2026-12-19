@@ -1,0 +1,10 @@
+{
+ "asOf": "2026-11-10", "status": "snapshot",
+ "reported": [
+  {"site":"Colossus 2","chips":"≈770,000 Blackwell GPUs in place (Musk, Oct 31 2026); target ≈1.2M by end-2026","sourceUrl":"https://spcxfg.com/compute-superclusters"},
+  {"site":"OpenAI Stargate Abilene","chips":"Oracle confirmed 618 MW by Aug 31 2026","sourceUrl":"https://spcxfg.com/compute-superclusters"}
+ ],
+ "planned2030": {"sourceUrl":"https://www.kiplinger.com/business/mapping-the-mega-data-centers-powering-the-ai-revolution","source":"Epoch AI projections via Kiplinger","items":[
+  {"name":"OpenAI Stargate New Mexico","h100e":5100000},{"name":"OpenAI Stargate Shackelford","h100e":4600000},
+  {"name":"Microsoft Fairwater Wisconsin","h100e":4500000},{"name":"Meta Hyperion","h100e":4100000},{"name":"QTS Cedar Rapids","h100e":3700000}]}
+}

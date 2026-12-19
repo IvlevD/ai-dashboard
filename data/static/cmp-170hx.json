@@ -1,0 +1,65 @@
+{
+ "asOf": "2026-11-12",
+ "status": "snapshot",
+ "source": "cmp.wiki, Tom's Hardware, cmpunlocker (researched snapshot)",
+ "sourceUrl": "https://cmp.wiki/wiki/Unlocks",
+ "claim": "8 GB → 64 GB after an unlock",
+ "verdict": "True for the 8 GB SKU (PCI 10de:20c2) only. The 10 GB SKU (10de:2082) unlocks to 40 GB (48 GB on some cards). This is a patch to NVIDIA's open-source Linux kernel driver (cmpunlocker), not a VBIOS flash, so it is reversible. It needs nvidia-open 610+ and Secure Boot off. Windows support is disputed.",
+ "facts": [
+  "GA100 die (the A100 chip), HBM2e, passive cooling, no display outputs.",
+  "8 GB SKU after the unlock: 64 GB and 74 SMs exposed, plus ECC and a 64 GB BAR1 (cmpunlocker 0.5, Oct 4 2026).",
+  "About 80 GB is physically present but fuse-locked; 96 GB is not supported.",
+  "PCIe stays at Gen1 x4 stock, or Gen2 after the unlock. x16 needs a capacitor mod, so loading models and multi-GPU traffic are slow.",
+  "Memory bandwidth, stock spec: 1,493 GB/s (8 GB SKU)."
+ ],
+ "prices": [
+  {
+   "date": "2026-07",
+   "usd": "100–300",
+   "what": "pre-unlock mining-card price",
+   "src": "https://cmp.wiki/news/prices-july-to-november-2026/"
+  },
+  {
+   "date": "2026-10-17",
+   "usd": "2,500–3,000",
+   "what": "8 GB sold on eBay (listings 3,000–4,000)",
+   "src": "https://cmp.wiki/news/prices-july-to-november-2026/"
+  },
+  {
+   "date": "2026-10-28",
+   "usd": "2,800–3,000",
+   "what": "reported going rate",
+   "src": "https://cmp.wiki/news/prices-july-to-november-2026/"
+  },
+  {
+   "date": "2026-11-02",
+   "usd": "3,350",
+   "what": "supplier offer, 8 GB",
+   "src": "https://cmp.wiki/news/prices-july-to-november-2026/"
+  },
+  {
+   "date": "2026-11",
+   "usd": "3,500–3,999.98",
+   "what": "eBay Buy It Now listings",
+   "src": "https://www.ebay.com/itm/398320662536"
+  }
+ ],
+ "links": [
+  {
+   "label": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-crypto-mining-gpus-hacked-to-restore-locked-away-vram-in-order-to-feed-ai-boom-software-mod-unlocks-64gb-of-vram-on-usd250-cmp-170hx"
+  },
+  {
+   "label": "cmpunlocker",
+   "url": "https://github.com/amoghmunikote/cmpunlocker"
+  },
+  {
+   "label": "cmp.wiki unlocks",
+   "url": "https://cmp.wiki/wiki/Unlocks"
+  },
+  {
+   "label": "cmp.wiki prices",
+   "url": "https://cmp.wiki/prices/"
+  }
+ ]
+}
