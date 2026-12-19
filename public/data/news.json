@@ -1,15 +1,69 @@
 {
- "asOf": "2026-12-19T14:50:00.000Z",
- "fetchedAt": "2026-12-19T15:00:20.964Z",
+ "asOf": "2026-12-19T17:58:06.000Z",
+ "fetchedAt": "2026-12-19T19:07:18.134Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
+   "source": "Hacker News",
+   "title": "Brilliant Computer Chip Diné Weaving",
+   "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+   "date": "2026-12-19T17:58:06.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+   "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+   "date": "2026-12-19T17:41:33.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Google releases an open-source tool that reduces coding agent token usage",
+   "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+   "date": "2026-12-19T16:58:16.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Memory shortage pushes brand-new gaming PCs to ship with used RAM",
+   "url": "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112",
+   "date": "2026-12-19T16:20:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Mitnc – MIT for everyone except Anthropic license",
+   "url": "https://github.com/the-shop/mitnc",
+   "date": "2026-12-19T16:14:51.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
+   "date": "2026-12-19T15:50:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Tesla’s R&D Terafab chip fab cost jumps 167% to $8 billion in under eight months",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex",
+   "date": "2026-12-19T15:20:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "The year AI got better, and the backlash got worse",
+   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "date": "2026-12-19T15:00:00.000Z"
+  },
+  {
    "source": "Tom's Hardware",
    "title": "Gaming PC stuffed inside an outdoor air conditioning unit runs 30C cooler on the RTX 3080 GPU",
    "url": "https://www.tomshardware.com/pc-components/pc-cases/gaming-pc-stuffed-inside-an-outdoor-air-conditioning-unit-runs-30c-cooler-on-the-rtx-3080-gpu-intel-core-i9-14900k-cpu-temps-drop-to-20c",
    "date": "2026-12-19T14:50:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "url": "https://twitter.com/mark_k/status/2134189805395120497",
+   "date": "2026-12-19T14:06:24.000Z"
   },
   {
    "source": "The Verge AI",
@@ -48,22 +102,10 @@
    "date": "2026-12-19T11:05:00.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Expanding our safeguards on AI research",
-   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "date": "2026-12-19T01:45:19.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
    "date": "2026-12-18T23:43:27.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Three bugs in Anthropic's verified Rattle parser",
-   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-   "date": "2026-12-18T23:17:24.000Z"
   },
   {
    "source": "The Verge AI",
@@ -120,12 +162,6 @@
    "date": "2026-12-18T20:02:02.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-   "url": "https://github.com/V3sr/chonk.cpp",
-   "date": "2026-12-18T19:57:18.000Z"
-  },
-  {
    "source": "Ars Technica",
    "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
    "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
@@ -150,46 +186,10 @@
    "date": "2026-12-18T16:20:00.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Anthropic's Rattle Language",
-   "url": "https://github.com/anthropics/rattle",
-   "date": "2026-12-18T16:15:01.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "GPT‑Live‑1.2 with full-duplex video",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-   "date": "2026-12-18T16:04:39.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "OpenAI adds live video chat to ChatGPT",
    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
    "date": "2026-12-18T16:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Texas researchers show closed-loop AI data center cooling reduces water consumption to nearly zero with digital 3D model",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/texas-researchers-show-closed-loop-ai-data-center-cooling-reduces-water-consumption-to-nearly-zero-with-digital-3d-model-off-site-usage-still-offsets-much-of-the-benefit-of-the-cooling-system",
-   "date": "2026-12-18T16:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Strix Halo and Gorgon Halo are still scoring new design wins, but extra RAM can’t fix AMD’s compute gap",
-   "url": "https://www.tomshardware.com/desktops/mini-pcs/strix-halo-and-gorgon-halo-are-still-scoring-new-design-wins-but-extra-ram-cant-fix-amds-compute-gap-nvidias-gb10-and-apple-silicon-squeeze-amds-uma-socs-on-performance-despite-early-start",
-   "date": "2026-12-18T15:15:59.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Nvidia will charge $5 per GPU-hour to rent AI servers to its customers instead of selling them to curb smuggling to China",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership",
-   "date": "2026-12-18T13:52:28.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000",
-   "date": "2026-12-18T13:20:37.000Z"
   },
   {
    "source": "The Verge AI",
@@ -306,12 +306,6 @@
    "date": "2026-12-17T15:21:16.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-   "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-   "date": "2026-12-17T15:00:00.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Lutnick testifies on Megaspeed delay as senators ask, &#8216;Who knew what and when?&#8217;",
    "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
@@ -364,6 +358,12 @@
    "title": "We might be easier to clone than we think",
    "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
    "date": "2026-12-14T18:07:49.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+   "date": "2026-12-14T10:00:00.000Z"
   }
  ]
 }
