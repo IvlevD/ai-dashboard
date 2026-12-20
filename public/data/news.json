@@ -1,10 +1,82 @@
 {
- "asOf": "2026-12-20T11:59:15.000Z",
- "fetchedAt": "2026-12-20T12:18:13.759Z",
+ "asOf": "2026-12-20T17:26:34.000Z",
+ "fetchedAt": "2026-12-20T19:20:16.594Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "TechCrunch AI",
+   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+   "date": "2026-12-20T17:26:34.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List",
+   "url": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling",
+   "date": "2026-12-20T16:31:45.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Get 70% off Meshy 7.5 — create detailed 3D game models that go easy on your GPU",
+   "url": "https://www.tomshardware.com/software/get-70-percent-off-meshy-7-5-create-detailed-3d-game-models-that-go-easy-on-your-gpu",
+   "date": "2026-12-20T16:15:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "a16z&#8217;s Martin Casado has been so successful in AI, he&#8217;s building his own Westworld",
+   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "date": "2026-12-20T16:10:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "EFF blocks Google Search AI overviews with an open-source, human-made browser extension",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/eff-blocks-google-search-ai-overviews-with-an-open-source-human-made-browser-extension-just-the-links-runs-in-all-major-browsers-and-doesnt-ruin-the-search-results",
+   "date": "2026-12-20T15:45:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Intel-backed open-source AV2 encoder is now available for testing",
+   "url": "https://www.tomshardware.com/service-providers/streaming/intel-backed-open-source-av2-encoder-is-now-available-for-testing-aomedia-claims-av2-is-typically-30-percent-more-efficient-than-av1",
+   "date": "2026-12-20T15:28:38.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Researchers develop an energy-efficient LLM that cuts energy use 96% and uses only2.5 watts to produce 100 words per second",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus",
+   "date": "2026-12-20T15:10:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Dev makes a better Bambu Lab print watcher that doesn’t use AI to stop failed prints",
+   "url": "https://www.tomshardware.com/3d-printing/dev-makes-a-better-bambu-lab-print-watcher-that-doesnt-use-ai-to-stop-failed-prints-3d-print-monitor-uses-simulated-g-code-and-computer-vision-to-match-real-world-geometry",
+   "date": "2026-12-20T14:50:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Ask HN: Future of AI?",
+   "url": "https://news.ycombinator.com/item?id=50977135",
+   "date": "2026-12-20T14:12:38.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "AMD runs DeepSeek’s 763-billion-parameter AI model on a single 192GB Ryzen chip",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter",
+   "date": "2026-12-20T12:50:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Block Anthropic traffic from your websites",
+   "url": "https://github.com/LEXUGE/robotic",
+   "date": "2026-12-20T12:37:23.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Flipper Zero used as a live GPU monitor to monitor stats",
+   "url": "https://www.tomshardware.com/pc-components/gpus/flipper-zero-used-as-a-live-gpu-monitor-for-linux-users-the-handy-gadgets-display-can-toggle-between-stats-and-charts-for-up-to-four-gpus",
+   "date": "2026-12-20T12:25:00.000Z"
+  },
   {
    "source": "The Verge AI",
    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
@@ -13,39 +85,9 @@
   },
   {
    "source": "Tom's Hardware",
-   "title": "Grist report warns 130 AI data center gas plants in US could rival Canada's entire 2024 emissions",
+   "title": "Report warns 130 AI data center gas plants in US could rival Canada's entire 2024 emissions",
    "url": "https://www.tomshardware.com/tech-industry/data-centers/grist-report-warns-130-ai-data-center-gas-plants-in-us-could-rival-canadas-entire-2024-emissions-56-added-in-eight-months-highlighting-calls-for-geothermal-and-small-modular-reactors",
    "date": "2026-12-20T11:50:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Can Archives Remain Open in the Age of AI?",
-   "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
-   "date": "2026-12-20T07:51:46.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "AMD's Venice SoC: Navigating the Data Canals",
-   "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-   "date": "2026-12-20T03:36:13.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-   "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-   "date": "2026-12-20T02:44:21.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-   "url": "https://github.com/gianklug/esp-dect",
-   "date": "2026-12-20T02:43:03.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Don't pay Claude API rates",
-   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-   "date": "2026-12-19T22:47:07.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -60,22 +102,10 @@
    "date": "2026-12-19T20:05:57.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Brilliant computer chip Diné weaving",
-   "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-   "date": "2026-12-19T17:58:06.000Z"
-  },
-  {
    "source": "Tom's Hardware",
    "title": "Memory shortage pushes brand-new gaming PCs to ship with used RAM",
    "url": "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112",
    "date": "2026-12-19T16:20:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-   "url": "https://github.com/the-shop/mitnc",
-   "date": "2026-12-19T16:14:51.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -96,18 +126,6 @@
    "date": "2026-12-19T15:00:00.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Gaming PC stuffed inside an outdoor air conditioning unit runs 30C cooler on the RTX 3080 GPU",
-   "url": "https://www.tomshardware.com/pc-components/pc-cases/gaming-pc-stuffed-inside-an-outdoor-air-conditioning-unit-runs-30c-cooler-on-the-rtx-3080-gpu-intel-core-i9-14900k-cpu-temps-drop-to-20c",
-   "date": "2026-12-19T14:50:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-   "url": "https://twitter.com/mark_k/status/2134189805395120497",
-   "date": "2026-12-19T14:06:24.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "Of course AI can’t make GTA VI",
    "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
@@ -118,24 +136,6 @@
    "title": "Our favorite Installer things of 2026",
    "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
    "date": "2026-12-19T13:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Firm plans to turn 347 self-storage sites into tiny AI data centers with Microsoft partnership",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community",
-   "date": "2026-12-19T12:20:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Open-source tool brings multi-threaded PhysX effects to AMD and Intel gaming PCs",
-   "url": "https://www.tomshardware.com/video-games/pc-gaming/open-source-tool-brings-multi-threaded-physx-effects-to-amd-and-intel-gaming-pcs-boosts-metro-last-light-to-245-fps-and-beats-gpu-acceleration",
-   "date": "2026-12-19T11:55:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Free open-source tool revives Nvidia gaming laptops stuck at 210 MHz with impossible 752W power readings",
-   "url": "https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps",
-   "date": "2026-12-19T11:05:00.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -168,34 +168,10 @@
    "date": "2026-12-18T22:19:44.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "15-year-old AMD GPUs get a Vulkan update thanks to a lone Valve developer",
-   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/15-year-old-amd-gpus-get-a-vulkan-update-thanks-to-a-lone-valve-developer-select-radeon-hd-7000-and-rx-200-gpus-make-better-use-of-limited-vram-and-get-a-cache-sync-bug-fix",
-   "date": "2026-12-18T21:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Micron hits an eye-watering 86.7% gross margin after a 621% jump driven by increased memory pricing",
-   "url": "https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028",
-   "date": "2026-12-18T21:00:00.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
    "date": "2026-12-18T20:48:26.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Nintendo patent filing details AI trick for shrinking game files without losing quality",
-   "url": "https://www.tomshardware.com/video-games/nintendo/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality-tech-aims-to-skirt-cartridge-storage-and-cut-loading-times",
-   "date": "2026-12-18T20:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Nvidia's board tells Congress it spoke with Trump admin a day after Jensen Huang resigned",
-   "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement",
-   "date": "2026-12-18T20:02:02.000Z"
   },
   {
    "source": "Ars Technica",
@@ -208,6 +184,12 @@
    "title": "OpenAI adds live video chat to ChatGPT",
    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
    "date": "2026-12-18T16:00:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Mistral 5 Architecture Notes",
+   "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+   "date": "2026-12-18T14:51:24.000Z"
   },
   {
    "source": "The Verge AI",
@@ -306,18 +288,6 @@
    "date": "2026-12-17T17:42:57.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-   "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-   "date": "2026-12-17T17:00:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Frontier labs aren&#8217;t opening up AI chatbots for user safety testing",
-   "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-   "date": "2026-12-17T15:21:16.000Z"
-  },
-  {
    "source": "MIT Tech Review AI",
    "title": "These 10 charts show what changed in AI in 2026",
    "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
@@ -364,6 +334,36 @@
    "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
    "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
    "date": "2026-12-14T10:00:00.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "VMware now requires “entitlement-verified logins” to access support articles",
+   "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+   "date": "2026-12-11T21:21:37.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Why dim software factories are the way forward",
+   "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+   "date": "2026-12-11T18:23:07.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+   "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+   "date": "2026-12-10T21:02:53.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+   "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+   "date": "2026-12-09T19:24:38.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+   "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+   "date": "2026-12-09T14:54:05.000Z"
   }
  ]
 }
