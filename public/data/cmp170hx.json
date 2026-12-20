@@ -1,15 +1,15 @@
 {
  "asOf": "2026-12-15",
- "fetchedAt": "2026-12-19T23:52:31.122Z",
+ "fetchedAt": "2026-12-20T05:01:52.548Z",
  "status": "live",
  "source": "cmp.wiki price log — member-reported USD paid/sold prices (all variants)",
  "sourceUrl": "https://cmp.wiki/prices/",
  "note": "Community reports, not an eBay sold median: thin, noisy, mixes 8 GB and 10 GB cards.",
  "items": {
-  "median30d": 3075,
-  "p25": 2650,
-  "p75": 4400,
-  "n30d": 22,
+  "median30d": 3100,
+  "p25": 2660,
+  "p75": 4750,
+  "n30d": 21,
   "nTotal": 263,
   "weekly": [
    [

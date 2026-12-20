@@ -1,13 +1,31 @@
 {
- "asOf": "2026-12-19T22:47:07.000Z",
- "fetchedAt": "2026-12-19T23:52:32.573Z",
+ "asOf": "2026-12-20T03:36:13.000Z",
+ "fetchedAt": "2026-12-20T05:01:52.393Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
    "source": "Hacker News",
-   "title": "Don't Pay Claude API Rates",
+   "title": "AMD's Venice SoC: Navigating the Data Canals",
+   "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+   "date": "2026-12-20T03:36:13.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+   "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+   "date": "2026-12-20T02:44:21.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+   "url": "https://github.com/gianklug/esp-dect",
+   "date": "2026-12-20T02:43:03.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Don't pay Claude API rates",
    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
    "date": "2026-12-19T22:47:07.000Z"
   },
@@ -34,12 +52,6 @@
    "title": "Brilliant computer chip Diné weaving",
    "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
    "date": "2026-12-19T17:58:06.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-   "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-   "date": "2026-12-19T17:41:33.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -352,18 +364,6 @@
    "title": "We might be easier to clone than we think",
    "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
    "date": "2026-12-14T18:07:49.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-   "date": "2026-12-14T10:00:00.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "VMware now requires “entitlement-verified logins” to access support articles",
-   "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
-   "date": "2026-12-11T21:21:37.000Z"
   }
  ]
 }

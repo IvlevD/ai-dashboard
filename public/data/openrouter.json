@@ -1,81 +1,77 @@
 {
- "asOf": "2026-12-19T23:52:29.844Z",
- "fetchedAt": "2026-12-19T23:52:29.844Z",
+ "asOf": "2026-12-20T05:01:50.741Z",
+ "fetchedAt": "2026-12-20T05:01:50.741Z",
  "status": "live",
  "source": "OpenRouter rankings — top models by tokens (week view)",
  "sourceUrl": "https://openrouter.ai/rankings",
  "items": [
   {
    "slug": "deepseek/deepseek-v4.1-flash",
-   "tokens": 163378736258519
+   "tokens": 168022364657894
   },
   {
    "slug": "meta/muse-ember-1.1",
-   "tokens": 16537170621270
+   "tokens": 15841800162038
   },
   {
    "slug": "z-ai/glm-5.3-flash",
-   "tokens": 10597481676777
+   "tokens": 9991977958550
   },
   {
    "slug": "anthropic/claude-opus-5.5",
-   "tokens": 9386436322586
+   "tokens": 9136111484649
   },
   {
    "slug": "openai/gpt-6-luna",
-   "tokens": 8678808308804
+   "tokens": 8611993577516
   },
   {
    "slug": "tencent/hy4-flash",
-   "tokens": 6356810063605
+   "tokens": 6370369529201
   },
   {
    "slug": "moonshotai/kimi-k3.1-pro",
-   "tokens": 5503289977451
+   "tokens": 4613690166447
   },
   {
    "slug": "typesafe/jev-1.13",
-   "tokens": 4316378470597
+   "tokens": 4261296863232
   },
   {
    "slug": "z-ai/glm-5.4",
-   "tokens": 3604008542731
+   "tokens": 3708721710832
   },
   {
    "slug": "minimax/minimax-m3.1-flash",
-   "tokens": 3493818476610
+   "tokens": 3366531618499
   },
   {
    "slug": "nvidia/nemotron-3-ultra-550b-a55b",
-   "tokens": 3443007125579
+   "tokens": 3348489860015
   },
   {
    "slug": "anthropic/claude-sonnet-5.5",
-   "tokens": 3350295761840
-  },
-  {
-   "slug": "anthropic/claude-haiku-5.5",
-   "tokens": 3280907505858
-  },
-  {
-   "slug": "google/gemini-4-neon",
-   "tokens": 3160795667672
+   "tokens": 3337216073218
   },
   {
    "slug": "typesafe/jev-1.14",
-   "tokens": 3075640937243
+   "tokens": 3332443398935
+  },
+  {
+   "slug": "anthropic/claude-haiku-5.5",
+   "tokens": 3327807670190
+  },
+  {
+   "slug": "google/gemini-4-neon",
+   "tokens": 3296045741033
   },
   {
    "slug": "nvidia/nemotron-3.5-super-vl",
-   "tokens": 2904117535891
+   "tokens": 3264408763686
   },
   {
    "slug": "openai/gpt-6.2-sol",
-   "tokens": 2605222965021
-  },
-  {
-   "slug": "z-ai/glm-5.3",
-   "tokens": 2433078517054
+   "tokens": 2629074482275
   }
  ]
 }
