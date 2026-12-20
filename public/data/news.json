@@ -1,10 +1,28 @@
 {
- "asOf": "2026-12-20T03:36:13.000Z",
- "fetchedAt": "2026-12-20T05:01:52.393Z",
+ "asOf": "2026-12-20T11:59:15.000Z",
+ "fetchedAt": "2026-12-20T12:18:13.759Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "The Verge AI",
+   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "date": "2026-12-20T11:59:15.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Grist report warns 130 AI data center gas plants in US could rival Canada's entire 2024 emissions",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/grist-report-warns-130-ai-data-center-gas-plants-in-us-could-rival-canadas-entire-2024-emissions-56-added-in-eight-months-highlighting-calls-for-geothermal-and-small-modular-reactors",
+   "date": "2026-12-20T11:50:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Can Archives Remain Open in the Age of AI?",
+   "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+   "date": "2026-12-20T07:51:46.000Z"
+  },
   {
    "source": "Hacker News",
    "title": "AMD's Venice SoC: Navigating the Data Canals",
@@ -28,12 +46,6 @@
    "title": "Don't pay Claude API rates",
    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
    "date": "2026-12-19T22:47:07.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "SSHush – a policy-aware SSH agent",
-   "url": "https://sshu.sh/",
-   "date": "2026-12-19T22:27:57.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -192,18 +204,6 @@
    "date": "2026-12-18T17:23:52.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "AMD’s 22-core ‘Medusa Point’ APU surfaces with Radeon 960M graphics",
-   "url": "https://www.tomshardware.com/pc-components/cpus/amds-22-core-medusa-point-apu-surfaces-with-radeon-960m-graphics-zen-6-engineering-sample-beats-last-gen-ryzen-ai-400-by-30-percent-in-published-multi-core-geekbench-result",
-   "date": "2026-12-18T16:45:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Nvidia's RTX 3070 Ti is officially back from the dead in a limited run",
-   "url": "https://www.tomshardware.com/pc-components/gpus/nvidias-rtx-3070-ti-is-officially-back-from-the-dead-in-a-limited-run-and-it-costs-more-than-the-rtx-5060",
-   "date": "2026-12-18T16:20:00.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "OpenAI adds live video chat to ChatGPT",
    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
@@ -282,12 +282,6 @@
    "date": "2026-12-17T18:29:37.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "You can use Claude to dictate text in other apps and websites now",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-   "date": "2026-12-17T18:12:25.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Lovable now lets you vibe-code native iOS and Android apps",
    "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
@@ -364,6 +358,12 @@
    "title": "We might be easier to clone than we think",
    "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
    "date": "2026-12-14T18:07:49.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+   "date": "2026-12-14T10:00:00.000Z"
   }
  ]
 }
