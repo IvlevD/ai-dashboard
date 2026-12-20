@@ -1,13 +1,37 @@
 {
- "asOf": "2026-12-19T17:58:06.000Z",
- "fetchedAt": "2026-12-19T19:07:18.134Z",
+ "asOf": "2026-12-19T22:47:07.000Z",
+ "fetchedAt": "2026-12-19T23:52:32.573Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
    "source": "Hacker News",
-   "title": "Brilliant Computer Chip Diné Weaving",
+   "title": "Don't Pay Claude API Rates",
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "date": "2026-12-19T22:47:07.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "SSHush – a policy-aware SSH agent",
+   "url": "https://sshu.sh/",
+   "date": "2026-12-19T22:27:57.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "date": "2026-12-19T20:43:28.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "date": "2026-12-19T20:05:57.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Brilliant computer chip Diné weaving",
    "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
    "date": "2026-12-19T17:58:06.000Z"
   },
@@ -18,12 +42,6 @@
    "date": "2026-12-19T17:41:33.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Google releases an open-source tool that reduces coding agent token usage",
-   "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-   "date": "2026-12-19T16:58:16.000Z"
-  },
-  {
    "source": "Tom's Hardware",
    "title": "Memory shortage pushes brand-new gaming PCs to ship with used RAM",
    "url": "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112",
@@ -31,7 +49,7 @@
   },
   {
    "source": "Hacker News",
-   "title": "Mitnc – MIT for everyone except Anthropic license",
+   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
    "url": "https://github.com/the-shop/mitnc",
    "date": "2026-12-19T16:14:51.000Z"
   },
@@ -70,12 +88,6 @@
    "title": "Of course AI can’t make GTA VI",
    "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
    "date": "2026-12-19T14:00:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-   "date": "2026-12-19T13:39:22.000Z"
   },
   {
    "source": "The Verge AI",
@@ -172,12 +184,6 @@
    "title": "AMD’s 22-core ‘Medusa Point’ APU surfaces with Radeon 960M graphics",
    "url": "https://www.tomshardware.com/pc-components/cpus/amds-22-core-medusa-point-apu-surfaces-with-radeon-960m-graphics-zen-6-engineering-sample-beats-last-gen-ryzen-ai-400-by-30-percent-in-published-multi-core-geekbench-result",
    "date": "2026-12-18T16:45:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Gemini Helium",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-   "date": "2026-12-18T16:33:12.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -306,22 +312,10 @@
    "date": "2026-12-17T15:21:16.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "Lutnick testifies on Megaspeed delay as senators ask, &#8216;Who knew what and when?&#8217;",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-   "date": "2026-12-17T14:30:22.000Z"
-  },
-  {
    "source": "MIT Tech Review AI",
    "title": "These 10 charts show what changed in AI in 2026",
    "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
    "date": "2026-12-17T09:40:09.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "How Higgsfield built a fast-growing business around AI video",
-   "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-   "date": "2026-12-17T04:53:24.000Z"
   },
   {
    "source": "MIT Tech Review AI",
@@ -364,6 +358,12 @@
    "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
    "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
    "date": "2026-12-14T10:00:00.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "VMware now requires “entitlement-verified logins” to access support articles",
+   "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+   "date": "2026-12-11T21:21:37.000Z"
   }
  ]
 }
