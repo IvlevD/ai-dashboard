@@ -1,10 +1,34 @@
 {
- "asOf": "2026-12-20T17:26:34.000Z",
- "fetchedAt": "2026-12-20T19:20:16.594Z",
+ "asOf": "2026-12-20T23:00:07.000Z",
+ "fetchedAt": "2026-12-21T00:23:56.879Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "Hacker News",
+   "title": "Unexpected goal drift during use of an internal model",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "date": "2026-12-20T23:00:07.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "&#8216;Dune&#8217; director says &#8216;there’s no AI in the film’",
+   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+   "date": "2026-12-20T21:48:42.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "US Senate passes new chip export controls",
+   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "date": "2026-12-20T21:05:06.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "I got a live feed of everyone's Gemini chat titles",
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "date": "2026-12-20T19:52:05.000Z"
+  },
   {
    "source": "TechCrunch AI",
    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
@@ -52,12 +76,6 @@
    "title": "Dev makes a better Bambu Lab print watcher that doesn’t use AI to stop failed prints",
    "url": "https://www.tomshardware.com/3d-printing/dev-makes-a-better-bambu-lab-print-watcher-that-doesnt-use-ai-to-stop-failed-prints-3d-print-monitor-uses-simulated-g-code-and-computer-vision-to-match-real-world-geometry",
    "date": "2026-12-20T14:50:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Ask HN: Future of AI?",
-   "url": "https://news.ycombinator.com/item?id=50977135",
-   "date": "2026-12-20T14:12:38.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -112,12 +130,6 @@
    "title": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
    "date": "2026-12-19T15:50:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Tesla’s R&D Terafab chip fab cost jumps 167% to $8 billion in under eight months",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex",
-   "date": "2026-12-19T15:20:00.000Z"
   },
   {
    "source": "The Verge AI",
@@ -274,18 +286,6 @@
    "title": "Meta&#8217;s Muse wants to be the voice of your app",
    "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
    "date": "2026-12-17T18:00:31.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Claude will now let you trigger tasks and write emails by voice",
-   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-   "date": "2026-12-17T18:00:08.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Nvidia&#8217;s board told to testify publicly about chip smuggling next year",
-   "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-   "date": "2026-12-17T17:42:57.000Z"
   },
   {
    "source": "MIT Tech Review AI",
