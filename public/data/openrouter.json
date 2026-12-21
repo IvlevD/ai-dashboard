@@ -1,77 +1,77 @@
 {
- "asOf": "2026-12-21T00:23:53.637Z",
- "fetchedAt": "2026-12-21T00:23:53.637Z",
+ "asOf": "2026-12-21T10:36:03.060Z",
+ "fetchedAt": "2026-12-21T10:36:03.060Z",
  "status": "live",
  "source": "OpenRouter rankings — top models by tokens (week view)",
  "sourceUrl": "https://openrouter.ai/rankings",
  "items": [
   {
    "slug": "deepseek/deepseek-v4.1-flash",
-   "tokens": 168022365011942
+   "tokens": 172399258213322
   },
   {
    "slug": "meta/muse-ember-1.1",
-   "tokens": 15841800162038
+   "tokens": 13240575839603
   },
   {
    "slug": "z-ai/glm-5.3-flash",
-   "tokens": 9991977958550
+   "tokens": 9172379576559
   },
   {
    "slug": "anthropic/claude-opus-5.5",
-   "tokens": 9136111484649
+   "tokens": 8905872273515
   },
   {
    "slug": "openai/gpt-6-luna",
-   "tokens": 8611993577516
+   "tokens": 8418045643378
   },
   {
    "slug": "tencent/hy4-flash",
-   "tokens": 6370369529201
+   "tokens": 6344803134725
   },
   {
    "slug": "moonshotai/kimi-k3.1-pro",
-   "tokens": 4613690166447
+   "tokens": 4820277972883
   },
   {
    "slug": "typesafe/jev-1.13",
-   "tokens": 4261296863232
+   "tokens": 4247423007314
   },
   {
    "slug": "z-ai/glm-5.4",
-   "tokens": 3708721710832
-  },
-  {
-   "slug": "minimax/minimax-m3.1-flash",
-   "tokens": 3366531618499
-  },
-  {
-   "slug": "nvidia/nemotron-3-ultra-550b-a55b",
-   "tokens": 3348489860015
-  },
-  {
-   "slug": "anthropic/claude-sonnet-5.5",
-   "tokens": 3337216073218
-  },
-  {
-   "slug": "typesafe/jev-1.14",
-   "tokens": 3332443398935
-  },
-  {
-   "slug": "anthropic/claude-haiku-5.5",
-   "tokens": 3327807670190
-  },
-  {
-   "slug": "google/gemini-4-neon",
-   "tokens": 3296045741033
+   "tokens": 3697964355265
   },
   {
    "slug": "nvidia/nemotron-3.5-super-vl",
-   "tokens": 3264408763686
+   "tokens": 3668698912277
+  },
+  {
+   "slug": "typesafe/jev-1.14",
+   "tokens": 3609041269969
+  },
+  {
+   "slug": "google/gemini-4-neon",
+   "tokens": 3338644478355
+  },
+  {
+   "slug": "anthropic/claude-sonnet-5.5",
+   "tokens": 3309377045748
+  },
+  {
+   "slug": "anthropic/claude-haiku-5.5",
+   "tokens": 3284727065726
+  },
+  {
+   "slug": "minimax/minimax-m3.1-flash",
+   "tokens": 3206010312001
+  },
+  {
+   "slug": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tokens": 2909086058106
   },
   {
    "slug": "openai/gpt-6.2-sol",
-   "tokens": 2629074482275
+   "tokens": 2656971466376
   }
  ]
 }

@@ -1,10 +1,52 @@
 {
- "asOf": "2026-12-20T23:00:07.000Z",
- "fetchedAt": "2026-12-21T00:23:56.879Z",
+ "asOf": "2026-12-21T10:25:00.000Z",
+ "fetchedAt": "2026-12-21T10:36:03.946Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "Tom's Hardware",
+   "title": "Modder gets Windows XP and Longhorn running on an emulated 40 MHz Intel 386",
+   "url": "https://www.tomshardware.com/software/windows/modder-gets-windows-xp-and-longhorn-running-on-an-emulated-40-mhz-intel-386-install-took-12-hours-and-the-os-still-detects-the-1985-cpu",
+   "date": "2026-12-21T10:25:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+   "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+   "date": "2026-12-21T09:32:34.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+   "date": "2026-12-21T02:03:04.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+   "url": "https://words.filippo.io/yubikey-agent-pqc/",
+   "date": "2026-12-21T01:59:29.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+   "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "date": "2026-12-21T01:58:31.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "date": "2026-12-21T01:00:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Goodbye, Anthropic",
+   "url": "https://verne.sh/goodbye-anthropic/",
+   "date": "2026-12-20T23:50:36.000Z"
+  },
   {
    "source": "Hacker News",
    "title": "Unexpected goal drift during use of an internal model",
@@ -124,12 +166,6 @@
    "title": "Memory shortage pushes brand-new gaming PCs to ship with used RAM",
    "url": "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112",
    "date": "2026-12-19T16:20:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
-   "date": "2026-12-19T15:50:00.000Z"
   },
   {
    "source": "The Verge AI",
@@ -264,12 +300,6 @@
    "date": "2026-12-17T19:30:32.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-   "date": "2026-12-17T18:53:08.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
@@ -280,12 +310,6 @@
    "title": "Lovable now lets you vibe-code native iOS and Android apps",
    "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
    "date": "2026-12-17T18:09:35.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Meta&#8217;s Muse wants to be the voice of your app",
-   "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-   "date": "2026-12-17T18:00:31.000Z"
   },
   {
    "source": "MIT Tech Review AI",
@@ -340,30 +364,6 @@
    "title": "VMware now requires “entitlement-verified logins” to access support articles",
    "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
    "date": "2026-12-11T21:21:37.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Why dim software factories are the way forward",
-   "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-   "date": "2026-12-11T18:23:07.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-   "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-   "date": "2026-12-10T21:02:53.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
-   "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-   "date": "2026-12-09T19:24:38.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-   "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-   "date": "2026-12-09T14:54:05.000Z"
   }
  ]
 }
