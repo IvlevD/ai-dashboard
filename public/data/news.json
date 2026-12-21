@@ -1,21 +1,201 @@
 {
- "asOf": "2026-12-21T10:25:00.000Z",
- "fetchedAt": "2026-12-21T10:36:03.946Z",
+ "asOf": "2026-12-21T20:14:47.000Z",
+ "fetchedAt": "2026-12-21T21:04:13.927Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
+   "source": "TechCrunch AI",
+   "title": "Google blames &#8216;editorial lapse&#8217; for deleted blog post on AI search and traffic declines",
+   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+   "date": "2026-12-21T20:14:47.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "OpenAI Voyager debuts for AI-assisted chip design and the 'next generation of game development'",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model",
+   "date": "2026-12-21T20:00:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "date": "2026-12-21T19:30:00.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Why biologists sense an AI reckoning ahead",
+   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+   "date": "2026-12-21T19:26:41.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+   "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+   "date": "2026-12-21T19:20:53.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+   "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+   "date": "2026-12-21T19:10:16.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Anthropic debuts new models with controversial restrictions on AI research",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "date": "2026-12-21T19:00:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Another AI employee leaves Google over frontier pacing concerns",
+   "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+   "date": "2026-12-21T18:13:37.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "date": "2026-12-21T18:05:35.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Proton takes on Google Translate with a privacy-focused translation service",
+   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+   "date": "2026-12-21T17:42:29.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "OpenAI's 'dynamic weird machine programming' shows how GPT-6 Cyber can rework and adjust memory corruption exploit code on the fly",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/openais-dynamic-weird-machine-programming-shows-how-gpt-6-cyber-can-rework-and-adjust-memory-corruption-exploit-code-on-the-fly-shaves-time-to-rce-down-even-further",
+   "date": "2026-12-21T17:02:09.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Earendil releases Pi Roam, an open source agentic operating system",
+   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "date": "2026-12-21T17:00:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+   "date": "2026-12-21T16:42:11.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Renegade modder unlocks an NVIDIA A30X to double the GPU core count using a $5 Raspberry Pi",
+   "url": "https://www.tomshardware.com/pc-components/gpus/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-core-count-using-a-usd5-raspberry-pi-hacked-ga100-jumps-from-56-to-112-sms-out-speccing-a-stock-a100",
+   "date": "2026-12-21T16:30:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "date": "2026-12-21T15:50:02.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Open-source AI engine squeezes DeepSeek’s massive 552-billion-parameter AI onto a 12GB RTX 3060 by streaming 80% of it from an SSD",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram",
+   "date": "2026-12-21T15:10:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+   "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+   "date": "2026-12-21T15:00:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "AI agent Instinct now lets you browse Amazon, but you&#8217;ll need to use Alexa to check out",
+   "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+   "date": "2026-12-21T14:52:36.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "I hope Anthropic don’t bring an end to our luck",
+   "url": "https://simmsreeve.com/blog/lucky/",
+   "date": "2026-12-21T14:47:45.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "AMD’s latest Radeon driver reportedly breaks video playback on RX 7000 and some RX 6000 GPUs",
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/amds-latest-radeon-driver-reportedly-breaks-video-playback-on-rx-7000-and-some-rx-6000-gpus-a-forum-user-found-the-looping-bug-in-a-test-build-days-before-launch",
+   "date": "2026-12-21T14:40:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "OpenAI thinks &#8216;perplexity&#8217; could help put a speed limit on AI — researchers see some blind spots",
+   "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "date": "2026-12-21T14:34:10.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Beyond GPUs in the Zettascale Era — AI-assisted software, CPUs, and specialized accelerators challenge Nvidia's dominance",
+   "url": "https://www.tomshardware.com/pc-components/gpus/beyond-gpus-in-the-zettascale-era-ai-assisted-software-cpus-and-specialized-accelerators-challenge-nvidias-dominance",
+   "date": "2026-12-21T14:05:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Instinct is the first AI agent given access to Amazon listings",
+   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+   "date": "2026-12-21T14:00:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "OpenAI Voyager",
+   "url": "https://openai.com/index/voyager/",
+   "date": "2026-12-21T13:58:01.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics/",
+   "date": "2026-12-21T13:56:21.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Despite going 'all in' on AI and testing a vibe-coded launcher, Epic Games bans AI models from training on its games",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/despite-going-all-in-on-ai-and-testing-a-vibe-coded-launcher-epic-games-bans-ai-models-from-training-on-its-games-updated-terms-shield-audio-visual-and-text-ip-including-on-fortnite-and-rocket-league",
+   "date": "2026-12-21T13:20:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Japanese retailer slashes AMD Radeon RX 9000 prices up to 29% ahead of rumored January hikes",
+   "url": "https://www.tomshardware.com/pc-components/gpus/japanese-retailer-slashes-amd-radeon-rx-9000-prices-up-to-29-percent-ahead-of-rumored-january-hikes-two-of-three-rx-9000-deals-sold-out-leaving-a-usd929-rx-9070-xt-oc",
+   "date": "2026-12-21T12:05:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "When we look at AI all we see is ourselves",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+   "date": "2026-12-21T12:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "South Carolina county approves three new AI data centers despite its own ban",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/south-carolina-county-approves-three-new-ai-data-centers-despite-its-own-ban-outgoing-council-members-face-backlash-as-65-mw-threshold-clears-projects",
+   "date": "2026-12-21T11:45:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "U.S. Senate passes overnight chip export control package targeting China",
+   "url": "https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking",
+   "date": "2026-12-21T11:20:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "OpenAI hits kill switch on experimental AI model after agents trained a 'daughter' AI, threw a virtual wedding, and reached the internet",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-hits-kill-switch-on-experimental-ai-model-after-agents-trained-a-daughter-ai-threw-a-virtual-wedding-and-reached-the-internet-the-safety-monitor-spotted-a-privilege-escalation-but-let-it-through",
+   "date": "2026-12-21T11:00:00.000Z"
+  },
+  {
    "source": "Tom's Hardware",
    "title": "Modder gets Windows XP and Longhorn running on an emulated 40 MHz Intel 386",
    "url": "https://www.tomshardware.com/software/windows/modder-gets-windows-xp-and-longhorn-running-on-an-emulated-40-mhz-intel-386-install-took-12-hours-and-the-os-still-detects-the-1985-cpu",
    "date": "2026-12-21T10:25:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-   "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
-   "date": "2026-12-21T09:32:34.000Z"
   },
   {
    "source": "The Verge AI",
@@ -24,28 +204,10 @@
    "date": "2026-12-21T02:03:04.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
-   "url": "https://words.filippo.io/yubikey-agent-pqc/",
-   "date": "2026-12-21T01:59:29.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "EY study finds AI value is lost where work hasn’t been redesigned",
-   "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-   "date": "2026-12-21T01:58:31.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
    "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
    "date": "2026-12-21T01:00:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Goodbye, Anthropic",
-   "url": "https://verne.sh/goodbye-anthropic/",
-   "date": "2026-12-20T23:50:36.000Z"
   },
   {
    "source": "Hacker News",
@@ -66,12 +228,6 @@
    "date": "2026-12-20T21:05:06.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "I got a live feed of everyone's Gemini chat titles",
-   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-   "date": "2026-12-20T19:52:05.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
    "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
@@ -84,70 +240,16 @@
    "date": "2026-12-20T16:31:45.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Get 70% off Meshy 7.5 — create detailed 3D game models that go easy on your GPU",
-   "url": "https://www.tomshardware.com/software/get-70-percent-off-meshy-7-5-create-detailed-3d-game-models-that-go-easy-on-your-gpu",
-   "date": "2026-12-20T16:15:00.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "a16z&#8217;s Martin Casado has been so successful in AI, he&#8217;s building his own Westworld",
    "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
    "date": "2026-12-20T16:10:00.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "EFF blocks Google Search AI overviews with an open-source, human-made browser extension",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/eff-blocks-google-search-ai-overviews-with-an-open-source-human-made-browser-extension-just-the-links-runs-in-all-major-browsers-and-doesnt-ruin-the-search-results",
-   "date": "2026-12-20T15:45:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Intel-backed open-source AV2 encoder is now available for testing",
-   "url": "https://www.tomshardware.com/service-providers/streaming/intel-backed-open-source-av2-encoder-is-now-available-for-testing-aomedia-claims-av2-is-typically-30-percent-more-efficient-than-av1",
-   "date": "2026-12-20T15:28:38.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Researchers develop an energy-efficient LLM that cuts energy use 96% and uses only2.5 watts to produce 100 words per second",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus",
-   "date": "2026-12-20T15:10:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Dev makes a better Bambu Lab print watcher that doesn’t use AI to stop failed prints",
-   "url": "https://www.tomshardware.com/3d-printing/dev-makes-a-better-bambu-lab-print-watcher-that-doesnt-use-ai-to-stop-failed-prints-3d-print-monitor-uses-simulated-g-code-and-computer-vision-to-match-real-world-geometry",
-   "date": "2026-12-20T14:50:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "AMD runs DeepSeek’s 763-billion-parameter AI model on a single 192GB Ryzen chip",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter",
-   "date": "2026-12-20T12:50:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Block Anthropic traffic from your websites",
-   "url": "https://github.com/LEXUGE/robotic",
-   "date": "2026-12-20T12:37:23.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Flipper Zero used as a live GPU monitor to monitor stats",
-   "url": "https://www.tomshardware.com/pc-components/gpus/flipper-zero-used-as-a-live-gpu-monitor-for-linux-users-the-handy-gadgets-display-can-toggle-between-stats-and-charts-for-up-to-four-gpus",
-   "date": "2026-12-20T12:25:00.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
    "date": "2026-12-20T11:59:15.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Report warns 130 AI data center gas plants in US could rival Canada's entire 2024 emissions",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/grist-report-warns-130-ai-data-center-gas-plants-in-us-could-rival-canadas-entire-2024-emissions-56-added-in-eight-months-highlighting-calls-for-geothermal-and-small-modular-reactors",
-   "date": "2026-12-20T11:50:00.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -160,12 +262,6 @@
    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
    "date": "2026-12-19T20:05:57.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Memory shortage pushes brand-new gaming PCs to ship with used RAM",
-   "url": "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112",
-   "date": "2026-12-19T16:20:00.000Z"
   },
   {
    "source": "The Verge AI",
@@ -204,12 +300,6 @@
    "date": "2026-12-18T22:55:08.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-   "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-   "date": "2026-12-18T22:37:33.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
    "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
@@ -232,84 +322,6 @@
    "title": "OpenAI adds live video chat to ChatGPT",
    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
    "date": "2026-12-18T16:00:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Mistral 5 Architecture Notes",
-   "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-   "date": "2026-12-18T14:51:24.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-   "date": "2026-12-18T13:00:03.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-   "date": "2026-12-18T02:01:55.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Thinking Machines launches its real-time AI model in limited preview",
-   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-   "date": "2026-12-18T01:32:25.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-   "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-   "date": "2026-12-18T01:02:00.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-   "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-   "date": "2026-12-17T22:16:36.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Congress found a guy they’re madder at than Jensen Huang",
-   "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-   "date": "2026-12-17T21:56:23.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Mercor acknowledges customers paused projects after security incident",
-   "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-   "date": "2026-12-17T20:58:38.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-   "date": "2026-12-17T20:52:29.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-   "date": "2026-12-17T19:55:41.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Small pipes could be a big business — if Autofac can automate it",
-   "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-   "date": "2026-12-17T19:30:32.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-   "date": "2026-12-17T18:29:37.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Lovable now lets you vibe-code native iOS and Android apps",
-   "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-   "date": "2026-12-17T18:09:35.000Z"
   },
   {
    "source": "MIT Tech Review AI",
@@ -352,18 +364,6 @@
    "title": "We might be easier to clone than we think",
    "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
    "date": "2026-12-14T18:07:49.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-   "date": "2026-12-14T10:00:00.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "VMware now requires “entitlement-verified logins” to access support articles",
-   "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
-   "date": "2026-12-11T21:21:37.000Z"
   }
  ]
 }
