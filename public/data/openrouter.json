@@ -1,77 +1,77 @@
 {
- "asOf": "2026-12-21T21:04:10.119Z",
- "fetchedAt": "2026-12-21T21:04:10.119Z",
+ "asOf": "2026-12-22T02:41:02.042Z",
+ "fetchedAt": "2026-12-22T02:41:02.042Z",
  "status": "live",
  "source": "OpenRouter rankings — top models by tokens (week view)",
  "sourceUrl": "https://openrouter.ai/rankings",
  "items": [
   {
    "slug": "deepseek/deepseek-v4.1-flash",
-   "tokens": 172399258213322
+   "tokens": 176159891026886
   },
   {
    "slug": "meta/muse-ember-1.1",
-   "tokens": 13240575839603
-  },
-  {
-   "slug": "z-ai/glm-5.3-flash",
-   "tokens": 9172379576559
+   "tokens": 10417850645990
   },
   {
    "slug": "anthropic/claude-opus-5.5",
-   "tokens": 8905872273515
+   "tokens": 8565445219094
+  },
+  {
+   "slug": "z-ai/glm-5.3-flash",
+   "tokens": 8420349241572
   },
   {
    "slug": "openai/gpt-6-luna",
-   "tokens": 8418045643378
+   "tokens": 8186099859313
   },
   {
    "slug": "tencent/hy4-flash",
-   "tokens": 6344803134725
+   "tokens": 6266215861378
   },
   {
    "slug": "moonshotai/kimi-k3.1-pro",
-   "tokens": 4820277972883
+   "tokens": 4803925478495
   },
   {
    "slug": "typesafe/jev-1.13",
-   "tokens": 4247423007314
-  },
-  {
-   "slug": "z-ai/glm-5.4",
-   "tokens": 3697964355265
+   "tokens": 4219657491721
   },
   {
    "slug": "nvidia/nemotron-3.5-super-vl",
-   "tokens": 3668698912277
+   "tokens": 4022208463615
+  },
+  {
+   "slug": "z-ai/glm-5.4",
+   "tokens": 3582784239626
   },
   {
    "slug": "typesafe/jev-1.14",
-   "tokens": 3609041269969
+   "tokens": 3513839008380
   },
   {
    "slug": "google/gemini-4-neon",
-   "tokens": 3338644478355
-  },
-  {
-   "slug": "anthropic/claude-sonnet-5.5",
-   "tokens": 3309377045748
+   "tokens": 3300307758766
   },
   {
    "slug": "anthropic/claude-haiku-5.5",
-   "tokens": 3284727065726
+   "tokens": 3246287886726
+  },
+  {
+   "slug": "anthropic/claude-sonnet-5.5",
+   "tokens": 3236033496902
   },
   {
    "slug": "minimax/minimax-m3.1-flash",
-   "tokens": 3206010312001
-  },
-  {
-   "slug": "nvidia/nemotron-3-ultra-550b-a55b",
-   "tokens": 2909086058106
+   "tokens": 3099975341152
   },
   {
    "slug": "openai/gpt-6.2-sol",
-   "tokens": 2656971466376
+   "tokens": 2628255806244
+  },
+  {
+   "slug": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tokens": 2424144758309
   }
  ]
 }

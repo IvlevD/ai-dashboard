@@ -1,10 +1,40 @@
 {
- "asOf": "2026-12-21T20:14:47.000Z",
- "fetchedAt": "2026-12-21T21:04:13.927Z",
+ "asOf": "2026-12-22T02:18:16.000Z",
+ "fetchedAt": "2026-12-22T02:41:01.718Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "Hacker News",
+   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+   "date": "2026-12-22T02:18:16.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "date": "2026-12-22T00:09:39.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+   "url": "https://iacr.org/policy/ai_statement.html",
+   "date": "2026-12-21T22:56:11.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "date": "2026-12-21T21:55:48.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "date": "2026-12-21T21:35:40.000Z"
+  },
   {
    "source": "TechCrunch AI",
    "title": "Google blames &#8216;editorial lapse&#8217; for deleted blog post on AI search and traffic declines",
@@ -18,6 +48,12 @@
    "date": "2026-12-21T20:00:00.000Z"
   },
   {
+   "source": "Hacker News",
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "url": "https://commontraces.org/",
+   "date": "2026-12-21T19:52:37.000Z"
+  },
+  {
    "source": "TechCrunch AI",
    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
@@ -28,12 +64,6 @@
    "title": "Why biologists sense an AI reckoning ahead",
    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
    "date": "2026-12-21T19:26:41.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
-   "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
-   "date": "2026-12-21T19:20:53.000Z"
   },
   {
    "source": "Hacker News",
@@ -112,12 +142,6 @@
    "title": "AI agent Instinct now lets you browse Amazon, but you&#8217;ll need to use Alexa to check out",
    "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
    "date": "2026-12-21T14:52:36.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "I hope Anthropic don’t bring an end to our luck",
-   "url": "https://simmsreeve.com/blog/lucky/",
-   "date": "2026-12-21T14:47:45.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -210,12 +234,6 @@
    "date": "2026-12-21T01:00:00.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Unexpected goal drift during use of an internal model",
-   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-   "date": "2026-12-20T23:00:07.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "&#8216;Dune&#8217; director says &#8216;there’s no AI in the film’",
    "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
@@ -306,22 +324,10 @@
    "date": "2026-12-18T22:19:44.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-   "date": "2026-12-18T20:48:26.000Z"
-  },
-  {
    "source": "Ars Technica",
    "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
    "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
    "date": "2026-12-18T17:23:52.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "OpenAI adds live video chat to ChatGPT",
-   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-   "date": "2026-12-18T16:00:00.000Z"
   },
   {
    "source": "MIT Tech Review AI",
@@ -358,12 +364,6 @@
    "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
    "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
    "date": "2026-12-14T21:38:06.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "We might be easier to clone than we think",
-   "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-   "date": "2026-12-14T18:07:49.000Z"
   }
  ]
 }
