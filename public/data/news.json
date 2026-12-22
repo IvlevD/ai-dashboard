@@ -1,10 +1,46 @@
 {
- "asOf": "2026-12-22T02:18:16.000Z",
- "fetchedAt": "2026-12-22T02:41:01.718Z",
+ "asOf": "2026-12-22T09:36:14.000Z",
+ "fetchedAt": "2026-12-22T10:15:08.677Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "Hacker News",
+   "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+   "url": "https://news.ycombinator.com/item?id=51004044",
+   "date": "2026-12-22T09:36:14.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "I'm canceling my Anthropic Max subscription",
+   "url": "https://news.ycombinator.com/item?id=51002983",
+   "date": "2026-12-22T07:34:38.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Ask HN: Where did you move to from Claude Code",
+   "url": "https://news.ycombinator.com/item?id=51002896",
+   "date": "2026-12-22T07:21:28.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+   "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+   "date": "2026-12-22T06:05:14.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+   "url": "https://github.com/day50-dev/unrefuse",
+   "date": "2026-12-22T03:39:25.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+   "url": "https://news.ycombinator.com/item?id=51000903",
+   "date": "2026-12-22T02:25:42.000Z"
+  },
   {
    "source": "Hacker News",
    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
@@ -18,10 +54,10 @@
    "date": "2026-12-22T00:09:39.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-   "url": "https://iacr.org/policy/ai_statement.html",
-   "date": "2026-12-21T22:56:11.000Z"
+   "source": "The Verge AI",
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "date": "2026-12-21T23:05:26.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -168,18 +204,6 @@
    "date": "2026-12-21T14:00:00.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "OpenAI Voyager",
-   "url": "https://openai.com/index/voyager/",
-   "date": "2026-12-21T13:58:01.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-   "url": "https://openai.com/index/gpt-ada-physics/",
-   "date": "2026-12-21T13:56:21.000Z"
-  },
-  {
    "source": "Tom's Hardware",
    "title": "Despite going 'all in' on AI and testing a vibe-coded launcher, Epic Games bans AI models from training on its games",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/despite-going-all-in-on-ai-and-testing-a-vibe-coded-launcher-epic-games-bans-ai-models-from-training-on-its-games-updated-terms-shield-audio-visual-and-text-ip-including-on-fortnite-and-rocket-league",
@@ -306,12 +330,6 @@
    "date": "2026-12-18T23:43:27.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "ChatGPT’s Skydive voice control is now on Windows",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-   "date": "2026-12-18T23:04:08.000Z"
-  },
-  {
    "source": "Ars Technica",
    "title": "PBS station learned “important lessons” after losing access to 50TB of data",
    "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
@@ -346,24 +364,6 @@
    "title": "Modernizing enterprise infrastructure for AI",
    "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
    "date": "2026-12-16T13:30:00.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Making data security an advantage in the AI era",
-   "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-   "date": "2026-12-16T13:00:00.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "AI taught robots to think. Now they need to learn to move.",
-   "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-   "date": "2026-12-15T08:24:23.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-   "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-   "date": "2026-12-14T21:38:06.000Z"
   }
  ]
 }
