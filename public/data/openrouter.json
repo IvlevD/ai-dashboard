@@ -1,25 +1,25 @@
 {
- "asOf": "2026-12-23T01:24:46.359Z",
- "fetchedAt": "2026-12-23T01:24:46.359Z",
+ "asOf": "2026-12-23T10:00:38.174Z",
+ "fetchedAt": "2026-12-23T10:00:38.174Z",
  "status": "live",
  "source": "OpenRouter rankings — top models by tokens (week view)",
  "sourceUrl": "https://openrouter.ai/rankings",
  "items": [
   {
    "slug": "deepseek/deepseek-v4.1-flash",
-   "tokens": 181932884920767
+   "tokens": 181932895950807
   },
   {
    "slug": "openai/gpt-6-luna",
-   "tokens": 8095812795728
+   "tokens": 8095814090745
   },
   {
    "slug": "anthropic/claude-opus-5.5",
-   "tokens": 8022645919372
+   "tokens": 8022645920922
   },
   {
    "slug": "z-ai/glm-5.3-flash",
-   "tokens": 7727535426759
+   "tokens": 7727535673946
   },
   {
    "slug": "tencent/hy4-flash",
@@ -27,7 +27,7 @@
   },
   {
    "slug": "meta/muse-ember-1.1",
-   "tokens": 5585583976734
+   "tokens": 5585584181125
   },
   {
    "slug": "moonshotai/kimi-k3.1-pro",
@@ -51,15 +51,15 @@
   },
   {
    "slug": "google/gemini-4-neon",
-   "tokens": 3271313279851
+   "tokens": 3271313301457
   },
   {
    "slug": "anthropic/claude-haiku-5.5",
-   "tokens": 3265472462387
+   "tokens": 3265472488354
   },
   {
    "slug": "anthropic/claude-sonnet-5.5",
-   "tokens": 3046806496011
+   "tokens": 3046806511840
   },
   {
    "slug": "minimax/minimax-m3.1-flash",
@@ -67,15 +67,15 @@
   },
   {
    "slug": "openai/gpt-6.2-sol",
-   "tokens": 2687441408380
+   "tokens": 2687441416489
   },
   {
    "slug": "z-ai/glm-5.3",
-   "tokens": 2433347459184
+   "tokens": 2433347483608
   },
   {
    "slug": "nvidia/nemotron-3-ultra-550b-a55b",
-   "tokens": 2315779952155
+   "tokens": 2315780107301
   }
  ]
 }

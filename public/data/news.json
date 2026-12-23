@@ -1,21 +1,39 @@
 {
- "asOf": "2026-12-23T00:28:03.000Z",
- "fetchedAt": "2026-12-23T01:24:49.783Z",
+ "asOf": "2026-12-23T08:57:45.000Z",
+ "fetchedAt": "2026-12-23T10:00:40.148Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
    "source": "Hacker News",
-   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-   "url": "https://news.ycombinator.com/item?id=51016411",
-   "date": "2026-12-23T00:28:03.000Z"
+   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+   "url": "https://news.ycombinator.com/item?id=51020354",
+   "date": "2026-12-23T08:57:45.000Z"
   },
   {
    "source": "Hacker News",
-   "title": "Insectothopter, a tiny robot from the 70s by the CIA",
-   "url": "https://www.cia.gov/legacy/museum/artifact/insectothopter/",
-   "date": "2026-12-22T23:19:13.000Z"
+   "title": "Tell HN: Claude Is Stopping My Everything",
+   "url": "https://news.ycombinator.com/item?id=51019938",
+   "date": "2026-12-23T08:07:08.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "date": "2026-12-23T06:40:37.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Targeted model compression leads to compute multipliers",
+   "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+   "date": "2026-12-23T06:36:28.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+   "url": "https://news.ycombinator.com/item?id=51016411",
+   "date": "2026-12-23T00:28:03.000Z"
   },
   {
    "source": "The Verge AI",
@@ -25,21 +43,9 @@
   },
   {
    "source": "Hacker News",
-   "title": "An update on OpenAI's approach to safety cases",
-   "url": "https://openai.com/index/openai-safety-cases-update/",
-   "date": "2026-12-22T22:40:46.000Z"
-  },
-  {
-   "source": "Hacker News",
    "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
    "url": "https://mistral.ai/pricing/",
    "date": "2026-12-22T22:02:33.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Making AI represent knowledge more accurately using less space",
-   "url": "https://arxiv.org/abs/2612.32595",
-   "date": "2026-12-22T21:20:14.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -55,18 +61,6 @@
   },
   {
    "source": "Hacker News",
-   "title": "My challenge to everyone making TLA+ model checkers",
-   "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
-   "date": "2026-12-22T20:30:35.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Anthropic's Crypto-Notes",
-   "url": "https://github.com/anthropics/crypto-notes",
-   "date": "2026-12-22T19:56:29.000Z"
-  },
-  {
-   "source": "Hacker News",
    "title": "Google got Gemini back to the frontier",
    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
    "date": "2026-12-22T19:47:35.000Z"
@@ -76,12 +70,6 @@
    "title": "Mathematicians challenge OpenAI to show its receipts",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
    "date": "2026-12-22T19:43:10.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "I do not consent to be governed by AI corporations",
-   "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-   "date": "2026-12-22T19:28:08.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -364,6 +352,18 @@
    "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
    "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
    "date": "2026-12-14T21:38:06.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "We might be easier to clone than we think",
+   "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+   "date": "2026-12-14T18:07:49.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+   "date": "2026-12-14T10:00:00.000Z"
   }
  ]
 }
