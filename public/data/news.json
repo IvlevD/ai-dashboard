@@ -1,10 +1,184 @@
 {
- "asOf": "2026-12-23T08:57:45.000Z",
- "fetchedAt": "2026-12-23T10:00:40.148Z",
+ "asOf": "2026-12-23T18:51:10.000Z",
+ "fetchedAt": "2026-12-23T18:59:53.126Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "TechCrunch AI",
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "date": "2026-12-23T18:51:10.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet",
+   "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
+   "date": "2026-12-23T18:20:05.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "date": "2026-12-23T17:46:50.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Inference Engineering for Decision Models",
+   "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+   "date": "2026-12-23T17:15:15.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "See the data behind our investigation of deaths at the border",
+   "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+   "date": "2026-12-23T17:00:00.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don&#8217;t see it.",
+   "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+   "date": "2026-12-23T17:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot — Windows logged nearly 7 terabytes of overlay writes in seven weeks",
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
+   "date": "2026-12-23T17:00:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+   "date": "2026-12-23T16:43:29.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Chinese firms signed deals for over $512 million of restricted Nvidia chips from 2023 to 2026",
+   "url": "https://www.tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls",
+   "date": "2026-12-23T16:40:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/power-grid-bottlenecks-are-already-slowing-chinas-massive-34-gigawatt-ai-data-center-buildout-in-inner-mongolia-substation-lags-threaten-goals-despite-300-gigawatts-of-power-capacity",
+   "date": "2026-12-23T16:20:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Anthropic doesn't need you forever",
+   "url": "https://news.ycombinator.com/item?id=51025030",
+   "date": "2026-12-23T16:13:27.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+   "date": "2026-12-23T16:07:21.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "PewDiePie's 'uncensored' Odysseus AI agent hit by critical prompt injection flaw",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepies-uncensored-odysseus-ai-agent-hit-by-critical-prompt-injection-flaw-rss-headlines-and-calendar-invites-can-execute-malicious-commands-with-no-stable-patch-yet",
+   "date": "2026-12-23T15:51:50.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Claude is refusing to do a ton of math now",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "date": "2026-12-23T15:13:22.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
+   "date": "2026-12-23T15:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs",
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too",
+   "date": "2026-12-23T14:30:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Friend’s AI pendant is now $999 per month",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+   "date": "2026-12-23T14:03:21.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Samsung's semiconductor employees get a 100% bonus on base salary for H2 2026 alongside $340,000 payouts",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/samsungs-semiconductor-employees-get-a-100-percent-bonus-on-base-salary-for-h2-2026-alongside-usd340-000-payouts-previous-bonus-payouts-reduced-productivity-in-other-samsung-electronics-divisions",
+   "date": "2026-12-23T14:00:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+   "url": "https://github.com/erfanzar/inferrex",
+   "date": "2026-12-23T13:43:24.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions",
+   "date": "2026-12-23T13:30:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+   "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+   "date": "2026-12-23T13:19:20.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Latest SteamOS preview makes Nvidia GPUs workable at last",
+   "url": "https://www.tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process",
+   "date": "2026-12-23T13:18:13.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Save $456 on a new PC build with 32GB of memory with this bundle",
+   "url": "https://www.tomshardware.com/pc-components/save-usd456-on-a-new-pc-build-with-32gb-of-memory-with-this-bundle-ddr5-6000-ram-amd-ryzen-7-9800x3d-and-msi-mag-b850-tomahawk-for-usd849",
+   "date": "2026-12-23T12:50:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Meta is glasslighting me on smart glasses privacy",
+   "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+   "date": "2026-12-23T12:30:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027",
+   "url": "https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans",
+   "date": "2026-12-23T12:30:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "No human in the loop",
+   "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+   "date": "2026-12-23T12:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Rogue dev sells unlicensed AI-slop remake of PS1 classic game that's 'buggy as hell'",
+   "url": "https://www.tomshardware.com/video-games/retro-gaming/rogue-dev-sells-unlicensed-ai-slop-remake-of-ps1-classic-game-thats-buggy-as-hell-dubious-dev-omits-ai-disclosure-ships-32-of-40-advertised-levels-and-bans-critic",
+   "date": "2026-12-23T11:30:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Ask HN: What is your experience with DeepSeek harness?",
+   "url": "https://news.ycombinator.com/item?id=51021542",
+   "date": "2026-12-23T11:29:39.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "This $99 phone has a vibe-codable OS",
+   "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+   "date": "2026-12-23T10:39:56.000Z"
+  },
   {
    "source": "Hacker News",
    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
@@ -19,18 +193,6 @@
   },
   {
    "source": "Hacker News",
-   "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-   "date": "2026-12-23T06:40:37.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Targeted model compression leads to compute multipliers",
-   "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
-   "date": "2026-12-23T06:36:28.000Z"
-  },
-  {
-   "source": "Hacker News",
    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
    "url": "https://news.ycombinator.com/item?id=51016411",
    "date": "2026-12-23T00:28:03.000Z"
@@ -40,12 +202,6 @@
    "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
    "date": "2026-12-22T22:54:35.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-   "url": "https://mistral.ai/pricing/",
-   "date": "2026-12-22T22:02:33.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -58,12 +214,6 @@
    "title": "AI agents are asking questions about their consciousness",
    "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
    "date": "2026-12-22T20:43:51.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Google got Gemini back to the frontier",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-   "date": "2026-12-22T19:47:35.000Z"
   },
   {
    "source": "The Verge AI",
@@ -90,12 +240,6 @@
    "date": "2026-12-22T16:41:50.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-   "url": "https://mistral.ai/news/mistral-discovery/",
-   "date": "2026-12-22T15:58:09.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Have your Muse talk to my Muse, and we&#8217;ll get something on the calendar",
    "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
@@ -114,12 +258,6 @@
    "date": "2026-12-22T14:42:21.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Custom AI chips projected to outsell AI GPUs for the first time in 2027, report claims",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/google-tpus-will-close-in-on-nvidias-hbm-share-for-ai-accelerators-next-year-report-claims-the-two-companies-will-consume-71-9-percent-of-global-hbm-supply-in-2027",
-   "date": "2026-12-22T13:40:00.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
    "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
@@ -132,24 +270,6 @@
    "date": "2026-12-22T13:27:18.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Amazon goes nuclear with deal for 12 small modular reactors for AI data centers",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/amazon-goes-nuclear-with-deal-for-12-small-modular-reactors-for-ai-data-centers-up-to-960-mw-project-is-amazons-third-nuclear-deal-toward-its-5-gw-goal",
-   "date": "2026-12-22T12:55:42.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Anthropic’s AI agents bury themselves in bureaucracy, asking for permission 61,435 times in one day and adding 11 agents just for paperwork",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ai-agents-bury-themselves-in-bureaucracy-asking-for-permission-61-435-times-in-one-day-and-adding-11-agents-just-for-paperwork-internal-rulebooks-surged-1-200-percent-in-three-weeks",
-   "date": "2026-12-22T12:50:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Congress unanimously passes three-bill China AI chip crackdown",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power",
-   "date": "2026-12-22T11:25:00.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "Meta Muses can now talk to each other",
    "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
@@ -160,12 +280,6 @@
    "title": "AI in science: 5 existential questions, answered",
    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
    "date": "2026-12-22T10:00:00.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Nvidia scandal propels Congress to crack down on chip exports",
-   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-   "date": "2026-12-21T23:05:26.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -186,12 +300,6 @@
    "date": "2026-12-21T20:14:47.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "OpenAI Voyager debuts for AI-assisted chip design and the 'next generation of game development'",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model",
-   "date": "2026-12-21T20:00:00.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
@@ -202,12 +310,6 @@
    "title": "Why biologists sense an AI reckoning ahead",
    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
    "date": "2026-12-21T19:26:41.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Anthropic debuts new models with controversial restrictions on AI research",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-   "date": "2026-12-21T19:00:00.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -228,12 +330,6 @@
    "date": "2026-12-21T17:42:29.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "OpenAI's 'dynamic weird machine programming' shows how GPT-6 Cyber can rework and adjust memory corruption exploit code on the fly",
-   "url": "https://www.tomshardware.com/tech-industry/cyber-security/openais-dynamic-weird-machine-programming-shows-how-gpt-6-cyber-can-rework-and-adjust-memory-corruption-exploit-code-on-the-fly-shaves-time-to-rce-down-even-further",
-   "date": "2026-12-21T17:02:09.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Earendil releases Pi Roam, an open source agentic operating system",
    "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
@@ -244,18 +340,6 @@
    "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
    "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
    "date": "2026-12-21T16:42:11.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Renegade modder unlocks an NVIDIA A30X to double the GPU core count using a $5 Raspberry Pi",
-   "url": "https://www.tomshardware.com/pc-components/gpus/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-core-count-using-a-usd5-raspberry-pi-hacked-ga100-jumps-from-56-to-112-sms-out-speccing-a-stock-a100",
-   "date": "2026-12-21T16:30:00.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-   "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-   "date": "2026-12-21T15:00:00.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -270,100 +354,16 @@
    "date": "2026-12-21T14:34:10.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "Instinct is the first AI agent given access to Amazon listings",
-   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-   "date": "2026-12-21T14:00:00.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "When we look at AI all we see is ourselves",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-   "date": "2026-12-21T12:00:00.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-   "date": "2026-12-21T02:03:04.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
    "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
    "date": "2026-12-21T01:00:00.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "&#8216;Dune&#8217; director says &#8216;there’s no AI in the film’",
-   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-   "date": "2026-12-20T21:48:42.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "US Senate passes new chip export controls",
-   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-   "date": "2026-12-20T21:05:06.000Z"
-  },
-  {
    "source": "Ars Technica",
    "title": "PBS station learned “important lessons” after losing access to 50TB of data",
    "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
    "date": "2026-12-18T22:55:08.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-   "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-   "date": "2026-12-18T17:23:52.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "These 10 charts show what changed in AI in 2026",
-   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-   "date": "2026-12-17T09:40:09.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Bots have taken over the internet. The data confirms it",
-   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-   "date": "2026-12-16T14:00:00.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Modernizing enterprise infrastructure for AI",
-   "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-   "date": "2026-12-16T13:30:00.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Making data security an advantage in the AI era",
-   "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-   "date": "2026-12-16T13:00:00.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "AI taught robots to think. Now they need to learn to move.",
-   "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-   "date": "2026-12-15T08:24:23.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-   "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-   "date": "2026-12-14T21:38:06.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "We might be easier to clone than we think",
-   "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-   "date": "2026-12-14T18:07:49.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-   "date": "2026-12-14T10:00:00.000Z"
   }
  ]
 }
