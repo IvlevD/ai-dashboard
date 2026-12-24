@@ -1,21 +1,57 @@
 {
- "asOf": "2026-12-23T18:51:10.000Z",
- "fetchedAt": "2026-12-23T18:59:53.126Z",
+ "asOf": "2026-12-24T00:49:37.000Z",
+ "fetchedAt": "2026-12-24T01:29:05.708Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
+   "source": "Hacker News",
+   "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+   "date": "2026-12-24T00:49:37.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+   "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+   "date": "2026-12-23T23:53:32.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Ono-Sendai Model 7",
+   "url": "https://runbeyondreality.com/",
+   "date": "2026-12-23T23:06:06.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Sam Altman proposes a new federal agency, says AI safety &#8216;requires the attention of the federal government&#8217;",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "date": "2026-12-23T22:19:38.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+   "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+   "date": "2026-12-23T20:02:11.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+   "date": "2026-12-23T19:56:25.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+   "url": "https://news.ycombinator.com/item?id=51027707",
+   "date": "2026-12-23T19:26:21.000Z"
+  },
+  {
    "source": "TechCrunch AI",
    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
    "date": "2026-12-23T18:51:10.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet",
-   "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
-   "date": "2026-12-23T18:20:05.000Z"
   },
   {
    "source": "Hacker News",
@@ -25,7 +61,7 @@
   },
   {
    "source": "Hacker News",
-   "title": "Inference Engineering for Decision Models",
+   "title": "Inference engineering for decision models",
    "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
    "date": "2026-12-23T17:15:15.000Z"
   },
@@ -64,12 +100,6 @@
    "title": "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/power-grid-bottlenecks-are-already-slowing-chinas-massive-34-gigawatt-ai-data-center-buildout-in-inner-mongolia-substation-lags-threaten-goals-despite-300-gigawatts-of-power-capacity",
    "date": "2026-12-23T16:20:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Anthropic doesn't need you forever",
-   "url": "https://news.ycombinator.com/item?id=51025030",
-   "date": "2026-12-23T16:13:27.000Z"
   },
   {
    "source": "The Verge AI",
@@ -126,12 +156,6 @@
    "date": "2026-12-23T13:30:00.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-   "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-   "date": "2026-12-23T13:19:20.000Z"
-  },
-  {
    "source": "Tom's Hardware",
    "title": "Latest SteamOS preview makes Nvidia GPUs workable at last",
    "url": "https://www.tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process",
@@ -168,34 +192,10 @@
    "date": "2026-12-23T11:30:00.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Ask HN: What is your experience with DeepSeek harness?",
-   "url": "https://news.ycombinator.com/item?id=51021542",
-   "date": "2026-12-23T11:29:39.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "This $99 phone has a vibe-codable OS",
    "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
    "date": "2026-12-23T10:39:56.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-   "url": "https://news.ycombinator.com/item?id=51020354",
-   "date": "2026-12-23T08:57:45.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Tell HN: Claude Is Stopping My Everything",
-   "url": "https://news.ycombinator.com/item?id=51019938",
-   "date": "2026-12-23T08:07:08.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-   "url": "https://news.ycombinator.com/item?id=51016411",
-   "date": "2026-12-23T00:28:03.000Z"
   },
   {
    "source": "The Verge AI",
@@ -250,12 +250,6 @@
    "title": "Are we in the middle of the next crypto war?",
    "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
    "date": "2026-12-22T15:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
-   "date": "2026-12-22T14:42:21.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -354,16 +348,22 @@
    "date": "2026-12-21T14:34:10.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-   "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-   "date": "2026-12-21T01:00:00.000Z"
-  },
-  {
    "source": "Ars Technica",
    "title": "PBS station learned “important lessons” after losing access to 50TB of data",
    "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
    "date": "2026-12-18T22:55:08.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+   "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+   "date": "2026-12-18T17:23:52.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "These 10 charts show what changed in AI in 2026",
+   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+   "date": "2026-12-17T09:40:09.000Z"
   }
  ]
 }
