@@ -1,27 +1,27 @@
 {
- "asOf": "2026-12-24T00:49:37.000Z",
- "fetchedAt": "2026-12-24T01:29:05.708Z",
+ "asOf": "2026-12-24T10:00:00.000Z",
+ "fetchedAt": "2026-12-24T10:24:30.937Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
+   "source": "MIT Tech Review AI",
+   "title": "AI is giving people an extreme case of future shock",
+   "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+   "date": "2026-12-24T10:00:00.000Z"
+  },
+  {
    "source": "Hacker News",
-   "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
-   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-   "date": "2026-12-24T00:49:37.000Z"
+   "title": "Did OpenAI just ban Codex from composing music through code?",
+   "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+   "date": "2026-12-24T05:23:39.000Z"
   },
   {
    "source": "Hacker News",
    "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
    "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
    "date": "2026-12-23T23:53:32.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Ono-Sendai Model 7",
-   "url": "https://runbeyondreality.com/",
-   "date": "2026-12-23T23:06:06.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -42,28 +42,22 @@
    "date": "2026-12-23T19:56:25.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-   "url": "https://news.ycombinator.com/item?id=51027707",
-   "date": "2026-12-23T19:26:21.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
    "date": "2026-12-23T18:51:10.000Z"
   },
   {
+   "source": "TechCrunch AI",
+   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+   "date": "2026-12-23T18:12:10.000Z"
+  },
+  {
    "source": "Hacker News",
    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
    "date": "2026-12-23T17:46:50.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Inference engineering for decision models",
-   "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
-   "date": "2026-12-23T17:15:15.000Z"
   },
   {
    "source": "MIT Tech Review AI",
@@ -142,12 +136,6 @@
    "title": "Samsung's semiconductor employees get a 100% bonus on base salary for H2 2026 alongside $340,000 payouts",
    "url": "https://www.tomshardware.com/tech-industry/semiconductors/samsungs-semiconductor-employees-get-a-100-percent-bonus-on-base-salary-for-h2-2026-alongside-usd340-000-payouts-previous-bonus-payouts-reduced-productivity-in-other-samsung-electronics-divisions",
    "date": "2026-12-23T14:00:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-   "url": "https://github.com/erfanzar/inferrex",
-   "date": "2026-12-23T13:43:24.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -342,12 +330,6 @@
    "date": "2026-12-21T14:52:36.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "OpenAI thinks &#8216;perplexity&#8217; could help put a speed limit on AI — researchers see some blind spots",
-   "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-   "date": "2026-12-21T14:34:10.000Z"
-  },
-  {
    "source": "Ars Technica",
    "title": "PBS station learned “important lessons” after losing access to 50TB of data",
    "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
@@ -364,6 +346,24 @@
    "title": "These 10 charts show what changed in AI in 2026",
    "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
    "date": "2026-12-17T09:40:09.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Bots have taken over the internet. The data confirms it",
+   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+   "date": "2026-12-16T14:00:00.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Modernizing enterprise infrastructure for AI",
+   "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+   "date": "2026-12-16T13:30:00.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Making data security an advantage in the AI era",
+   "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+   "date": "2026-12-16T13:00:00.000Z"
   }
  ]
 }
