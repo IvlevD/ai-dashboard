@@ -1,10 +1,76 @@
 {
- "asOf": "2026-12-24T22:32:42.000Z",
- "fetchedAt": "2026-12-25T10:34:04.628Z",
+ "asOf": "2026-12-25T16:13:28.000Z",
+ "fetchedAt": "2026-12-25T18:44:20.598Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "Hacker News",
+   "title": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
+   "url": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/",
+   "date": "2026-12-25T16:13:28.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Inference Cooperative is AI under users' control",
+   "url": "https://docs.inference.coop/",
+   "date": "2026-12-25T15:49:54.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "date": "2026-12-25T15:34:21.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory — residents complain about black smoke and heat, but gov’t leaves judgment call to developers, others",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others",
+   "date": "2026-12-25T14:30:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow",
+   "date": "2026-12-25T13:29:07.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "AI lab crams an entire text-to-speech AI into a 2,795-byte QR code",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download",
+   "date": "2026-12-25T13:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Trump to sign sweeping AI chip and tool export bill despite economic warnings",
+   "url": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures",
+   "date": "2026-12-25T12:37:27.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
+   "date": "2026-12-25T12:30:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Jensen Huang and the dark side of the founder myth",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "date": "2026-12-25T12:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted",
+   "url": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
+   "date": "2026-12-25T11:44:57.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator",
+   "url": "https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free",
+   "date": "2026-12-25T11:30:00.000Z"
+  },
   {
    "source": "TechCrunch AI",
    "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
@@ -13,13 +79,13 @@
   },
   {
    "source": "Tom's Hardware",
-   "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers",
+   "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions",
    "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
    "date": "2026-12-24T21:30:00.000Z"
   },
   {
    "source": "Tom's Hardware",
-   "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says — customers from mobile, automotive industries also locking down multi-year contracts to secure memory chips",
+   "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says",
    "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
    "date": "2026-12-24T21:00:00.000Z"
   },
@@ -40,12 +106,6 @@
    "title": "120-year-old Xerox's shares rocket 110% as printed documents expected to protect against AI-powered cyberattacks",
    "url": "https://www.tomshardware.com/tech-industry/cyber-security/120-year-old-xeroxs-shares-rocket-110-percent-as-printed-documents-expected-to-protect-against-ai-powered-cyberattacks-investors-turn-to-offline-paper-and-kodaks-500-year-microfilm-as-digital-security-hedges",
    "date": "2026-12-24T15:50:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-   "date": "2026-12-24T15:42:51.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -72,52 +132,16 @@
    "date": "2026-12-24T13:50:00.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Tiny 'tsundere' AI chatbot runs natively on Casio graphic calculator",
-   "url": "https://www.tomshardware.com/software/programming/tiny-tsundere-ai-chatbot-runs-natively-on-casio-graphic-calculator-chats-at-1-token-per-second-and-has-no-manners-155k-parameter-model-refuses-to-do-math",
-   "date": "2026-12-24T13:20:00.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
    "date": "2026-12-24T13:08:03.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Frontier AI capabilities reach 48GB laptops in 11.2 months on average",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts",
-   "date": "2026-12-24T13:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Export control loophole lets Chinese firms rent AI GPUs inside the US",
-   "url": "https://www.tomshardware.com/tech-industry/policy/export-control-loophole-lets-chinese-firms-rent-ai-gpus-inside-the-us-ex-white-house-official-warns-northern-virginia-could-become-a-chinese-ai-hub",
-   "date": "2026-12-24T12:30:00.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "The night sky is not your server farm",
    "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
    "date": "2026-12-24T12:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Utility sues 14 landowners to force high-voltage power line for Meta's $50 billion Hyperion AI data center",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/utility-sues-14-landowners-to-power-metas-usd50-billion-hyperion-ai-data-center-entergy-initially-offered-farmers-less-than-usd2-000-for-power-lines",
-   "date": "2026-12-24T12:00:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-   "date": "2026-12-24T11:33:09.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Working Nvidia AI servers declared 'destroyed in a fire' smuggled to China as scrap",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls",
-   "date": "2026-12-24T11:00:00.000Z"
   },
   {
    "source": "The Verge AI",
@@ -136,12 +160,6 @@
    "title": "Sam Altman proposes a new federal agency, says AI safety &#8216;requires the attention of the federal government&#8217;",
    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
    "date": "2026-12-23T22:19:38.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Open-source AI backers are organizing for a Washington fight",
-   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-   "date": "2026-12-23T19:17:45.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -168,22 +186,10 @@
    "date": "2026-12-23T17:00:00.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot",
-   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
-   "date": "2026-12-23T17:00:00.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
    "date": "2026-12-23T16:43:29.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Chinese firms signed deals for over $512 million of restricted Nvidia chips from 2023 to 2026",
-   "url": "https://www.tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls",
-   "date": "2026-12-23T16:40:00.000Z"
   },
   {
    "source": "The Verge AI",
@@ -214,12 +220,6 @@
    "title": "No human in the loop",
    "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
    "date": "2026-12-23T12:00:00.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "This $99 phone has a vibe-codable OS",
-   "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-   "date": "2026-12-23T10:39:56.000Z"
   },
   {
    "source": "TechCrunch AI",

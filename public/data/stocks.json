@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-24T00:00:00.000Z",
- "fetchedAt": "2026-12-25T10:46:06.206Z",
+ "fetchedAt": "2026-12-25T18:56:18.220Z",
  "status": "live",
  "delayed": true,
  "source": "CNBC quote service + Nasdaq chart API (unofficial, may be delayed)",
@@ -123,7 +123,7 @@
    "prevClose": 27.4,
    "change": 0.28,
    "changePct": 1.02,
-   "marketCap": "18.247B",
+   "marketCap": "18.309B",
    "spark": [],
    "marketTime": "2026-12-24T00:00:00.000Z"
   },
