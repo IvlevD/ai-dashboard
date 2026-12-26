@@ -1,13 +1,13 @@
 {
- "asOf": "2026-12-26T01:11:55.977Z",
- "fetchedAt": "2026-12-26T01:11:55.977Z",
+ "asOf": "2026-12-26T09:59:41.792Z",
+ "fetchedAt": "2026-12-26T09:59:41.792Z",
  "status": "live",
  "source": "OpenRouter rankings — top models by tokens (week view)",
  "sourceUrl": "https://openrouter.ai/rankings",
  "items": [
   {
    "slug": "deepseek/deepseek-v4.1-flash",
-   "tokens": 149110263580746
+   "tokens": 149110263681811
   },
   {
    "slug": "openai/gpt-6-luna",
@@ -15,7 +15,7 @@
   },
   {
    "slug": "z-ai/glm-5.3-flash",
-   "tokens": 6597653185853
+   "tokens": 6597655030943
   },
   {
    "slug": "meta/muse-ember-1.1",
@@ -31,7 +31,7 @@
   },
   {
    "slug": "moonshotai/kimi-k3.1-pro",
-   "tokens": 5093266273741
+   "tokens": 5093266332301
   },
   {
    "slug": "tencent/hy4-flash",
@@ -67,11 +67,11 @@
   },
   {
    "slug": "z-ai/glm-5.3",
-   "tokens": 2340105415674
+   "tokens": 2340105475341
   },
   {
    "slug": "minimax/minimax-m4",
-   "tokens": 2316309910327
+   "tokens": 2316310862847
   },
   {
    "slug": "anthropic/claude-sonnet-5.5",
