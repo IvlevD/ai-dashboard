@@ -1,81 +1,81 @@
 {
- "asOf": "2026-12-25T18:44:14.966Z",
- "fetchedAt": "2026-12-25T18:44:14.966Z",
+ "asOf": "2026-12-26T01:11:55.977Z",
+ "fetchedAt": "2026-12-26T01:11:55.977Z",
  "status": "live",
  "source": "OpenRouter rankings — top models by tokens (week view)",
  "sourceUrl": "https://openrouter.ai/rankings",
  "items": [
   {
    "slug": "deepseek/deepseek-v4.1-flash",
-   "tokens": 155258136062662
+   "tokens": 149110263580746
   },
   {
    "slug": "openai/gpt-6-luna",
-   "tokens": 7605367828007
+   "tokens": 7282893961378
   },
   {
    "slug": "z-ai/glm-5.3-flash",
-   "tokens": 6850838663904
-  },
-  {
-   "slug": "anthropic/claude-opus-5.5",
-   "tokens": 6761450602257
+   "tokens": 6597653185853
   },
   {
    "slug": "meta/muse-ember-1.1",
-   "tokens": 6313789926977
+   "tokens": 6359569486608
   },
   {
-   "slug": "tencent/hy4-flash",
-   "tokens": 5844978756526
+   "slug": "anthropic/claude-opus-5.5",
+   "tokens": 5848239011929
+  },
+  {
+   "slug": "tencent/hy4.1-flash",
+   "tokens": 5500547293779
   },
   {
    "slug": "moonshotai/kimi-k3.1-pro",
-   "tokens": 5034403262153
+   "tokens": 5093266273741
+  },
+  {
+   "slug": "tencent/hy4-flash",
+   "tokens": 4893343513276
   },
   {
    "slug": "nvidia/nemotron-3.5-super-vl",
-   "tokens": 3991994612426
-  },
-  {
-   "slug": "anthropic/claude-haiku-5.5",
-   "tokens": 3104160479175
-  },
-  {
-   "slug": "typesafe/jev-1.14",
-   "tokens": 3073563637609
-  },
-  {
-   "slug": "google/gemini-4-neon",
-   "tokens": 3011896285242
-  },
-  {
-   "slug": "typesafe/jev-1.13",
-   "tokens": 2880413536054
-  },
-  {
-   "slug": "minimax/minimax-m3.1-flash",
-   "tokens": 2793995110226
+   "tokens": 3903260154687
   },
   {
    "slug": "mistralai/mistral-5-flash",
-   "tokens": 2629764883703
+   "tokens": 3065396552830
   },
   {
-   "slug": "anthropic/claude-sonnet-5.5",
-   "tokens": 2542534492715
+   "slug": "anthropic/claude-haiku-5.5",
+   "tokens": 2950157239729
+  },
+  {
+   "slug": "google/gemini-4-neon",
+   "tokens": 2833224813772
+  },
+  {
+   "slug": "typesafe/jev-1.14",
+   "tokens": 2741202187625
+  },
+  {
+   "slug": "typesafe/jev-1.13",
+   "tokens": 2692594838602
+  },
+  {
+   "slug": "minimax/minimax-m3.1-flash",
+   "tokens": 2564812731664
   },
   {
    "slug": "z-ai/glm-5.3",
-   "tokens": 2439625512604
+   "tokens": 2340105415674
   },
   {
-   "slug": "openai/gpt-6.2-sol",
-   "tokens": 2267503579278
+   "slug": "minimax/minimax-m4",
+   "tokens": 2316309910327
   },
   {
-   "slug": "qwen/qwen4-35b-a3b",
-   "tokens": 2163870426947
+   "slug": "anthropic/claude-sonnet-5.5",
+   "tokens": 2197103331259
   }
  ]
 }

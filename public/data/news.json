@@ -1,19 +1,37 @@
 {
- "asOf": "2026-12-25T16:13:28.000Z",
- "fetchedAt": "2026-12-25T18:44:20.598Z",
+ "asOf": "2026-12-26T00:25:10.000Z",
+ "fetchedAt": "2026-12-26T01:11:58.841Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
    "source": "Hacker News",
-   "title": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
-   "url": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/",
-   "date": "2026-12-25T16:13:28.000Z"
+   "title": "Bash is the only tool a coding agent needs",
+   "url": "https://ytimesy.com/blog/bash-only",
+   "date": "2026-12-26T00:25:10.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "date": "2026-12-25T23:25:29.000Z"
   },
   {
    "source": "Hacker News",
-   "title": "Inference Cooperative is AI under users' control",
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "date": "2026-12-25T19:58:31.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+   "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+   "date": "2026-12-25T17:35:19.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Inference Cooperative",
    "url": "https://docs.inference.coop/",
    "date": "2026-12-25T15:49:54.000Z"
   },
@@ -25,7 +43,7 @@
   },
   {
    "source": "Tom's Hardware",
-   "title": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory — residents complain about black smoke and heat, but gov’t leaves judgment call to developers, others",
+   "title": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory",
    "url": "https://www.tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others",
    "date": "2026-12-25T14:30:00.000Z"
   },
@@ -306,12 +324,6 @@
    "date": "2026-12-21T18:05:35.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "Proton takes on Google Translate with a privacy-focused translation service",
-   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-   "date": "2026-12-21T17:42:29.000Z"
-  },
-  {
    "source": "Ars Technica",
    "title": "PBS station learned “important lessons” after losing access to 50TB of data",
    "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
@@ -352,18 +364,6 @@
    "title": "AI taught robots to think. Now they need to learn to move.",
    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
    "date": "2026-12-15T08:24:23.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-   "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-   "date": "2026-12-14T21:38:06.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "VMware now requires “entitlement-verified logins” to access support articles",
-   "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
-   "date": "2026-12-11T21:21:37.000Z"
   }
  ]
 }
