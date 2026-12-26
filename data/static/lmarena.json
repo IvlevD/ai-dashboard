@@ -1,0 +1,29 @@
+{
+ "asOf": "2026-11-09", "status": "snapshot",
+ "source": "LMArena Text Arena — Overall (9,105,428 votes, 421 models)",
+ "sourceUrl": "https://lmarena.ai/leaderboard/text",
+ "note": "lmarena.ai sits behind a Cloudflare bot check, so the fetch script can't refresh it; values copied from the public leaderboard page.",
+ "items": [
+  {"rank":1,"model":"Gemini 4 Carbon (High)","org":"Google","license":"Proprietary","score":1526,"ci":10,"votes":4282,"preliminary":true},
+  {"rank":2,"model":"Gemini 4 Argon (High)","org":"Google","license":"Proprietary","score":1522,"ci":5,"votes":19787},
+  {"rank":3,"model":"Muse Wonder (Max)","org":"Meta","license":"Proprietary","score":1511,"ci":6,"votes":12032},
+  {"rank":4,"model":"Claude Opus 5.5 (High)","org":"Anthropic","license":"Proprietary","score":1506,"ci":6,"votes":15249},
+  {"rank":5,"model":"Claude Fable 5 (High)","org":"Anthropic","license":"Proprietary","score":1504,"ci":4,"votes":45524},
+  {"rank":6,"model":"Claude Opus 4.6 (High)","org":"Anthropic","license":"Proprietary","score":1503,"ci":3,"votes":84424},
+  {"rank":7,"model":"Claude Fable 5.1 (Max)","org":"Anthropic","license":"Proprietary","score":1503,"ci":6,"votes":20087},
+  {"rank":8,"model":"Claude Opus 4.7 (High)","org":"Anthropic","license":"Proprietary","score":1501,"ci":4,"votes":64308},
+  {"rank":9,"model":"Gemini 3.8 Flash (High)","org":"Google","license":"Proprietary","score":1497,"ci":4,"votes":61143,"preliminary":true},
+  {"rank":10,"model":"Claude Opus 4.6","org":"Anthropic","license":"Proprietary","score":1496,"ci":3,"votes":89228},
+  {"rank":11,"model":"Muse Spark 1.3 (Max)","org":"Meta","license":"Proprietary","score":1496,"ci":5,"votes":26111},
+  {"rank":12,"model":"Claude Opus 4.7","org":"Anthropic","license":"Proprietary","score":1494,"ci":4,"votes":65369},
+  {"rank":13,"model":"Muse Spark 1.2 (xHigh)","org":"Meta","license":"Proprietary","score":1493,"ci":6,"votes":15004},
+  {"rank":14,"model":"Muse Spark 1.1","org":"Meta","license":"Proprietary","score":1491,"ci":4,"votes":45562},
+  {"rank":15,"model":"Claude Opus 5 (High)","org":"Anthropic","license":"Proprietary","score":1490,"ci":4,"votes":73697},
+  {"rank":19,"model":"Kimi K3 (Max)","org":"Moonshot","license":"Kimi K3 license","score":1487,"ci":4,"votes":40867,"open":true},
+  {"rank":26,"model":"GLM-5.3 (Max)","org":"Z.ai","license":"MIT","score":1483,"ci":5,"votes":31017,"open":true},
+  {"rank":30,"model":"MiMo-V2.6-Pro","org":"Xiaomi","license":"MIT","score":1480,"ci":9,"votes":4066,"open":true},
+  {"rank":37,"model":"DeepSeek-V4.1-Flash (Max)","org":"DeepSeek","license":"MIT","score":1475,"ci":6,"votes":13580,"open":true},
+  {"rank":78,"model":"Gemma 4 31B","org":"Google","license":"Apache 2.0","score":1452,"ci":7,"votes":6130,"open":true},
+  {"rank":112,"model":"Qwen3.8-27B","org":"Alibaba","license":"Apache 2.0","score":1433,"ci":5,"votes":32659,"open":true}
+ ]
+}
