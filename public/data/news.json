@@ -1,25 +1,61 @@
 {
- "asOf": "2026-12-27T13:00:00.000Z",
- "fetchedAt": "2026-12-27T13:18:33.069Z",
+ "asOf": "2026-12-27T19:32:22.000Z",
+ "fetchedAt": "2026-12-27T19:48:24.842Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
-   "source": "Tom's Hardware",
-   "title": "Save up to $1,000 on RTX 50-series gaming laptops over the holidays — Intel and AMD deals start at $899.99",
-   "url": "https://www.tomshardware.com/laptops/gaming-laptops/save-up-to-usd1-000-on-rtx-50-series-gaming-laptops-over-the-holidays-intel-and-amd-deals-start-at-usd899-99",
-   "date": "2026-12-27T13:00:00.000Z"
+   "source": "TechCrunch AI",
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "date": "2026-12-27T19:32:22.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Things AI won't do in 2027",
+   "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+   "date": "2026-12-27T19:18:59.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "date": "2026-12-27T17:00:00.000Z"
   },
   {
    "source": "Tom's Hardware",
-   "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software — claims up to 7.86 times the energy efficiency of Nvidia’s RTX PRO 6000, though it has only run on FPGAs",
+   "title": "Japan’s word of the year is slang for someone who lost their job because of AI",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
+   "date": "2026-12-27T16:05:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "date": "2026-12-27T15:01:07.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+   "date": "2026-12-27T14:00:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "date": "2026-12-27T13:29:24.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software",
    "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
    "date": "2026-12-27T12:40:00.000Z"
   },
   {
    "source": "Tom's Hardware",
-   "title": "Indie dev runs full neural path tracing at 60 FPS on an RTX 4070 — Neushade engine shades 3D scenes with tiny 10,000-weight neural networks",
+   "title": "Indie dev runs full neural path tracing at 60 FPS on an RTX 4070",
    "url": "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks",
    "date": "2026-12-27T11:20:00.000Z"
   },
@@ -42,12 +78,6 @@
    "date": "2026-12-26T21:30:32.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Save $400 on an RTX 5060 Ti 16GB prebuilt gaming PC – complete liquid-cooled Micro-ATX rig with 32GB DDR5, 1TB SSD and 20-Core Intel Core Ultra 7 260K",
-   "url": "https://www.tomshardware.com/pc-components/save-usd400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-complete-liquid-cooled-micro-atx-rig-with-32gb-ddr5-1tb-ssd-and-20-core-intel-core-ultra-7-260k",
-   "date": "2026-12-26T20:00:00.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
@@ -55,39 +85,15 @@
   },
   {
    "source": "Tom's Hardware",
-   "title": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card",
+   "title": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD",
    "url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
    "date": "2026-12-26T17:30:00.000Z"
   },
   {
    "source": "Tom's Hardware",
-   "title": "Start your AMD gaming build off right by saving $184 with this three-item bundle – speedy Ryzen 7 7800X3D CPU, 32GB V-Color DDR5-6000, and quality Asus TUF X870E motherboard at a discount",
+   "title": "Start your AMD gaming build off right by saving $184 with this three-item bundle",
    "url": "https://www.tomshardware.com/pc-components/start-your-amd-gaming-build-off-right-by-saving-usd184-with-this-three-item-bundle-speedy-ryzen-7-7800x3d-cpu-32gb-v-color-ddr5-6000-and-quality-asus-tuf-x870e-motherboard-at-a-discount",
    "date": "2026-12-26T16:30:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-   "date": "2026-12-26T16:19:19.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
-   "date": "2026-12-26T14:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "China threatens shutdowns and 10x fines for rare earth quota violators as it girds for retaliation against US chip curbs",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply",
-   "date": "2026-12-26T13:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’",
-   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
-   "date": "2026-12-26T12:15:00.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -270,18 +276,6 @@
    "date": "2026-12-21T21:35:40.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "Google blames &#8216;editorial lapse&#8217; for deleted blog post on AI search and traffic declines",
-   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-   "date": "2026-12-21T20:14:47.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-   "date": "2026-12-21T19:30:00.000Z"
-  },
-  {
    "source": "MIT Tech Review AI",
    "title": "Why biologists sense an AI reckoning ahead",
    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
@@ -364,6 +358,12 @@
    "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
    "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
    "date": "2026-12-03T19:28:02.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Forget the hyperbole. Here&#039;s what Anthropic&#039;s encryption paper really means.",
+   "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+   "date": "2026-12-01T19:17:08.000Z"
   }
  ]
 }
