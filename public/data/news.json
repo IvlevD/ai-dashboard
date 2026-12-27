@@ -1,27 +1,39 @@
 {
- "asOf": "2026-12-27T04:25:33.000Z",
- "fetchedAt": "2026-12-27T05:46:23.638Z",
+ "asOf": "2026-12-27T13:00:00.000Z",
+ "fetchedAt": "2026-12-27T13:18:33.069Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
-   "source": "Hacker News",
-   "title": "New Model Decay",
-   "url": "https://jeremycai.com/writing/new-model-decay",
-   "date": "2026-12-27T04:25:33.000Z"
+   "source": "Tom's Hardware",
+   "title": "Save up to $1,000 on RTX 50-series gaming laptops over the holidays — Intel and AMD deals start at $899.99",
+   "url": "https://www.tomshardware.com/laptops/gaming-laptops/save-up-to-usd1-000-on-rtx-50-series-gaming-laptops-over-the-holidays-intel-and-amd-deals-start-at-usd899-99",
+   "date": "2026-12-27T13:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software — claims up to 7.86 times the energy efficiency of Nvidia’s RTX PRO 6000, though it has only run on FPGAs",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
+   "date": "2026-12-27T12:40:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Indie dev runs full neural path tracing at 60 FPS on an RTX 4070 — Neushade engine shades 3D scenes with tiny 10,000-weight neural networks",
+   "url": "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks",
+   "date": "2026-12-27T11:20:00.000Z"
   },
   {
    "source": "Hacker News",
-   "title": "OSAI Defense: AI You Control, Not AI That Controls You",
-   "url": "https://osaidefense.org/",
-   "date": "2026-12-27T04:16:32.000Z"
+   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+   "url": "https://www.nippon.com/en/articles/-/58275",
+   "date": "2026-12-27T09:16:39.000Z"
   },
   {
    "source": "Hacker News",
-   "title": "Ask HN: How Would AI Smell?",
-   "url": "https://news.ycombinator.com/item?id=51069669",
-   "date": "2026-12-27T02:48:26.000Z"
+   "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+   "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+   "date": "2026-12-27T04:46:00.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -82,30 +94,6 @@
    "title": "2026 was the year AI pace-quitting became a thing",
    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
    "date": "2026-12-25T23:25:29.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others",
-   "date": "2026-12-25T14:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow",
-   "date": "2026-12-25T13:29:07.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "AI lab crams an entire text-to-speech AI into a 2,795-byte QR code",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download",
-   "date": "2026-12-25T13:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Trump to sign sweeping AI chip and tool export bill despite economic warnings",
-   "url": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures",
-   "date": "2026-12-25T12:37:27.000Z"
   },
   {
    "source": "The Verge AI",
@@ -364,6 +352,18 @@
    "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
    "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
    "date": "2026-12-09T19:24:38.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Microsoft president says AI models converse using \"language\" humans don&#039;t understand",
+   "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+   "date": "2026-12-08T19:44:47.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+   "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+   "date": "2026-12-03T19:28:02.000Z"
   }
  ]
 }
