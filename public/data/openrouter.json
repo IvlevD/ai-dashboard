@@ -1,81 +1,81 @@
 {
- "asOf": "2026-12-27T19:48:23.417Z",
- "fetchedAt": "2026-12-27T19:48:23.417Z",
+ "asOf": "2026-12-28T01:06:17.034Z",
+ "fetchedAt": "2026-12-28T01:06:17.034Z",
  "status": "live",
  "source": "OpenRouter rankings — top models by tokens (week view)",
  "sourceUrl": "https://openrouter.ai/rankings",
  "items": [
   {
    "slug": "deepseek/deepseek-v4.1-flash",
-   "tokens": 150511605624247
+   "tokens": 157222179489648
   },
   {
    "slug": "tencent/hy4.1-flash",
-   "tokens": 9635954920416
+   "tokens": 13892253605303
   },
   {
    "slug": "openai/gpt-6-luna",
-   "tokens": 7385070822495
+   "tokens": 7688855613461
   },
   {
    "slug": "z-ai/glm-5.3-flash",
-   "tokens": 6539245581102
+   "tokens": 6519329244249
   },
   {
    "slug": "meta/muse-ember-1.1",
-   "tokens": 6477328426112
-  },
-  {
-   "slug": "anthropic/claude-opus-5.5",
-   "tokens": 5222135541453
+   "tokens": 6506001847929
   },
   {
    "slug": "moonshotai/kimi-k3.1-pro",
-   "tokens": 5160088103136
+   "tokens": 5195881970081
   },
   {
-   "slug": "tencent/hy4-flash",
-   "tokens": 4167548256434
+   "slug": "anthropic/claude-opus-5.5",
+   "tokens": 4977604922353
   },
   {
    "slug": "nvidia/nemotron-3.5-super-vl",
-   "tokens": 3754461125890
+   "tokens": 3561376323283
+  },
+  {
+   "slug": "tencent/hy4-flash",
+   "tokens": 3484085877064
   },
   {
    "slug": "mistralai/mistral-5-flash",
-   "tokens": 3220327755026
+   "tokens": 3119000719131
   },
   {
    "slug": "anthropic/claude-haiku-5.5",
-   "tokens": 2873538472527
+   "tokens": 2895885996354
   },
   {
    "slug": "google/gemini-4-neon",
-   "tokens": 2704496887251
+   "tokens": 2728880993604
   },
   {
    "slug": "typesafe/jev-1.13",
-   "tokens": 2631639370490
+   "tokens": 2560010439232
   },
   {
    "slug": "minimax/minimax-m3.1-flash",
-   "tokens": 2498497891254
-  },
-  {
-   "slug": "minimax/minimax-m4",
-   "tokens": 2417785873156
+   "tokens": 2464409327348
   },
   {
    "slug": "z-ai/glm-5.3",
-   "tokens": 2398981645366
+   "tokens": 2395413415670
   },
   {
-   "slug": "typesafe/jev-1.14",
-   "tokens": 2364549424355
+   "slug": "minimax/minimax-m4",
+   "tokens": 2308653304411
+  },
+  {
+   "slug": "perplexity/pplx-decider-v1.3",
+   "tokens": 2298834644339
   },
   {
    "slug": "qwen/qwen4-35b-a3b",
-   "tokens": 2152182429229
+   "tokens": 2125451605529
   }
  ]
 }

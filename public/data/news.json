@@ -1,10 +1,28 @@
 {
- "asOf": "2026-12-27T19:32:22.000Z",
- "fetchedAt": "2026-12-27T19:48:24.842Z",
+ "asOf": "2026-12-27T23:20:28.000Z",
+ "fetchedAt": "2026-12-28T01:06:18.516Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "Tom's Hardware",
+   "title": "Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress",
+   "date": "2026-12-27T23:20:28.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "date": "2026-12-27T22:15:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "US AI Compute to More Than Quintuple by 2028",
+   "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+   "date": "2026-12-27T21:24:28.000Z"
+  },
   {
    "source": "TechCrunch AI",
    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -13,9 +31,9 @@
   },
   {
    "source": "Hacker News",
-   "title": "Things AI won't do in 2027",
-   "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
-   "date": "2026-12-27T19:18:59.000Z"
+   "title": "AI debt insurance cost surges to record level",
+   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+   "date": "2026-12-27T19:28:49.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -28,12 +46,6 @@
    "title": "Japan’s word of the year is slang for someone who lost their job because of AI",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
    "date": "2026-12-27T16:05:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-   "date": "2026-12-27T15:01:07.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -66,12 +78,6 @@
    "date": "2026-12-27T09:16:39.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-   "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-   "date": "2026-12-27T04:46:00.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
@@ -88,12 +94,6 @@
    "title": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD",
    "url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
    "date": "2026-12-26T17:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Start your AMD gaming build off right by saving $184 with this three-item bundle",
-   "url": "https://www.tomshardware.com/pc-components/start-your-amd-gaming-build-off-right-by-saving-usd184-with-this-three-item-bundle-speedy-ryzen-7-7800x3d-cpu-32gb-v-color-ddr5-6000-and-quality-asus-tuf-x870e-motherboard-at-a-discount",
-   "date": "2026-12-26T16:30:00.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -270,12 +270,6 @@
    "date": "2026-12-21T21:55:48.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-   "date": "2026-12-21T21:35:40.000Z"
-  },
-  {
    "source": "MIT Tech Review AI",
    "title": "Why biologists sense an AI reckoning ahead",
    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
@@ -364,6 +358,12 @@
    "title": "Forget the hyperbole. Here&#039;s what Anthropic&#039;s encryption paper really means.",
    "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
    "date": "2026-12-01T19:17:08.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "VMware migration reduces Romanoff Renovations&#039; IT costs by 40 percent",
+   "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+   "date": "2026-11-30T23:29:26.000Z"
   }
  ]
 }
