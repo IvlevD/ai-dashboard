@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-27",
- "fetchedAt": "2026-12-28T01:06:36.026Z",
+ "fetchedAt": "2026-12-28T11:31:50.142Z",
  "status": "live",
  "source": "GPU Sold — US eBay sold-listing medians, shipping included",
  "sourceUrl": "https://gpusold.com/",
@@ -2328,7 +2328,7 @@
     [
      "2026-12-27",
      1700,
-     185
+     190
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-3090-24"
@@ -4067,15 +4067,15 @@
    "kind": "consumer",
    "vram": 16,
    "median": null,
-   "lastTape": 1006,
+   "lastTape": 1007,
    "lastDate": "2026-12-27",
    "range": [
-    896,
-    1075
+    907,
+    1081
    ],
    "sales": null,
    "windowDays": null,
-   "change7d": -1.9,
+   "change7d": -1.8,
    "history": [
     [
      "2026-04-21",
@@ -5024,13 +5024,13 @@
     ],
     [
      "2026-12-26",
-     1005,
-     24
+     1006,
+     25
     ],
     [
      "2026-12-27",
-     1006,
-     25
+     1007,
+     24
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-4070-ti-super"
@@ -5798,7 +5798,7 @@
    "lastTape": 3200,
    "lastDate": "2026-12-27",
    "range": [
-    3064,
+    3060,
     3300
    ],
    "sales": null,
@@ -6528,7 +6528,7 @@
     [
      "2026-12-27",
      3200,
-     67
+     69
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-4090-24"
@@ -8067,15 +8067,15 @@
    "kind": "consumer",
    "vram": 16,
    "median": null,
-   "lastTape": 1306,
+   "lastTape": 1307,
    "lastDate": "2026-12-27",
    "range": [
-    1286,
+    1290,
     1350
    ],
    "sales": null,
    "windowDays": null,
-   "change7d": -3.3,
+   "change7d": -3.2,
    "history": [
     [
      "2026-03-28",
@@ -8924,23 +8924,23 @@
     ],
     [
      "2026-12-24",
-     1318,
-     87
+     1319,
+     86
     ],
     [
      "2026-12-25",
-     1316,
-     81
+     1317,
+     80
     ],
     [
      "2026-12-26",
      1311,
-     83
+     82
     ],
     [
      "2026-12-27",
-     1306,
-     75
+     1307,
+     74
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-5070-ti"
@@ -22009,15 +22009,15 @@
    "kind": "mining",
    "vram": 64,
    "median": null,
-   "lastTape": 4440,
+   "lastTape": 4870,
    "lastDate": "2026-12-27",
    "range": [
-    3710,
-    5114
+    3720,
+    5085
    ],
    "sales": null,
    "windowDays": null,
-   "change7d": -11.2,
+   "change7d": -2.6,
    "history": [
     [
      "2026-08-28",
@@ -22581,8 +22581,8 @@
     ],
     [
      "2026-12-27",
-     4440,
-     18
+     4870,
+     19
     ]
    ],
    "url": "https://gpusold.com/gpu/cmp-170hx",
