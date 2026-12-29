@@ -1,21 +1,111 @@
 {
- "asOf": "2026-12-29T05:47:47.000Z",
- "fetchedAt": "2026-12-29T07:08:53.828Z",
+ "asOf": "2026-12-29T16:06:35.000Z",
+ "fetchedAt": "2026-12-29T17:16:21.050Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
-   "source": "Hacker News",
-   "title": "AI Is Making Everything Sound the Same",
-   "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
-   "date": "2026-12-29T05:47:47.000Z"
+   "source": "Tom's Hardware",
+   "title": "Soaring PC hardware prices fuel workplace GPU, RAM, and SSD hardware theft in South Korea — $128,000 SK hynix RAM heist, stolen battery-plant SSDs, and warehouse GPU theft detailed",
+   "url": "https://www.tomshardware.com/pc-components/ram/soaring-pc-hardware-prices-fuel-workplace-gpu-ram-and-ssd-hardware-theft-in-south-korea-usd128-000-sk-hynix-ram-heist-stolen-battery-plant-ssds-and-warehouse-gpu-theft-detailed",
+   "date": "2026-12-29T16:06:35.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Nvidia&#8217;s biggest startup bets since 2023, from AI labs to robots",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "date": "2026-12-29T16:05:00.000Z"
   },
   {
    "source": "Hacker News",
-   "title": "Every \"rogue AI\" incident was prompted to go rogue",
-   "url": "https://emeraldbook.org/news/dec-2526-2/",
-   "date": "2026-12-29T04:13:21.000Z"
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "url": "https://github.com/simeronAI/marlin",
+   "date": "2026-12-29T15:45:09.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "date": "2026-12-29T15:45:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+   "date": "2026-12-29T15:18:47.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Hobbyists run neural networks and DOOM inside 1985's Super Mario Bros. game — controller-only memory exploit injects code right into NES RAM",
+   "url": "https://www.tomshardware.com/software/programming/hobbyists-run-neural-networks-and-doom-inside-1985s-super-mario-bros-game-controller-only-memory-exploit-injects-code-right-into-nes-ram",
+   "date": "2026-12-29T14:46:22.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+   "url": "https://kantiai.com/",
+   "date": "2026-12-29T14:34:56.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+   "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+   "date": "2026-12-29T14:26:54.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "date": "2026-12-29T14:16:35.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Big Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers — Anthropic, OpenAI, and Meta ramp up local outreach amid over 500 bans and moratoriums",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/big-tech-offers-up-to-usd295-000-a-year-salaries-for-community-managers-to-win-over-residents-near-data-centers-anthropic-openai-and-meta-ramp-up-local-outreach-amid-over-500-bans-and-moratoriums",
+   "date": "2026-12-29T14:15:49.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "PlayStation has been training AI on your personal data for months",
+   "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "date": "2026-12-29T13:57:14.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Claude’s office suite is a logical step toward workplace slopification",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "date": "2026-12-29T13:00:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "A guide to Congress’ big plans for Big Tech",
+   "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "date": "2026-12-29T13:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Researchers stand 48 DRAM dies on edge, aim to put 336GB of memory directly atop a GPU",
+   "url": "https://www.tomshardware.com/pc-components/dram/researchers-stand-48-dram-dies-on-edge-aim-to-put-336gb-of-memory-directly-atop-a-gpu-rivals-hbm4e-without-tsvs-targets-84gb-and-3-1-tb-s-per-stack-at-less-than-half-the-energy",
+   "date": "2026-12-29T12:30:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+   "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+   "date": "2026-12-29T11:37:46.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "date": "2026-12-29T11:12:53.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU",
+   "url": "https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries",
+   "date": "2026-12-29T11:00:00.000Z"
   },
   {
    "source": "Hacker News",
@@ -25,27 +115,15 @@
   },
   {
    "source": "Hacker News",
-   "title": "Inference Cooperative",
-   "url": "https://inference.coop/",
-   "date": "2026-12-29T00:18:46.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Progress in the slow removal of high memory",
-   "url": "https://lwn.net/Articles/1111617/",
-   "date": "2026-12-28T23:09:32.000Z"
+   "title": "The Accidental Fedora Packager: How One SSH Agent Turned into Twenty Packages",
+   "url": "https://hofstede.it/the-accidental-fedora-packager-how-one-ssh-agent-turned-into-twenty-packages/",
+   "date": "2026-12-29T00:58:12.000Z"
   },
   {
    "source": "TechCrunch AI",
    "title": "AI&#8217;s gift to workers in 2027 could be more security holes to patch",
    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
    "date": "2026-12-28T22:30:28.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Show HN: Stem Fission, a new music source separation model",
-   "url": "https://github.com/facebookresearch/stem-fission",
-   "date": "2026-12-28T21:28:47.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -67,7 +145,7 @@
   },
   {
    "source": "Tom's Hardware",
-   "title": "AI-powered traffic lights cause gridlock in Montréal suburb during holiday shopping rush — city officials claim traffic volume overwhelmed system undergoing pilot program",
+   "title": "AI-powered traffic lights cause gridlock in Montréal suburb during holiday shopping rush",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program",
    "date": "2026-12-28T20:00:00.000Z"
   },
@@ -114,42 +192,6 @@
    "date": "2026-12-28T15:13:10.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
-   "date": "2026-12-28T15:05:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Early Linux 7.5 benchmarks deliver up to 35% gains on AMD Strix Halo",
-   "url": "https://www.tomshardware.com/software/linux/early-linux-7-5-benchmarks-deliver-up-to-35-percent-gains-on-amd-strix-halo-synthetic-system-workloads-lead-while-lighter-games-see-a-3-percent-bump",
-   "date": "2026-12-28T14:50:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Huawei's patent suggests a sanctions-swerving path to 1.4nm-class chip interconnects without EUV",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/huaweis-patent-suggests-a-sanctions-swerving-path-to-1-4nm-class-chip-interconnects-without-euv-even-dry-duv-scanners-could-theoretically-do-the-job-though-overlay-limits-and-yields-loom-large",
-   "date": "2026-12-28T14:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Early UK listings peg Intel's 144MB cache Nova Lake BFC CPUs at $500 to $713",
-   "url": "https://www.tomshardware.com/pc-components/cpus/early-uk-listings-peg-intels-144mb-cache-nova-lake-bfc-cpus-at-usd500-to-usd713-core-ultra-9-4970k-and-core-ultra-7-4870k-hint-at-higher-prices",
-   "date": "2026-12-28T14:10:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Nvidia’s AI chips now use more EUV capacity for memory than for GPU dies, by one estimate",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell",
-   "date": "2026-12-28T13:50:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Megaspeed, the embattled former Nvidia customer, charged by Singapore over claimed $162 million in AI server movements",
-   "url": "https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds",
-   "date": "2026-12-28T13:28:14.000Z"
-  },
-  {
    "source": "Ars Technica",
    "title": "2026 was the year that AI changed security forever",
    "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
@@ -168,34 +210,10 @@
    "date": "2026-12-28T12:30:00.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Mexico's AI server exports surpass vehicles for the first time as US shipments surge over 30%",
-   "url": "https://www.tomshardware.com/tech-industry/manufacturing/mexicos-ai-server-exports-surpass-vehicles-for-the-first-time-as-us-shipments-surge-over-30-percent-exports-to-us-hit-record-highs-as-mexico-doubles-down-on-server-assembly",
-   "date": "2026-12-28T12:30:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "US data center permits jumped 83% to 2,080 in 2026, tracker says",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/us-data-center-permits-jumped-83-percent-to-2-080-in-2026-tracker-says-nearly-half-were-in-virginia-where-the-busiest-county-has-paused-votes-on-new-projects",
-   "date": "2026-12-28T12:24:33.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Microsoft says 'no AI' went into its 'lifeless' Windows XP Bliss homage",
-   "url": "https://www.tomshardware.com/software/windows/microsoft-says-no-ai-went-into-its-lifeless-windows-xp-bliss-homage-if-its-not-your-thing-thats-perfectly-fine-says-vp-of-design-of-recreated-bliss-wallpaper",
-   "date": "2026-12-28T12:10:00.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "The AI race to where?",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
    "date": "2026-12-28T12:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Chinese GPU maker Moore Threads teases Lushan card with 15X gaming gains, 50X more ray tracing",
-   "url": "https://www.tomshardware.com/pc-components/gpus/chinese-gpu-maker-moore-threads-teases-lushan-card-with-15x-gaming-gains-50x-more-ray-tracing-brings-up-to-64-gb-of-memory-multi-frame-generation-and-directx-12-ultimate",
-   "date": "2026-12-28T11:50:00.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -264,24 +282,6 @@
    "date": "2026-12-24T15:00:00.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-   "date": "2026-12-24T13:08:03.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "The night sky is not your server farm",
-   "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-   "date": "2026-12-24T12:00:00.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-   "date": "2026-12-24T10:50:37.000Z"
-  },
-  {
    "source": "MIT Tech Review AI",
    "title": "AI is giving people an extreme case of future shock",
    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
@@ -324,12 +324,6 @@
    "date": "2026-12-23T16:43:29.000Z"
   },
   {
-   "source": "The Verge AI",
-   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-   "date": "2026-12-23T16:07:21.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
    "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
@@ -342,18 +336,6 @@
    "date": "2026-12-22T20:43:51.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-   "date": "2026-12-22T16:41:50.000Z"
-  },
-  {
-   "source": "TechCrunch AI",
-   "title": "Have your Muse talk to my Muse, and we&#8217;ll get something on the calendar",
-   "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-   "date": "2026-12-22T15:45:15.000Z"
-  },
-  {
    "source": "MIT Tech Review AI",
    "title": "AI in science: 5 existential questions, answered",
    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
@@ -364,6 +346,24 @@
    "title": "Why biologists sense an AI reckoning ahead",
    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
    "date": "2026-12-21T19:26:41.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+   "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+   "date": "2026-12-18T22:55:08.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+   "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+   "date": "2026-12-18T17:23:52.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "These 10 charts show what changed in AI in 2026",
+   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+   "date": "2026-12-17T09:40:09.000Z"
   }
  ]
 }
