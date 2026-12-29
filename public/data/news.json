@@ -1,10 +1,52 @@
 {
- "asOf": "2026-12-28T21:27:00.000Z",
- "fetchedAt": "2026-12-28T22:29:03.490Z",
+ "asOf": "2026-12-29T05:47:47.000Z",
+ "fetchedAt": "2026-12-29T07:08:53.828Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "Hacker News",
+   "title": "AI Is Making Everything Sound the Same",
+   "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+   "date": "2026-12-29T05:47:47.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Every \"rogue AI\" incident was prompted to go rogue",
+   "url": "https://emeraldbook.org/news/dec-2526-2/",
+   "date": "2026-12-29T04:13:21.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Removing a fraud prevention test from Claude",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "date": "2026-12-29T01:18:53.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Inference Cooperative",
+   "url": "https://inference.coop/",
+   "date": "2026-12-29T00:18:46.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Progress in the slow removal of high memory",
+   "url": "https://lwn.net/Articles/1111617/",
+   "date": "2026-12-28T23:09:32.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "AI&#8217;s gift to workers in 2027 could be more security holes to patch",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "date": "2026-12-28T22:30:28.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Stem Fission, a new music source separation model",
+   "url": "https://github.com/facebookresearch/stem-fission",
+   "date": "2026-12-28T21:28:47.000Z"
+  },
   {
    "source": "TechCrunch AI",
    "title": "Can a word-guessing game keep AI under control?",
@@ -13,13 +55,7 @@
   },
   {
    "source": "Hacker News",
-   "title": "Fraude – Anthropic Wall of Shame",
-   "url": "https://edison-land.github.io/fraude/?lang=en",
-   "date": "2026-12-28T20:39:57.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Check if Claude's trojan ran on your device",
+   "title": "Check if Claude Desktop's hidden device check ran on your computer",
    "url": "https://github.com/LayoutXML/Umber-Finch-check",
    "date": "2026-12-28T20:36:56.000Z"
   },
@@ -28,12 +64,6 @@
    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
    "date": "2026-12-28T20:33:01.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
-   "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
-   "date": "2026-12-28T20:15:36.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -130,12 +160,6 @@
    "title": "I’m ready to hand my inbox over to AI",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
    "date": "2026-12-28T13:00:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Anthropic is stealing researchers' work and banning their accounts?",
-   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-   "date": "2026-12-28T12:36:17.000Z"
   },
   {
    "source": "The Verge AI",
@@ -330,12 +354,6 @@
    "date": "2026-12-22T15:45:15.000Z"
   },
   {
-   "source": "TechCrunch AI",
-   "title": "Are we in the middle of the next crypto war?",
-   "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-   "date": "2026-12-22T15:00:00.000Z"
-  },
-  {
    "source": "MIT Tech Review AI",
    "title": "AI in science: 5 existential questions, answered",
    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
@@ -346,24 +364,6 @@
    "title": "Why biologists sense an AI reckoning ahead",
    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
    "date": "2026-12-21T19:26:41.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "PBS station learned “important lessons” after losing access to 50TB of data",
-   "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-   "date": "2026-12-18T22:55:08.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-   "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-   "date": "2026-12-18T17:23:52.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "These 10 charts show what changed in AI in 2026",
-   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-   "date": "2026-12-17T09:40:09.000Z"
   }
  ]
 }
