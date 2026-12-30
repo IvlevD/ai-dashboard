@@ -6,7 +6,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { XMLParser } from 'fast-xml-parser';
-import { agentTooling, comfyVision } from './trend-panels.mjs';
+import { runTrendJob } from './trend-panels.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, 'public', 'data');
@@ -517,8 +517,8 @@ async function youtube() {
 }
 
 // ---------------- Trending orchestration / harnesses (GitHub stars gained, 7d) and ComfyUI vision models (HF trending) ----------------
-async function agentToolingJob() { return agentTooling(await readData('agent-tooling.json')); }
-async function comfyVisionJob() { return comfyVision(); }
+async function agentToolingJob() { return runTrendJob('agent-tooling.json'); }
+async function comfyVisionJob() { return runTrendJob('comfyui-vision.json'); }
 
 const only = process.argv.slice(2);
 const jobs = { 'stocks.json': stocks, 'news.json': news, 'youtube.json': youtube, 'hf-trending.json': hfTrending, 'hf-abliterated.json': hfAbliterated,

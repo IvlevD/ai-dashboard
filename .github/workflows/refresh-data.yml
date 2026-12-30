@@ -20,6 +20,8 @@ jobs:
         with: { node-version: 22, cache: npm }
       - run: npm ci
       - name: Fetch live data (failed sources keep their previous JSON)
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: npm run fetch
       - name: Build static site
         run: npm run build

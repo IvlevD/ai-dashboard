@@ -571,7 +571,7 @@ function comfyVisionPanel() {
   if (!d?.items?.length) { missing(el, 'ComfyUI model'); return; }
   body(el).innerHTML = trendTable(d.items, 'comfy');
   foot(el, [{ status: 'live', asOf: d.fetchedAt, src: 'Hugging Face trending score', url: d.sourceUrl, data: d }, { status: 'live', asOf: d.fetchedAt, src: 'Comfy-Org workflow templates', url: d.templatesUrl, data: d }],
-    `Image, video and vision models only, and only where ComfyUI support is verified: the weights are loaded by an official open-source ComfyUI template (hosted partner-API templates excluded) or published by Comfy-Org. ${d.verifiedModels ?? '—'} verified repos checked across ${d.templatesChecked ?? '—'} templates. Community fine-tunes not referenced by an official template are left out.`);
+    `Ranked by Hugging Face trending score, window: current snapshot at fetch time (no fixed window published). Downloads: last 30 days. Image, video and vision models only, and only where ComfyUI support is verified: the weights are loaded by an official open-source ComfyUI template (hosted partner-API templates excluded) or published by Comfy-Org. ${d.verifiedModels ?? '—'} verified repos checked across ${d.templatesChecked ?? '—'} templates. Community fine-tunes not referenced by an official template are left out.`);
 }
 
 // ------------------------------------------------------------------ boot

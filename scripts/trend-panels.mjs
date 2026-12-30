@@ -1,3 +1,7 @@
+import { fork } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+
 // Trending orchestration software, trending agent harnesses, and ComfyUI vision models.
 // Orchestration / harnesses: ranked by GitHub stars gained in the last 7 UTC days (today included, partial),
 //   from GitHub's stargazer history endpoint (GET /repos/{owner}/{repo}/stargazers/history).
@@ -7,17 +11,8 @@ const UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Geck
 const now = () => new Date().toISOString();
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const DAY = 864e5;
-
-async function getJSON(url, headers = {}, timeout = 30000) {
-  const res = await fetch(url, { headers: { 'user-agent': UA, accept: '*/*', ...headers }, signal: AbortSignal.timeout(timeout), redirect: 'follow' });
-  if (!res.ok) { const e = new Error(res.status + ' ' + url); e.status = res.status; e.headers = res.headers; throw e; }
-  return res.json();
-}
-async function getText(url, timeout = 30000) {
-  const res = await fetch(url, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(timeout), redirect: 'follow' });
-  if (!res.ok) throw new Error(res.status + ' ' + url);
-  return res.text();
-}
+const MAX_RETRY_WAIT = 5000;
+const MAX_TOTAL_RETRY_WAIT = 20000;
 
 // ------------------------------------------------------------------ GitHub
 function ghHeaders() {
@@ -25,22 +20,73 @@ function ghHeaders() {
   return { accept: 'application/vnd.github+json', 'x-github-api-version': '2022-11-28', ...(tok ? { authorization: 'Bearer ' + tok } : {}) };
 }
 const ghAuthed = !!(process.env.GITHUB_TOKEN || process.env.GH_TOKEN);
-async function gh(pathname) {
-  for (let attempt = 0; attempt < 3; attempt++) {
-    try { return await getJSON('https://api.github.com' + pathname, ghHeaders()); }
-    catch (e) {
-      if (e.status === 404) throw e;
-      const limited = e.status === 403 || e.status === 429;
-      if (limited && attempt < 2) {
-        const reset = +(e.headers?.get('x-ratelimit-reset') || 0) * 1000;
-        const wait = Math.min(Math.max(reset - Date.now(), 2000), 65000);
-        console.warn('  github rate limited on ' + pathname + '; waiting ' + Math.round(wait / 1000) + 's');
-        await sleep(wait);
-        continue;
+let ghRequests = 0;
+let ghStopped = null;
+const ghLimits = {};
+const retryBudget = { github: 0, other: 0 };
+
+async function retrying(url, headers = {}, timeout = 20000, kind = 'json', bucket = 'other') {
+  for (let attempt = 0; ; attempt++) {
+    try {
+      const res = await fetch(url, { headers: { 'user-agent': UA, accept: '*/*', ...headers }, signal: AbortSignal.timeout(timeout), redirect: 'follow' });
+      if (!res.ok) {
+        let detail = '';
+        try { const body = JSON.parse(await res.text()); detail = String(body.message || body.error || ''); } catch {}
+        const e = new Error(res.status + ' ' + url + (detail ? ' (' + detail.slice(0, 160) + ')' : ''));
+        e.status = res.status; e.headers = res.headers; e.detail = detail;
+        throw e;
       }
-      throw e;
+      if (bucket === 'github') {
+        ghRequests++;
+        const remaining = res.headers.get('x-ratelimit-remaining');
+        if (remaining != null) ghLimits[res.headers.get('x-ratelimit-resource') || 'core'] = { limit: +(res.headers.get('x-ratelimit-limit') || 0), remaining: +remaining };
+      }
+      return kind === 'json' ? await res.json() : await res.text();
+    } catch (e) {
+      const limited = isRateLimit(e);
+      const transient = e.status ? e.status >= 500 || e.status === 408
+        : e.name === 'TimeoutError' || e.name === 'AbortError' || e instanceof TypeError;
+      if ((!limited && !transient) || attempt >= 2) throw e;
+      let wait = 1000 * (attempt + 1);
+      const retryAfter = e.headers?.get('retry-after');
+      if (retryAfter) {
+        const n = Number(retryAfter);
+        wait = Number.isFinite(n) ? n * 1000 : Date.parse(retryAfter) - Date.now();
+      } else if (limited && e.headers?.get('x-ratelimit-remaining') === '0') {
+        const reset = +(e.headers?.get('x-ratelimit-reset') || 0) * 1000;
+        if (reset) wait = reset - Date.now();
+      }
+      if (!Number.isFinite(wait)) throw e;
+      wait = Math.max(0, wait);
+      // Never wait longer than the cap, and never retry before the server allows it.
+      if (wait > MAX_RETRY_WAIT || retryBudget[bucket] + wait > MAX_TOTAL_RETRY_WAIT) throw e;
+      retryBudget[bucket] += wait;
+      console.warn('  retrying ' + url.replace('https://api.github.com', '') + ' after ' + (e.status || e.name) + '; waiting ' + wait / 1000 + 's');
+      await sleep(wait);
     }
   }
+}
+function isRateLimit(e) {
+  if (e.status === 429) return true;
+  return e.status === 403 && (e.headers?.get('x-ratelimit-remaining') === '0' || !!e.headers?.get('retry-after') || /rate limit|abuse detection|secondary/i.test(e.detail || ''));
+}
+const getJSON = (url, headers = {}, timeout = 20000) => retrying(url, headers, timeout, 'json', 'other');
+const getText = (url, timeout = 20000) => retrying(url, {}, timeout, 'text', 'other');
+
+async function gh(pathname) {
+  if (ghStopped) throw ghStopped;
+  try { return await retrying('https://api.github.com' + pathname, ghHeaders(), 20000, 'json', 'github'); }
+  catch (e) {
+    // An exhausted quota or a denied token affects every repository.
+    if (isRateLimit(e) || e.status === 401 || e.status === 403) ghStopped = e;
+    throw e;
+  }
+}
+
+async function pool(list, n, fn) {
+  const out = new Array(list.length); let i = 0;
+  await Promise.all(Array.from({ length: n }, async () => { while (i < list.length) { const k = i++; out[k] = await fn(list[k], k); } }));
+  return out;
 }
 
 // Curated seeds. cat: 'orchestration' | 'harness'.
@@ -125,76 +171,105 @@ function classify(repo) {
   return null;
 }
 
-function dailySeries(history) {
+function dailySeries(history, endMs) {
+  const byDay = new Map();
+  for (const w of history) {
+    if (!w || !Number.isFinite(w.week) || !Array.isArray(w.days)) throw new Error('unrecognized star history');
+    w.days.forEach((d, i) => {
+      if (!Number.isFinite(d) || d < 0) throw new Error('invalid star history count');
+      byDay.set(new Date(w.week * 1000 + i * DAY).toISOString().slice(0, 10), d);
+    });
+  }
+  const keys = [...byDay.keys()].sort();
+  if (!keys.length) return [];
   const days = [];
-  for (const w of [...history].reverse()) w.days.forEach((d, i) => days.push([new Date(w.week * 1000 + i * DAY).toISOString().slice(0, 10), d]));
-  const today = new Date().toISOString().slice(0, 10);
-  return days.filter(([d]) => d <= today);
+  const last = Date.parse(new Date(endMs).toISOString().slice(0, 10) + 'T00:00:00Z');
+  for (let t = Date.parse(keys[0] + 'T00:00:00Z'); t <= last; t += DAY) {
+    const k = new Date(t).toISOString().slice(0, 10);
+    days.push([k, byDay.get(k) || 0]);
+  }
+  return days;
 }
 const sum = (arr) => arr.reduce((a, [, d]) => a + d, 0);
 
-async function repoTrend(fullName) {
+async function repoTrend(fullName, endMs) {
   const info = await gh('/repos/' + fullName);
+  if (info.archived) return { repo: info.full_name, archived: true };
   const hist = await gh('/repos/' + info.full_name + '/stargazers/history?per_page=30&page=1');
   if (!Array.isArray(hist) || !hist.length) throw new Error('empty star history');
-  const days = dailySeries(hist);
+  const days = dailySeries(hist, endMs);
+  if (!days.length) throw new Error('empty star history');
   const last7 = days.slice(-7);
   return {
     repo: info.full_name, url: info.html_url, stars: info.stargazers_count, description: info.description || '',
-    language: info.language || null, createdAt: info.created_at?.slice(0, 10) || null, archived: !!info.archived,
+    language: info.language || null, createdAt: info.created_at?.slice(0, 10) || null, archived: false,
     gained7d: sum(last7), gainedPrev7d: sum(days.slice(-14, -7)), gained28d: sum(days.slice(-28)),
     window: [last7[0]?.[0], last7.at(-1)?.[0]],
     daily: days.slice(-28).map(([d, n]) => [d, n]),
   };
 }
 
-export async function agentTooling(prev) {
+export async function agentTooling() {
+  const started = Date.now();
+  console.log('  GitHub authentication: ' + (ghAuthed ? 'token' : 'none (unauthenticated)'));
   const cands = new Map();
   for (const [repo, cat, name] of SEEDS) cands.set(repo.toLowerCase(), { repo, cat, name, discovered: false });
   let discovered = 0, queriesOk = 0;
-  for (const q of DISCOVERY) {
+  for (const [qi, q] of DISCOVERY.entries()) {
+    let j;
     try {
-      const j = await gh('/search/repositories?q=' + encodeURIComponent(q) + '&sort=stars&order=desc&per_page=40');
-      queriesOk++;
-      for (const r of j.items || []) {
-        const key = r.full_name.toLowerCase();
-        if (cands.has(key)) continue;
-        const cat = classify(r);
-        if (!cat) continue;
-        cands.set(key, { repo: r.full_name, cat, name: r.name, discovered: true });
-        discovered++;
-      }
-    } catch (e) { console.warn('  discovery', q, e.message); }
-    await sleep(ghAuthed ? 2200 : 6500);
-  }
-  const items = { orchestration: [], harness: [] };
-  const prevBy = new Map([...(prev?.items?.orchestration || []), ...(prev?.items?.harness || [])].map((x) => [x.repo.toLowerCase(), x]));
-  let ok = 0, failed = 0;
-  for (const c of cands.values()) {
-    try {
-      const t = await repoTrend(c.repo);
-      if (t.archived) continue;
-      items[c.cat].push({ ...t, name: c.name, discovered: c.discovered });
-      ok++;
-    } catch (e) {
-      failed++;
-      const p = prevBy.get(c.repo.toLowerCase());
-      if (p) items[c.cat].push({ ...p, stale: true, error: String(e.message).slice(0, 120) });
-      console.warn('  stars', c.repo, e.message);
+      j = await gh('/search/repositories?q=' + encodeURIComponent(q) + '&sort=stars&order=desc&per_page=40');
+      if (!Array.isArray(j?.items) || j.incomplete_results) throw new Error('incomplete GitHub search results');
+    } catch (e) { throw new Error('GitHub discovery failed for ' + q + ': ' + e.message); }
+    queriesOk++;
+    for (const r of j.items) {
+      const key = r.full_name.toLowerCase();
+      if (cands.has(key)) continue;
+      const cat = classify(r);
+      if (!cat) continue;
+      cands.set(key, { repo: r.full_name, cat, name: r.name, discovered: true });
+      discovered++;
     }
-    await sleep(150);
+    if (qi < DISCOVERY.length - 1) await sleep(ghAuthed ? 2200 : 6500);
   }
-  if (ok < Math.min(10, cands.size / 2)) throw new Error('GitHub star history failed for ' + failed + ' of ' + cands.size + ' repos');
+  const list = [...cands.values()];
+  const errors = [];
+  const trends = await pool(list, 4, async (c) => {
+    if (errors.length || ghStopped) return null;
+    try {
+      const t = await repoTrend(c.repo, started);
+      await sleep(50);
+      return t;
+    } catch (e) {
+      errors.push(c.repo + ': ' + e.message);
+      console.warn('  stars', c.repo, e.message);
+      return null;
+    }
+  });
+  console.log('  GitHub requests: ' + ghRequests + '; rate limits: ' + JSON.stringify(ghLimits));
+  if (errors.length) throw new Error('incomplete GitHub ranking; ' + errors[0]);
+  const items = { orchestration: [], harness: [] };
+  const seen = new Set();
+  list.forEach((c, i) => {
+    const t = trends[i];
+    if (!t) throw new Error('incomplete GitHub ranking');
+    if (t.archived || seen.has(t.repo.toLowerCase())) return;
+    seen.add(t.repo.toLowerCase());
+    items[c.cat].push({ ...t, name: c.name, discovered: c.discovered });
+  });
   for (const k of Object.keys(items)) {
+    if (!items[k].length) throw new Error('empty ' + k + ' ranking');
     items[k].sort((a, b) => b.gained7d - a.gained7d || b.stars - a.stars);
     items[k] = items[k].slice(0, 20).map((x, i) => ({ ...x, rank: i + 1 }));
   }
-  const win = [...items.orchestration, ...items.harness].find((x) => x.window?.[0])?.window || null;
+  const end = Date.parse(new Date(started).toISOString().slice(0, 10) + 'T00:00:00Z');
+  const win = [new Date(end - 6 * DAY).toISOString().slice(0, 10), new Date(end).toISOString().slice(0, 10)];
   return {
     asOf: now(), fetchedAt: now(), status: 'live',
     source: 'GitHub stargazer history (stars gained per day)', sourceUrl: 'https://docs.github.com/en/rest/activity/starring',
     metric: 'GitHub stars gained in the last 7 UTC days (today partial)', windowDays: 7, window: win,
-    candidates: cands.size, discovered, discoveryQueriesOk: queriesOk, failedRepos: failed, items,
+    candidates: cands.size, discovered, discoveryQueriesOk: queriesOk, failedRepos: 0, complete: true,
+    githubAuth: { authenticated: ghAuthed, requests: ghRequests, rateLimits: ghLimits }, items,
   };
 }
 
@@ -225,12 +300,6 @@ function modelType(id, pipeline, cats, titles) {
   return 'Image generation';
 }
 
-async function pool(list, n, fn) {
-  const out = new Array(list.length); let i = 0;
-  await Promise.all(Array.from({ length: n }, async () => { while (i < list.length) { const k = i++; out[k] = await fn(list[k], k); } }));
-  return out;
-}
-
 export async function comfyVision() {
   const raw = 'https://raw.githubusercontent.com/' + TEMPLATE_REPO + '/main/templates/';
   const index = JSON.parse(await getText(raw + 'index.json', 45000));
@@ -239,9 +308,10 @@ export async function comfyVision() {
   const wanted = templates.filter((t) => t.openSource !== false && !/^api_/.test(t.name) && VISION_CATEGORIES.has(t.category));
   const refs = new Map();
   let fetched = 0;
+  const templateErrors = [];
   await pool(wanted, 10, async (t) => {
     let txt;
-    try { txt = await getText(raw + encodeURIComponent(t.name) + '.json'); fetched++; } catch { return; }
+    try { txt = await getText(raw + encodeURIComponent(t.name) + '.json'); } catch (e) { templateErrors.push(t.name + ': ' + e.message); return; }
     const ids = new Set();
     // Only the weights a template actually loads as its model count (diffusion models, checkpoints, LoRAs, upscalers,
     // segmentation/depth loaders). Text encoders, VAEs and CLIP vision files are shared support files, not the model.
@@ -257,13 +327,15 @@ export async function comfyVision() {
       }
       Object.values(o).forEach(walk);
     };
-    try { walk(JSON.parse(txt)); } catch { return; }
+    try { walk(JSON.parse(txt)); } catch (e) { templateErrors.push(t.name + ': invalid template (' + e.message + ')'); return; }
+    fetched++;
     // Fallback for templates without model metadata: HF links whose path is a model folder.
     if (!ids.size) for (const mm of txt.matchAll(/huggingface\.co\/([A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+)\/resolve\/[^/]+\/(?:split_files\/)?(diffusion_models|checkpoints|loras|upscale_models|latent_upscale_models)\//g)) ids.add(mm[1]);
     for (const id of ids) { if (!refs.has(id)) refs.set(id, []); refs.get(id).push(t); }
   });
-  if (fetched < wanted.length * 0.8) throw new Error('only ' + fetched + '/' + wanted.length + ' ComfyUI templates fetched');
+  if (templateErrors.length || fetched !== wanted.length) throw new Error('incomplete ComfyUI templates: ' + fetched + '/' + wanted.length + '; ' + templateErrors[0]);
   const comfyOrg = await getJSON('https://huggingface.co/api/models?author=Comfy-Org&limit=200&sort=trendingScore&direction=-1');
+  if (!Array.isArray(comfyOrg)) throw new Error('invalid Comfy-Org model list');
   const cands = new Map();
   for (const [id, ts] of refs) cands.set(id, { id, templates: ts, comfyOrg: id.startsWith('Comfy-Org/') });
   for (const m of comfyOrg) {
@@ -276,8 +348,10 @@ export async function comfyVision() {
   const list = [...cands.values()];
   const infos = await pool(list, 8, async (c) => {
     try { return await getJSON('https://huggingface.co/api/models/' + c.id + '?expand%5B%5D=trendingScore&expand%5B%5D=downloads&expand%5B%5D=likes&expand%5B%5D=pipeline_tag&expand%5B%5D=tags&expand%5B%5D=createdAt'); }
-    catch (e) { return { err: String(e.message) }; }
+    catch (e) { return { err: String(e.message), status: e.status }; }
   });
+  const modelErrors = infos.flatMap((m, k) => !m || m.err ? [list[k].id + ': ' + (m?.err || 'missing response')] : []);
+  if (modelErrors.length) throw new Error('incomplete Hugging Face model data: ' + modelErrors.length + ' failed; ' + modelErrors[0]);
   const byCanon = new Map();
   list.forEach((c, k) => {
     const m = infos[k];
@@ -323,6 +397,64 @@ export async function comfyVision() {
     sourceUrl: 'https://huggingface.co/models?sort=trending',
     templatesUrl: 'https://github.com/' + TEMPLATE_REPO,
     metric: 'Hugging Face trending score', templatesChecked: fetched, verifiedModels: items.length,
+    window: { ranking: 'Current Hugging Face trending snapshot', downloadsDays: 30 },
+    complete: true,
     items: top,
   };
+}
+
+// ------------------------------------------------------------------ isolated, time-limited jobs
+// Each collector runs in its own process, which the parent kills at the deadline.
+// Only the parent writes data, and only after receiving a complete result.
+export const TREND_LIMITS_MS = { 'agent-tooling.json': 180000, 'comfyui-vision.json': 120000 };
+
+export function runTrendJob(name) {
+  const hard = TREND_LIMITS_MS[name];
+  if (!hard) return Promise.reject(new Error('unknown trend job ' + name));
+  const override = Number(process.env.TREND_TIMEOUT_MS);
+  const limit = override > 0 ? Math.min(hard, override) : hard;
+  const started = Date.now();
+  return new Promise((resolve, reject) => {
+    const child = fork(fileURLToPath(import.meta.url), ['--trend-worker', name], { stdio: ['ignore', 'inherit', 'inherit', 'ipc'] });
+    let settled = false;
+    let result = null, failure = null;
+    const finish = () => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer);
+      const durationMs = Date.now() - started;
+      console.log('  ' + name + ' took ' + (durationMs / 1000).toFixed(1) + 's');
+      if (failure) return reject(failure);
+      if (!result) return reject(new Error(name + ' worker exited without a result'));
+      const collectedBy = process.env.GITHUB_ACTIONS === 'true'
+        ? { environment: 'github-actions', runId: process.env.GITHUB_RUN_ID || null, runAttempt: process.env.GITHUB_RUN_ATTEMPT || null }
+        : { environment: 'local' };
+      resolve({ ...result, collectedBy, durationMs });
+    };
+    const timer = setTimeout(() => {
+      failure = new Error(name + ' timed out after ' + limit / 1000 + 's');
+      result = null;
+      child.kill('SIGKILL');
+    }, limit);
+    child.on('message', (m) => {
+      if (failure) return;
+      if (m?.error) failure = new Error(m.error);
+      else if (m?.data?.complete === true) result = m.data;
+      else failure = new Error(name + ' worker returned an incomplete result');
+    });
+    child.on('error', (e) => { failure = e; finish(); });
+    child.on('close', finish);
+  });
+}
+
+if (process.argv[2] === '--trend-worker' && process.send && process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  const name = process.argv[3];
+  try {
+    const fn = { 'agent-tooling.json': agentTooling, 'comfyui-vision.json': comfyVision }[name];
+    if (!fn) throw new Error('unknown trend worker ' + name);
+    const data = await fn();
+    process.send({ data }, () => process.exit(0));
+  } catch (e) {
+    process.send({ error: String(e?.message || e) }, () => process.exit(1));
+  }
 }

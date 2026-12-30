@@ -241,8 +241,8 @@ h1 .slash { color: var(--lime); text-shadow: 0 0 12px rgba(163,230,53,.6); }
 .tbl.trend td.name .pill { margin-left: 6px; }
 .tbl.trend .tp-type { margin-left: 0; white-space: nowrap; }
 .tbl.trend .tp-sup { max-width: 220px; overflow: hidden; text-overflow: ellipsis; }
-.tbl.trend .tp-sup a { color: var(--cyan); }
-.tbl.trend .tp-kind { display: block; font: var(--foot-size)/var(--foot-line) var(--mono); color: var(--dim); }
+.tbl.trend .tp-sup a { color: var(--cyan); display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tbl.trend .tp-kind { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: var(--foot-size)/var(--foot-line) var(--mono); color: var(--dim); }
 @media (max-width: 599px) { .tbl.trend .tp-sup { max-width: 150px; } }
 .tbl.trend { min-width: 560px; }
 .tbl.trend.comfy { min-width: 640px; }
@@ -251,4 +251,17 @@ h1 .slash { color: var(--lime); text-shadow: 0 0 12px rgba(163,230,53,.6); }
   #orch .tbl.trend, #harness .tbl.trend { min-width: 0; }
   #orch .tbl.trend td.name, #harness .tbl.trend td.name { max-width: 150px; }
   #orch .tbl.trend th, #orch .tbl.trend td, #harness .tbl.trend th, #harness .tbl.trend td { padding-left: 4px; padding-right: 4px; }
+}
+
+/* Keep the ComfyUI ranking visible on tablets and landscape phones. */
+@media (min-width: 600px) and (max-width: 1299px) {
+  #comfy .tbl.trend.comfy { table-layout: fixed; min-width: 0; width: 100%; }
+  #comfy .tbl.trend th, #comfy .tbl.trend td { padding-left: 4px; padding-right: 4px; overflow: hidden; text-overflow: ellipsis; }
+  #comfy .tbl.trend th:nth-child(1) { width: 30px; }
+  #comfy .tbl.trend th:nth-child(2) { width: 24%; }
+  #comfy .tbl.trend th:nth-child(3) { width: 19%; }
+  #comfy .tbl.trend th:nth-child(5) { width: 70px; }
+  #comfy .tbl.trend th:nth-child(6) { width: 56px; }
+  #comfy .tbl.trend td.name a, #comfy .tbl.trend .tp-repo, #comfy .tbl.trend .tp-sup a, #comfy .tbl.trend .tp-kind { display: block; white-space: normal; overflow-wrap: anywhere; }
+  #comfy .tbl.trend .tp-type { display: inline-block; max-width: 100%; box-sizing: border-box; white-space: normal; line-height: 1.25; }
 }
