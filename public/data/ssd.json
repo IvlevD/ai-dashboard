@@ -1094,5 +1094,9 @@
    "sata1": 154.5,
    "sata2": 103.25
   }
- ]
+ ],
+ "stale": true,
+ "staleSince": "2026-12-30T23:39:00.373Z",
+ "lastAttemptAt": "2026-12-30T23:39:00.373Z",
+ "error": "This operation was aborted"
 }

@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-30",
- "fetchedAt": "2026-12-30T20:51:02.126Z",
+ "fetchedAt": "2026-12-30T23:38:56.674Z",
  "status": "live",
  "source": "GPU Sold — US eBay sold-listing medians, shipping included",
  "sourceUrl": "https://gpusold.com/",
@@ -1138,7 +1138,7 @@
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-3060-12",
-   "fetchedAt": "2026-12-30T20:50:34.197Z",
+   "fetchedAt": "2026-12-30T23:38:31.709Z",
    "sourceUpdated": "2026-12-30"
   },
   {
@@ -2369,7 +2369,7 @@
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-3090-24",
-   "fetchedAt": "2026-12-30T20:50:34.621Z",
+   "fetchedAt": "2026-12-30T23:38:32.547Z",
    "sourceUpdated": "2026-12-30"
   },
   {
@@ -3055,7 +3055,7 @@
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-3090-ti",
-   "fetchedAt": "2026-12-30T20:50:35.044Z",
+   "fetchedAt": "2026-12-30T23:38:33.417Z",
    "sourceUpdated": "2026-12-30"
   },
   {
@@ -4131,7 +4131,7 @@
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-4060-ti-16",
-   "fetchedAt": "2026-12-30T20:50:35.463Z",
+   "fetchedAt": "2026-12-30T23:38:34.991Z",
    "sourceUpdated": "2026-12-30"
   },
   {
@@ -5122,7 +5122,7 @@
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-4070-ti-super",
-   "fetchedAt": "2026-12-30T20:50:35.880Z",
+   "fetchedAt": "2026-12-30T23:38:36.555Z",
    "sourceUpdated": "2026-12-30"
   },
   {
@@ -5893,7 +5893,7 @@
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-4080-super",
-   "fetchedAt": "2026-12-30T20:50:36.293Z",
+   "fetchedAt": "2026-12-30T23:38:37.330Z",
    "sourceUpdated": "2026-12-30"
   },
   {
@@ -6654,7 +6654,7 @@
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-4090-24",
-   "fetchedAt": "2026-12-30T20:50:40.652Z",
+   "fetchedAt": "2026-12-30T23:38:38.202Z",
    "sourceUpdated": "2026-12-30"
   },
   {
@@ -7360,7 +7360,7 @@
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-5060-ti-16",
-   "fetchedAt": "2026-12-30T20:50:41.079Z",
+   "fetchedAt": "2026-12-30T23:38:38.972Z",
    "sourceUpdated": "2026-12-30"
   },
   {
@@ -8216,7 +8216,7 @@
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-5070",
-   "fetchedAt": "2026-12-30T20:50:41.497Z",
+   "fetchedAt": "2026-12-30T23:38:39.764Z",
    "sourceUpdated": "2026-12-30"
   },
   {
@@ -9117,7 +9117,7 @@
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-5070-ti",
-   "fetchedAt": "2026-12-30T20:50:41.919Z",
+   "fetchedAt": "2026-12-30T23:38:40.876Z",
    "sourceUpdated": "2026-12-30"
   },
   {
@@ -10003,7 +10003,7 @@
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-5080",
-   "fetchedAt": "2026-12-30T20:50:42.340Z",
+   "fetchedAt": "2026-12-30T23:38:41.724Z",
    "sourceUpdated": "2026-12-30"
   },
   {
@@ -10779,7 +10779,7 @@
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-5090",
-   "fetchedAt": "2026-12-30T20:50:44.242Z",
+   "fetchedAt": "2026-12-30T23:38:42.495Z",
    "sourceUpdated": "2026-12-30"
   },
   {
@@ -11480,7 +11480,7 @@
     ]
    ],
    "url": "https://gpusold.com/gpu/rx-7900-xtx",
-   "fetchedAt": "2026-12-30T20:50:44.668Z",
+   "fetchedAt": "2026-12-30T23:38:43.313Z",
    "sourceUpdated": "2026-12-30"
   },
   {
@@ -12131,7 +12131,7 @@
     ]
    ],
    "url": "https://gpusold.com/gpu/rx-9070-xt",
-   "fetchedAt": "2026-12-30T20:50:49.768Z",
+   "fetchedAt": "2026-12-30T23:38:44.610Z",
    "sourceUpdated": "2026-12-30"
   },
   {
@@ -13027,7 +13027,7 @@
     ]
    ],
    "url": "https://gpusold.com/gpu/arc-b580",
-   "fetchedAt": "2026-12-30T20:50:50.469Z",
+   "fetchedAt": "2026-12-30T23:38:45.263Z",
    "sourceUpdated": "2026-12-30"
   },
   {
@@ -13908,7 +13908,7 @@
     ]
    ],
    "url": "https://gpusold.com/gpu/arc-a770-16",
-   "fetchedAt": "2026-12-30T20:50:51.043Z",
+   "fetchedAt": "2026-12-30T23:38:45.945Z",
    "sourceUpdated": "2026-12-30"
   },
   {
@@ -14749,7 +14749,7 @@
     ]
    ],
    "url": "https://gpusold.com/gpu/tesla-p40",
-   "fetchedAt": "2026-12-30T20:50:51.682Z",
+   "fetchedAt": "2026-12-30T23:38:46.695Z",
    "sourceUpdated": "2026-12-30"
   },
   {
@@ -15315,7 +15315,7 @@
     ]
    ],
    "url": "https://gpusold.com/gpu/tesla-p100-16",
-   "fetchedAt": "2026-12-30T20:50:52.888Z",
+   "fetchedAt": "2026-12-30T23:38:47.506Z",
    "sourceUpdated": "2026-12-30"
   },
   {
@@ -15906,7 +15906,7 @@
     ]
    ],
    "url": "https://gpusold.com/gpu/tesla-v100-16",
-   "fetchedAt": "2026-12-30T20:50:53.470Z",
+   "fetchedAt": "2026-12-30T23:38:48.121Z",
    "sourceUpdated": "2026-12-30"
   },
   {
@@ -16502,7 +16502,7 @@
     ]
    ],
    "url": "https://gpusold.com/gpu/tesla-v100-32",
-   "fetchedAt": "2026-12-30T20:50:54.054Z",
+   "fetchedAt": "2026-12-30T23:38:48.720Z",
    "sourceUpdated": "2026-12-30"
   },
   {
@@ -17268,7 +17268,7 @@
     ]
    ],
    "url": "https://gpusold.com/gpu/tesla-t4",
-   "fetchedAt": "2026-12-30T20:50:54.774Z",
+   "fetchedAt": "2026-12-30T23:38:49.425Z",
    "sourceUpdated": "2026-12-30"
   },
   {
@@ -17794,7 +17794,7 @@
     ]
    ],
    "url": "https://gpusold.com/gpu/instinct-mi50-16",
-   "fetchedAt": "2026-12-30T20:50:55.284Z",
+   "fetchedAt": "2026-12-30T23:38:49.982Z",
    "sourceUpdated": "2026-12-30"
   },
   {
@@ -18395,7 +18395,7 @@
     ]
    ],
    "url": "https://gpusold.com/gpu/instinct-mi50-32",
-   "fetchedAt": "2026-12-30T20:50:56.299Z",
+   "fetchedAt": "2026-12-30T23:38:50.711Z",
    "sourceUpdated": "2026-12-30"
   },
   {
@@ -18723,7 +18723,7 @@
     ]
    ],
    "url": "https://gpusold.com/gpu/a100-40",
-   "fetchedAt": "2026-12-30T20:50:56.916Z",
+   "fetchedAt": "2026-12-30T23:38:51.270Z",
    "noPriceReason": "2 qualifying sales in the last 30 days were too few for a typical price; last daily sold median shown."
   },
   {
@@ -19144,7 +19144,7 @@
     ]
    ],
    "url": "https://gpusold.com/gpu/a40",
-   "fetchedAt": "2026-12-30T20:50:57.445Z",
+   "fetchedAt": "2026-12-30T23:38:51.985Z",
    "sourceUpdated": "2026-12-30"
   },
   {
@@ -19930,7 +19930,7 @@
     ]
    ],
    "url": "https://gpusold.com/gpu/quadro-rtx-8000",
-   "fetchedAt": "2026-12-30T20:50:58.104Z",
+   "fetchedAt": "2026-12-30T23:38:52.689Z",
    "sourceUpdated": "2026-12-30"
   },
   {
@@ -20816,7 +20816,7 @@
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-a6000",
-   "fetchedAt": "2026-12-30T20:50:59.595Z",
+   "fetchedAt": "2026-12-30T23:38:53.411Z",
    "sourceUpdated": "2026-12-30"
   },
   {
@@ -21687,7 +21687,7 @@
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-a5000",
-   "fetchedAt": "2026-12-30T20:51:00.202Z",
+   "fetchedAt": "2026-12-30T23:38:53.966Z",
    "sourceUpdated": "2026-12-30"
   },
   {
@@ -22483,7 +22483,7 @@
     ]
    ],
    "url": "https://gpusold.com/gpu/rtx-6000-ada",
-   "fetchedAt": "2026-12-30T20:51:00.711Z",
+   "fetchedAt": "2026-12-30T23:38:54.524Z",
    "sourceUpdated": "2026-12-30"
   },
   {
@@ -23071,7 +23071,7 @@
     ]
    ],
    "url": "https://gpusold.com/gpu/cmp-170hx",
-   "fetchedAt": "2026-12-30T20:51:01.195Z",
+   "fetchedAt": "2026-12-30T23:38:55.051Z",
    "noPriceReason": "55 qualifying sales in the last 30 days were too spread out for a typical price; last daily sold median shown.",
    "vramNote": "64 GB after the cmpunlocker driver patch (8 GB SKU); 8 GB stock. The 10 GB SKU unlocks to 40 GB."
   },
@@ -23498,7 +23498,7 @@
     ]
    ],
    "url": "https://gpusold.com/gpu/cmp-100-210",
-   "fetchedAt": "2026-12-30T20:51:01.726Z",
+   "fetchedAt": "2026-12-30T23:38:56.274Z",
    "sourceUpdated": "2026-12-30",
    "specs": "Volta GV100 · 16 GB HBM2 (4096-bit) · 829.4 GB/s · 250 W max, 8-pin EPS · stock PCIe 1.0 x1",
    "specUrl": "https://www.techpowerup.com/gpu-specs/cmp-100hx-210.c4495"

@@ -2135,5 +2135,9 @@
    "ddr4_32": 239.99,
    "ddr4_64": 458.99
   }
- ]
+ ],
+ "stale": true,
+ "staleSince": "2026-12-30T23:39:00.373Z",
+ "lastAttemptAt": "2026-12-30T23:39:00.373Z",
+ "error": "This operation was aborted"
 }

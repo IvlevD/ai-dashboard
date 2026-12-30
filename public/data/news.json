@@ -1,10 +1,16 @@
 {
- "asOf": "2026-12-30T18:59:33.000Z",
- "fetchedAt": "2026-12-30T20:50:44.139Z",
+ "asOf": "2026-12-30T22:34:47.000Z",
+ "fetchedAt": "2026-12-30T23:38:32.244Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
+  {
+   "source": "Hacker News",
+   "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
+   "url": "https://arxiv.org/abs/2612.40127",
+   "date": "2026-12-30T22:34:47.000Z"
+  },
   {
    "source": "Tom's Hardware",
    "title": "AI is destroying the UK job market — recruitment firm reports a near 80% drop in jobs for graduates, and programming roles are among the most impacted",
@@ -16,6 +22,12 @@
    "title": "Chinese chip smuggler builds legitimate data center business while selling $400 million worth of banned Nvidia chips",
    "url": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips",
    "date": "2026-12-30T17:45:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Shrooms.md – recreational drugs for your agent",
+   "url": "https://github.com/xraymemory/shrooms.md",
+   "date": "2026-12-30T16:34:35.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -352,18 +364,6 @@
    "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
    "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
    "date": "2026-12-09T19:24:38.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Microsoft president says AI models converse using \"language\" humans don&#039;t understand",
-   "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-   "date": "2026-12-08T19:44:47.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
-   "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
-   "date": "2026-12-03T19:28:02.000Z"
   }
  ]
 }
