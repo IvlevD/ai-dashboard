@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-30T19:50:11.914Z",
- "fetchedAt": "2026-12-30T19:50:11.914Z",
+ "asOf": "2026-12-30T19:53:43.121Z",
+ "fetchedAt": "2026-12-30T19:53:43.121Z",
  "status": "live",
  "source": "YouTube channel RSS — 12/12 allowlisted channels",
  "sourceUrl": "https://www.youtube.com/feeds/videos.xml",
@@ -16,10 +16,10 @@
    "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
    "published": "2026-12-29T16:13:51.000Z",
    "views": 282842,
-   "likes": 5328,
-   "vph": 10246,
-   "recentVph": 4144,
-   "fetchedAt": "2026-12-30T19:50:11.119Z",
+   "likes": 5327,
+   "vph": 10224,
+   "recentVph": null,
+   "fetchedAt": "2026-12-30T19:53:41.775Z",
    "thumb": "https://i.ytimg.com/vi/X0w_iz7OM_o/mqdefault.jpg"
   },
   {
@@ -29,11 +29,11 @@
    "channel": "Wes Roth",
    "channelId": "UCqcbQf6yw5KzRoDDcZ_wBSw",
    "published": "2026-12-29T10:57:05.000Z",
-   "views": 116478,
+   "views": 116555,
    "likes": 1848,
-   "vph": 3542,
-   "recentVph": 180,
-   "fetchedAt": "2026-12-30T19:50:11.130Z",
+   "vph": 3538,
+   "recentVph": null,
+   "fetchedAt": "2026-12-30T19:53:41.793Z",
    "thumb": "https://i.ytimg.com/vi/yOYZ9heWHWs/mqdefault.jpg"
   },
   {
@@ -43,11 +43,11 @@
    "channel": "Wes Roth",
    "channelId": "UCqcbQf6yw5KzRoDDcZ_wBSw",
    "published": "2026-12-30T02:07:31.000Z",
-   "views": 61556,
-   "likes": 931,
-   "vph": 3476,
-   "recentVph": 946,
-   "fetchedAt": "2026-12-30T19:50:11.130Z",
+   "views": 61638,
+   "likes": 932,
+   "vph": 3469,
+   "recentVph": null,
+   "fetchedAt": "2026-12-30T19:53:41.793Z",
    "thumb": "https://i.ytimg.com/vi/nawYK1_mJ4g/mqdefault.jpg"
   },
   {
@@ -57,11 +57,11 @@
    "channel": "Wes Roth",
    "channelId": "UCqcbQf6yw5KzRoDDcZ_wBSw",
    "published": "2026-12-28T04:57:50.000Z",
-   "views": 110757,
+   "views": 110761,
    "likes": 1232,
-   "vph": 1762,
-   "recentVph": 72,
-   "fetchedAt": "2026-12-30T19:50:11.130Z",
+   "vph": 1760,
+   "recentVph": null,
+   "fetchedAt": "2026-12-30T19:53:41.793Z",
    "thumb": "https://i.ytimg.com/vi/Z4VF2JsL-GU/mqdefault.jpg"
   },
   {
@@ -74,8 +74,8 @@
    "views": 41471,
    "likes": 658,
    "vph": 554,
-   "recentVph": 61,
-   "fetchedAt": "2026-12-30T19:50:11.148Z",
+   "recentVph": null,
+   "fetchedAt": "2026-12-30T19:53:41.823Z",
    "thumb": "https://i.ytimg.com/vi/a40aNSnpexI/mqdefault.jpg"
   },
   {
@@ -88,8 +88,8 @@
    "views": 54210,
    "likes": 869,
    "vph": 362,
-   "recentVph": 72,
-   "fetchedAt": "2026-12-30T19:50:11.148Z",
+   "recentVph": null,
+   "fetchedAt": "2026-12-30T19:53:41.823Z",
    "thumb": "https://i.ytimg.com/vi/Au3czL4O4vA/mqdefault.jpg"
   },
   {
@@ -102,8 +102,8 @@
    "views": 13445,
    "likes": 178,
    "vph": 253,
-   "recentVph": 60,
-   "fetchedAt": "2026-12-30T19:50:11.148Z",
+   "recentVph": null,
+   "fetchedAt": "2026-12-30T19:53:41.823Z",
    "thumb": "https://i.ytimg.com/vi/E1m-lg9q7Jo/mqdefault.jpg"
   },
   {
@@ -116,8 +116,8 @@
    "views": 12344,
    "likes": 51,
    "vph": 205,
-   "recentVph": 28,
-   "fetchedAt": "2026-12-30T19:50:11.081Z",
+   "recentVph": null,
+   "fetchedAt": "2026-12-30T19:53:41.702Z",
    "thumb": "https://i.ytimg.com/vi/lLYHbagSFko/mqdefault.jpg"
   },
   {
@@ -127,11 +127,11 @@
    "channel": "1littlecoder",
    "channelId": "UCpV_X0VrL8-jg3t6wYGS-1g",
    "published": "2026-12-23T22:36:09.000Z",
-   "views": 18147,
+   "views": 18150,
    "likes": 244,
    "vph": 110,
-   "recentVph": 23,
-   "fetchedAt": "2026-12-30T19:50:11.165Z",
+   "recentVph": null,
+   "fetchedAt": "2026-12-30T19:53:41.989Z",
    "thumb": "https://i.ytimg.com/vi/EJckG7XLUYk/mqdefault.jpg"
   }
  ]
