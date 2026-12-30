@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-30T20:29:05.382Z",
- "fetchedAt": "2026-12-30T20:29:05.383Z",
+ "asOf": "2026-12-30T20:50:34.603Z",
+ "fetchedAt": "2026-12-30T20:50:34.603Z",
  "status": "live",
  "source": "Hugging Face trending score; ComfyUI support verified via official Comfy-Org workflow templates and Comfy-Org repos",
  "sourceUrl": "https://huggingface.co/models?sort=trending",
@@ -8,6 +8,11 @@
  "metric": "Hugging Face trending score",
  "templatesChecked": 291,
  "verifiedModels": 144,
+ "window": {
+  "ranking": "Current Hugging Face trending snapshot",
+  "downloadsDays": 30
+ },
+ "complete": true,
  "items": [
   {
    "id": "Lightricks/LTX-2.5",
@@ -15,7 +20,7 @@
    "author": "Lightricks",
    "trending": 378,
    "downloads": 3930808,
-   "likes": 18127,
+   "likes": 18131,
    "pipeline": "image-to-video",
    "createdAt": "2026-07-23",
    "type": "Video",
@@ -36,9 +41,9 @@
    "id": "black-forest-labs/flux-3-image-klein-comfy",
    "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
    "author": "black-forest-labs",
-   "trending": 201,
+   "trending": 200,
    "downloads": 1240185,
-   "likes": 6346,
+   "likes": 6348,
    "pipeline": "image-to-image",
    "createdAt": "2026-10-14",
    "type": "Image generation & editing",
@@ -82,7 +87,7 @@
    "id": "Comfy-Org/MiniMax-H3",
    "url": "https://huggingface.co/Comfy-Org/MiniMax-H3",
    "author": "Comfy-Org",
-   "trending": 48,
+   "trending": 47,
    "downloads": 40300528,
    "likes": 2941,
    "pipeline": null,
@@ -203,7 +208,7 @@
    "author": "Comfy-Org",
    "trending": 22,
    "downloads": 6055283,
-   "likes": 843,
+   "likes": 844,
    "pipeline": null,
    "createdAt": "2026-10-16",
    "type": "Image generation & editing",
@@ -614,5 +619,11 @@
    "templateUsage90d": 133,
    "rank": 25
   }
- ]
+ ],
+ "collectedBy": {
+  "environment": "github-actions",
+  "runId": "52837367117",
+  "runAttempt": "1"
+ },
+ "durationMs": 1386
 }

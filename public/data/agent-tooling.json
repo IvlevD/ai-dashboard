@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-30T20:32:59.586Z",
- "fetchedAt": "2026-12-30T20:32:59.586Z",
+ "asOf": "2026-12-30T20:51:14.813Z",
+ "fetchedAt": "2026-12-30T20:51:14.813Z",
  "status": "live",
  "source": "GitHub stargazer history (stars gained per day)",
  "sourceUrl": "https://docs.github.com/en/rest/activity/starring",
@@ -14,19 +14,34 @@
  "discovered": 59,
  "discoveryQueriesOk": 9,
  "failedRepos": 0,
+ "complete": true,
+ "githubAuth": {
+  "authenticated": true,
+  "requests": 231,
+  "rateLimits": {
+   "search": {
+    "limit": 30,
+    "remaining": 21
+   },
+   "core": {
+    "limit": 5000,
+    "remaining": 4890
+   }
+  }
+ },
  "items": {
   "orchestration": [
    {
     "repo": "stablyai/orca",
     "url": "https://github.com/stablyai/orca",
-    "stars": 225691,
+    "stars": 225713,
     "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "language": "TypeScript",
     "createdAt": "2026-03-17",
     "archived": false,
-    "gained7d": 17031,
+    "gained7d": 17053,
     "gainedPrev7d": 19283,
-    "gained28d": 74006,
+    "gained28d": 74028,
     "window": [
      "2026-12-24",
      "2026-12-30"
@@ -142,7 +157,7 @@
      ],
      [
       "2026-12-30",
-      1508
+      1530
      ]
     ],
     "name": "Orca",
@@ -152,14 +167,14 @@
    {
     "repo": "pingdotgg/t3code",
     "url": "https://github.com/pingdotgg/t3code",
-    "stars": 118275,
+    "stars": 118289,
     "description": "The best way to control Claude Code, Codex and more from any computer or phone",
     "language": "TypeScript",
     "createdAt": "2026-02-08",
     "archived": false,
-    "gained7d": 8344,
+    "gained7d": 8358,
     "gainedPrev7d": 7162,
-    "gained28d": 31303,
+    "gained28d": 31317,
     "window": [
      "2026-12-24",
      "2026-12-30"
@@ -275,7 +290,7 @@
      ],
      [
       "2026-12-30",
-      776
+      790
      ]
     ],
     "name": "T3 Code",
@@ -285,14 +300,14 @@
    {
     "repo": "paperclipai/paperclip",
     "url": "https://github.com/paperclipai/paperclip",
-    "stars": 125681,
+    "stars": 125686,
     "description": "The open-source app everyone uses to manage agents at work",
     "language": "TypeScript",
     "createdAt": "2026-03-02",
     "archived": false,
-    "gained7d": 1742,
+    "gained7d": 1747,
     "gainedPrev7d": 1631,
-    "gained28d": 7017,
+    "gained28d": 7022,
     "window": [
      "2026-12-24",
      "2026-12-30"
@@ -408,7 +423,7 @@
      ],
      [
       "2026-12-30",
-      251
+      256
      ]
     ],
     "name": "Paperclip",
@@ -418,14 +433,14 @@
    {
     "repo": "n8n-io/n8n",
     "url": "https://github.com/n8n-io/n8n",
-    "stars": 216064,
+    "stars": 216068,
     "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
     "language": "TypeScript",
     "createdAt": "2019-06-22",
     "archived": false,
-    "gained7d": 938,
+    "gained7d": 942,
     "gainedPrev7d": 1011,
-    "gained28d": 3758,
+    "gained28d": 3762,
     "window": [
      "2026-12-24",
      "2026-12-30"
@@ -541,7 +556,7 @@
      ],
      [
       "2026-12-30",
-      74
+      78
      ]
     ],
     "name": "n8n",
@@ -551,14 +566,14 @@
    {
     "repo": "multica-ai/multica",
     "url": "https://github.com/multica-ai/multica",
-    "stars": 62470,
+    "stars": 62471,
     "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
     "language": "Go",
     "createdAt": "2026-01-13",
     "archived": false,
-    "gained7d": 936,
+    "gained7d": 937,
     "gainedPrev7d": 914,
-    "gained28d": 3758,
+    "gained28d": 3759,
     "window": [
      "2026-12-24",
      "2026-12-30"
@@ -674,7 +689,7 @@
      ],
      [
       "2026-12-30",
-      99
+      100
      ]
     ],
     "name": "multica",
@@ -1083,14 +1098,14 @@
    {
     "repo": "BytePioneer-AI/codex-host",
     "url": "https://github.com/BytePioneer-AI/codex-host",
-    "stars": 4720,
+    "stars": 4721,
     "description": "Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。",
     "language": "TypeScript",
     "createdAt": "2026-07-24",
     "archived": false,
-    "gained7d": 343,
+    "gained7d": 344,
     "gainedPrev7d": 191,
-    "gained28d": 1046,
+    "gained28d": 1047,
     "window": [
      "2026-12-24",
      "2026-12-30"
@@ -1206,7 +1221,7 @@
      ],
      [
       "2026-12-30",
-      33
+      34
      ]
     ],
     "name": "codex-host",
@@ -1349,14 +1364,14 @@
    {
     "repo": "crewAIInc/crewAI",
     "url": "https://github.com/crewAIInc/crewAI",
-    "stars": 62415,
+    "stars": 62416,
     "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
     "language": "Python",
     "createdAt": "2023-10-27",
     "archived": false,
-    "gained7d": 245,
+    "gained7d": 246,
     "gainedPrev7d": 264,
-    "gained28d": 1085,
+    "gained28d": 1086,
     "window": [
      "2026-12-24",
      "2026-12-30"
@@ -1472,7 +1487,7 @@
      ],
      [
       "2026-12-30",
-      19
+      20
      ]
     ],
     "name": "CrewAI",
@@ -2546,14 +2561,14 @@
    {
     "repo": "Orkas-AI/Orkas",
     "url": "https://github.com/Orkas-AI/Orkas",
-    "stars": 5553,
+    "stars": 5554,
     "description": "Orkas is an open-source (MIT), local-first AI team for your desktop: a Commander turns your goal into to-dos and coordinates 16 built-in specialist agents plus Claude Code, Codex, OpenCode, OpenClaw and Hermes, with projects, scheduled automations and connectors. Free app for macOS & Windows; built-in models or your own keys.",
     "language": "JavaScript",
     "createdAt": "2026-04-29",
     "archived": false,
-    "gained7d": 130,
+    "gained7d": 131,
     "gainedPrev7d": 78,
-    "gained28d": 282,
+    "gained28d": 283,
     "window": [
      "2026-12-24",
      "2026-12-30"
@@ -2669,7 +2684,7 @@
      ],
      [
       "2026-12-30",
-      13
+      14
      ]
     ],
     "name": "Orkas",
@@ -2746,14 +2761,14 @@
    {
     "repo": "deepseek-ai/deepseek-harness",
     "url": "https://github.com/deepseek-ai/deepseek-harness",
-    "stars": 302951,
+    "stars": 302957,
     "description": "DeepSeek Harness: Everything is a Plugin.",
     "language": "TypeScript",
     "createdAt": "2026-08-13",
     "archived": false,
-    "gained7d": 3725,
+    "gained7d": 3731,
     "gainedPrev7d": 3523,
-    "gained28d": 13723,
+    "gained28d": 13729,
     "window": [
      "2026-12-24",
      "2026-12-30"
@@ -2869,7 +2884,7 @@
      ],
      [
       "2026-12-30",
-      351
+      357
      ]
     ],
     "name": "DeepSeek Harness",
@@ -2879,14 +2894,14 @@
    {
     "repo": "NousResearch/hermes-agent",
     "url": "https://github.com/NousResearch/hermes-agent",
-    "stars": 278119,
+    "stars": 278125,
     "description": "The agent that grows with you",
     "language": "Python",
     "createdAt": "2025-07-22",
     "archived": false,
-    "gained7d": 2573,
+    "gained7d": 2579,
     "gainedPrev7d": 2453,
-    "gained28d": 11392,
+    "gained28d": 11398,
     "window": [
      "2026-12-24",
      "2026-12-30"
@@ -3002,7 +3017,7 @@
      ],
      [
       "2026-12-30",
-      396
+      402
      ]
     ],
     "name": "Hermes Agent",
@@ -3012,14 +3027,14 @@
    {
     "repo": "anomalyco/opencode",
     "url": "https://github.com/anomalyco/opencode",
-    "stars": 237970,
+    "stars": 237971,
     "description": "The open source coding agent.",
     "language": "Rust",
     "createdAt": "2025-04-30",
     "archived": false,
-    "gained7d": 2407,
+    "gained7d": 2408,
     "gainedPrev7d": 2344,
-    "gained28d": 8171,
+    "gained28d": 8172,
     "window": [
      "2026-12-24",
      "2026-12-30"
@@ -3135,7 +3150,7 @@
      ],
      [
       "2026-12-30",
-      224
+      225
      ]
     ],
     "name": "OpenCode",
@@ -3145,14 +3160,14 @@
    {
     "repo": "earendil-works/pi",
     "url": "https://github.com/earendil-works/pi",
-    "stars": 130708,
+    "stars": 130709,
     "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
     "language": "TypeScript",
     "createdAt": "2025-08-09",
     "archived": false,
-    "gained7d": 1725,
+    "gained7d": 1726,
     "gainedPrev7d": 1738,
-    "gained28d": 5777,
+    "gained28d": 5778,
     "window": [
      "2026-12-24",
      "2026-12-30"
@@ -3268,7 +3283,7 @@
      ],
      [
       "2026-12-30",
-      142
+      143
      ]
     ],
     "name": "Pi",
@@ -3411,14 +3426,14 @@
    {
     "repo": "openai/codex",
     "url": "https://github.com/openai/codex",
-    "stars": 140730,
+    "stars": 140731,
     "description": "Coding agent that runs in your terminal",
     "language": "Rust",
     "createdAt": "2025-04-13",
     "archived": false,
-    "gained7d": 995,
+    "gained7d": 996,
     "gainedPrev7d": 1113,
-    "gained28d": 4057,
+    "gained28d": 4058,
     "window": [
      "2026-12-24",
      "2026-12-30"
@@ -3534,7 +3549,7 @@
      ],
      [
       "2026-12-30",
-      87
+      88
      ]
     ],
     "name": "Codex CLI",
@@ -3544,14 +3559,14 @@
    {
     "repo": "microsoft/FreeHand",
     "url": "https://github.com/microsoft/FreeHand",
-    "stars": 15400,
+    "stars": 15402,
     "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
     "language": "Python",
     "createdAt": "2026-11-17",
     "archived": false,
-    "gained7d": 979,
+    "gained7d": 981,
     "gainedPrev7d": 1796,
-    "gained28d": 14878,
+    "gained28d": 14880,
     "window": [
      "2026-12-24",
      "2026-12-30"
@@ -3667,12 +3682,145 @@
      ],
      [
       "2026-12-30",
-      136
+      138
      ]
     ],
     "name": "FreeHand",
     "discovered": true,
     "rank": 8
+   },
+   {
+    "repo": "anthropics/claude-code",
+    "url": "https://github.com/anthropics/claude-code",
+    "stars": 161003,
+    "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+    "language": "TypeScript",
+    "createdAt": "2025-02-22",
+    "archived": false,
+    "gained7d": 826,
+    "gainedPrev7d": 950,
+    "gained28d": 3574,
+    "window": [
+     "2026-12-24",
+     "2026-12-30"
+    ],
+    "daily": [
+     [
+      "2026-12-03",
+      116
+     ],
+     [
+      "2026-12-04",
+      120
+     ],
+     [
+      "2026-12-05",
+      122
+     ],
+     [
+      "2026-12-06",
+      125
+     ],
+     [
+      "2026-12-07",
+      119
+     ],
+     [
+      "2026-12-08",
+      119
+     ],
+     [
+      "2026-12-09",
+      171
+     ],
+     [
+      "2026-12-10",
+      208
+     ],
+     [
+      "2026-12-11",
+      118
+     ],
+     [
+      "2026-12-12",
+      109
+     ],
+     [
+      "2026-12-13",
+      117
+     ],
+     [
+      "2026-12-14",
+      119
+     ],
+     [
+      "2026-12-15",
+      137
+     ],
+     [
+      "2026-12-16",
+      98
+     ],
+     [
+      "2026-12-17",
+      89
+     ],
+     [
+      "2026-12-18",
+      139
+     ],
+     [
+      "2026-12-19",
+      158
+     ],
+     [
+      "2026-12-20",
+      153
+     ],
+     [
+      "2026-12-21",
+      149
+     ],
+     [
+      "2026-12-22",
+      128
+     ],
+     [
+      "2026-12-23",
+      134
+     ],
+     [
+      "2026-12-24",
+      118
+     ],
+     [
+      "2026-12-25",
+      123
+     ],
+     [
+      "2026-12-26",
+      129
+     ],
+     [
+      "2026-12-27",
+      155
+     ],
+     [
+      "2026-12-28",
+      125
+     ],
+     [
+      "2026-12-29",
+      113
+     ],
+     [
+      "2026-12-30",
+      63
+     ]
+    ],
+    "name": "Claude Code",
+    "discovered": false,
+    "rank": 9
    },
    {
     "repo": "openclaw/openclaw",
@@ -3805,152 +3953,19 @@
     ],
     "name": "OpenClaw",
     "discovered": false,
-    "rank": 9
-   },
-   {
-    "repo": "anthropics/claude-code",
-    "url": "https://github.com/anthropics/claude-code",
-    "stars": 161002,
-    "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
-    "language": "TypeScript",
-    "createdAt": "2025-02-22",
-    "archived": false,
-    "gained7d": 824,
-    "gainedPrev7d": 950,
-    "gained28d": 3572,
-    "window": [
-     "2026-12-24",
-     "2026-12-30"
-    ],
-    "daily": [
-     [
-      "2026-12-03",
-      116
-     ],
-     [
-      "2026-12-04",
-      120
-     ],
-     [
-      "2026-12-05",
-      122
-     ],
-     [
-      "2026-12-06",
-      125
-     ],
-     [
-      "2026-12-07",
-      119
-     ],
-     [
-      "2026-12-08",
-      119
-     ],
-     [
-      "2026-12-09",
-      171
-     ],
-     [
-      "2026-12-10",
-      208
-     ],
-     [
-      "2026-12-11",
-      118
-     ],
-     [
-      "2026-12-12",
-      109
-     ],
-     [
-      "2026-12-13",
-      117
-     ],
-     [
-      "2026-12-14",
-      119
-     ],
-     [
-      "2026-12-15",
-      137
-     ],
-     [
-      "2026-12-16",
-      98
-     ],
-     [
-      "2026-12-17",
-      89
-     ],
-     [
-      "2026-12-18",
-      139
-     ],
-     [
-      "2026-12-19",
-      158
-     ],
-     [
-      "2026-12-20",
-      153
-     ],
-     [
-      "2026-12-21",
-      149
-     ],
-     [
-      "2026-12-22",
-      128
-     ],
-     [
-      "2026-12-23",
-      134
-     ],
-     [
-      "2026-12-24",
-      118
-     ],
-     [
-      "2026-12-25",
-      123
-     ],
-     [
-      "2026-12-26",
-      129
-     ],
-     [
-      "2026-12-27",
-      155
-     ],
-     [
-      "2026-12-28",
-      125
-     ],
-     [
-      "2026-12-29",
-      113
-     ],
-     [
-      "2026-12-30",
-      61
-     ]
-    ],
-    "name": "Claude Code",
-    "discovered": false,
     "rank": 10
    },
    {
     "repo": "AgnesAI-Labs/agnes-harness",
     "url": "https://github.com/AgnesAI-Labs/agnes-harness",
-    "stars": 5654,
+    "stars": 5655,
     "description": "Agnes Harness: A pluggable agent harness for Forward Deployed Engineering (FDE). Built for trust. Made for the real world.",
     "language": "TypeScript",
     "createdAt": "2026-09-22",
     "archived": false,
-    "gained7d": 553,
+    "gained7d": 554,
     "gainedPrev7d": 453,
-    "gained28d": 2017,
+    "gained28d": 2018,
     "window": [
      "2026-12-24",
      "2026-12-30"
@@ -4066,7 +4081,7 @@
      ],
      [
       "2026-12-30",
-      46
+      47
      ]
     ],
     "name": "agnes-harness",
@@ -4076,14 +4091,14 @@
    {
     "repo": "OpenHands/OpenHands",
     "url": "https://github.com/OpenHands/OpenHands",
-    "stars": 96723,
+    "stars": 96724,
     "description": "🙌 OpenHands: AI-Driven Development",
     "language": "TypeScript",
     "createdAt": "2024-03-13",
     "archived": false,
-    "gained7d": 533,
+    "gained7d": 534,
     "gainedPrev7d": 586,
-    "gained28d": 2154,
+    "gained28d": 2155,
     "window": [
      "2026-12-24",
      "2026-12-30"
@@ -4199,7 +4214,7 @@
      ],
      [
       "2026-12-30",
-      31
+      32
      ]
     ],
     "name": "OpenHands",
@@ -5271,5 +5286,11 @@
     "rank": 20
    }
   ]
- }
+ },
+ "collectedBy": {
+  "environment": "github-actions",
+  "runId": "52837367117",
+  "runAttempt": "1"
+ },
+ "durationMs": 41594
 }
