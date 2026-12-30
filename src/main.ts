@@ -543,6 +543,37 @@ async function clientRefreshHF() {
   } catch { /* offline or blocked: keep snapshot */ }
 }
 
+
+// ------------------------------------------------------------------ trending orchestration / harnesses / ComfyUI vision models
+const dayLabel = (d?: string | null) => (d ? new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' }) : '—');
+function trendTable(rows: any[], kind: 'repo' | 'comfy') {
+  if (kind === 'repo') {
+    return `<div class="scroll"><table class="tbl trend"><thead><tr><th>#</th><th>Project</th><th class="num" title="GitHub stars gained in the last 7 UTC days">★ gained 7d</th><th class="num" title="Change vs the 7 days before">vs prev 7d</th><th>Daily ★ (28d)</th><th class="num" title="Total stars (all time, not the trend metric)">Total ★</th></tr></thead><tbody>${rows.map((x) => {
+      const delta = x.gainedPrev7d ? ((x.gained7d - x.gainedPrev7d) / x.gainedPrev7d) * 100 : null;
+      return `<tr><td class="rank">${x.rank}</td><td class="name"><a href="${esc(x.url)}" target="_blank" rel="noopener" title="${esc(x.repo)} — ${esc(x.description)}">${esc(x.name)}</a><span class="tp-repo">${esc(x.repo)}</span>${x.discovered ? '<span class="pill" title="Found by GitHub topic/keyword search, not in the curated list">discovered</span>' : ''}${x.stale ? `<span class="pill stale" title="${esc(x.error || 'refresh failed')}">stale</span>` : ''}</td><td class="num bar-cell"><div class="bar" style="width:${((x.gained7d / Math.max(1, rows[0].gained7d)) * 100).toFixed(1)}%"></div><span>+${(+x.gained7d).toLocaleString('en-US')}</span></td><td class="num ${cls(delta)}">${delta == null ? '—' : pct(delta, 0)}</td><td>${spark((x.daily || []).map((d: any) => d[1]), 80, 18, C.cyan)}</td><td class="num" style="color:var(--mut)">${compact(x.stars)}</td></tr>`;
+    }).join('')}</tbody></table></div>`;
+  }
+  return `<div class="scroll"><table class="tbl trend comfy"><thead><tr><th>#</th><th>Model</th><th>Type</th><th>ComfyUI support</th><th class="num" title="Hugging Face trending score">▲ trend</th><th class="num" title="Hugging Face downloads, last 30 days">↓ 30d</th></tr></thead><tbody>${rows.map((x) => `<tr><td class="rank">${x.rank}</td><td class="name"><a href="${esc(x.url)}" target="_blank" rel="noopener" title="${esc(x.id)}">${esc(x.id.split('/')[1])}</a><span class="tp-repo">${esc(x.author)}</span></td><td><span class="pill tp-type">${esc(x.type)}</span></td><td class="tp-sup"><a href="${esc(x.support.url)}" target="_blank" rel="noopener" title="${esc(x.support.kind)}${x.support.customNodes?.length ? ' · ' + esc(x.support.customNodes.join(', ')) : ''}">${esc(x.support.label)} ↗</a><span class="tp-kind">${esc(x.support.kind)}${x.support.templates > 1 ? ` · ${x.support.templates} templates` : ''}</span></td><td class="num bar-cell"><div class="bar" style="width:${((x.trending / Math.max(1, rows[0].trending)) * 100).toFixed(1)}%"></div><span>${x.trending}</span></td><td class="num" style="color:var(--mut)">${x.downloads == null ? '—' : compact(x.downloads)}</td></tr>`).join('')}</tbody></table></div>`;
+}
+function agentTrendPanel(kind: 'orchestration' | 'harness') {
+  const orch = kind === 'orchestration';
+  const el = panel({ id: orch ? 'orch' : 'harness', title: orch ? 'Trending orchestration software' : 'Trending agent harnesses', idx: orch ? '17' : '18', accent: orch ? C.violet : C.cyan, span: [4, 4, 3, 4, 6] });
+  const d = D.agentTooling; const rows = d?.items?.[kind];
+  if (!rows?.length) { missing(el, orch ? 'orchestration' : 'harness'); return; }
+  body(el).innerHTML = trendTable(rows, 'repo');
+  const w = d.window ? `${dayLabel(d.window[0])} – ${dayLabel(d.window[1])} UTC` : 'last 7 UTC days';
+  foot(el, [{ status: 'live', asOf: d.fetchedAt, src: 'GitHub stargazer history', url: d.sourceUrl, data: d }],
+    `Ranked by GitHub stars gained, ${w} (today partial). Total ★ is all-time and not the trend metric. ${orch ? 'Agent orchestration frameworks, multi-agent coordinators and AI workflow tools.' : 'Agent/coding harnesses that run models (not evaluation harnesses).'} Candidates: curated list + GitHub topic/keyword search (${d.discovered ?? 0} discovered this run).${d.failedRepos ? ` ${d.failedRepos} repo refresh(es) failed; their last saved counts are marked stale.` : ''}`);
+}
+function comfyVisionPanel() {
+  const el = panel({ id: 'comfy', title: 'ComfyUI vision models — trending', idx: '19', accent: C.lime, span: [4, 8, 6, 4, 6] });
+  const d = D.comfyVision;
+  if (!d?.items?.length) { missing(el, 'ComfyUI model'); return; }
+  body(el).innerHTML = trendTable(d.items, 'comfy');
+  foot(el, [{ status: 'live', asOf: d.fetchedAt, src: 'Hugging Face trending score', url: d.sourceUrl, data: d }, { status: 'live', asOf: d.fetchedAt, src: 'Comfy-Org workflow templates', url: d.templatesUrl, data: d }],
+    `Image, video and vision models only, and only where ComfyUI support is verified: the weights are loaded by an official open-source ComfyUI template (hosted partner-API templates excluded) or published by Comfy-Org. ${d.verifiedModels ?? '—'} verified repos checked across ${d.templatesChecked ?? '—'} templates. Community fine-tunes not referenced by an official template are left out.`);
+}
+
 // ------------------------------------------------------------------ boot
 function clock() {
   const n = new Date();
@@ -551,7 +582,7 @@ function clock() {
 async function boot() {
   clock(); setInterval(clock, 15000);
   const files: Record<string, string> = { stocks: 'stocks.json', news: 'news.json', hfTrending: 'hf-trending.json', hfAblit: 'hf-abliterated.json', aa: 'aa-leaderboard.json', or: 'openrouter.json', dc: 'datacenters.json', gpus: 'gpus-used.json', ram: 'ram.json', ssd: 'ssd.json', meta: 'meta.json',
-    lmarena: 'static/lmarena.json', gpusNew: 'static/gpus-new.json', specs: 'static/gpu-specs.json', boxes: 'static/local-boxes.json', serverMem: 'static/server-memory.json', serverAsks: 'static/server-gpu-asks.json', dcNotes: 'static/datacenter-notes.json', yt: 'youtube.json', rig: 'static/my-rig.json', cmp: 'cmp170hx.json', cmpSnap: 'static/cmp-170hx.json' };
+    lmarena: 'static/lmarena.json', gpusNew: 'static/gpus-new.json', specs: 'static/gpu-specs.json', boxes: 'static/local-boxes.json', serverMem: 'static/server-memory.json', serverAsks: 'static/server-gpu-asks.json', dcNotes: 'static/datacenter-notes.json', yt: 'youtube.json', rig: 'static/my-rig.json', cmp: 'cmp170hx.json', cmpSnap: 'static/cmp-170hx.json', agentTooling: 'agent-tooling.json', comfyVision: 'comfyui-vision.json' };
   files.serverAsks = 'server-gpu-asks.json';
   files.gpusNew = 'gpus-new.json';
   await Promise.all(Object.entries(files).map(async ([k, f]) => (D[k] = await load(f))));
@@ -578,6 +609,7 @@ async function boot() {
   kpiPanel(); frontierPanel(); openModelsPanel(); ablitPanel(); videosPanel();
   dcPanel(); usedGpuPanel(); valuePanel();
   serverTrendPanel(); newVsUsedPanel(); popularityPanel(); rigPanel();
+  agentTrendPanel('orchestration'); agentTrendPanel('harness'); comfyVisionPanel();
   boxesPanel(); ramPanel(); ssdPanel(); serverRamPanel(); headlinesPanel();
   ro.observe(document.body);
   document.fonts?.ready.then(() => charts.forEach((c) => c.resize()));

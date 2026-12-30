@@ -6,6 +6,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { XMLParser } from 'fast-xml-parser';
+import { agentTooling, comfyVision } from './trend-panels.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, 'public', 'data');
@@ -515,10 +516,15 @@ async function youtube() {
     windowDays: cfg.windowDays || 7, shortsSkipped, filtered, items: keep.slice(0, cfg.maxItems || 24) };
 }
 
+// ---------------- Trending orchestration / harnesses (GitHub stars gained, 7d) and ComfyUI vision models (HF trending) ----------------
+async function agentToolingJob() { return agentTooling(await readData('agent-tooling.json')); }
+async function comfyVisionJob() { return comfyVision(); }
+
 const only = process.argv.slice(2);
 const jobs = { 'stocks.json': stocks, 'news.json': news, 'youtube.json': youtube, 'hf-trending.json': hfTrending, 'hf-abliterated.json': hfAbliterated,
   'aa-leaderboard.json': artificialAnalysis, 'openrouter.json': openrouter, 'datacenters.json': datacenters,
-  'gpus-used.json': usedGpus, 'server-gpu-asks.json': serverAsks, 'gpus-new.json': newGpus, 'cmp170hx.json': cmp170hx, 'ram.json': ramIndex, 'ssd.json': ssdIndex };
+  'gpus-used.json': usedGpus, 'server-gpu-asks.json': serverAsks, 'gpus-new.json': newGpus, 'cmp170hx.json': cmp170hx, 'ram.json': ramIndex, 'ssd.json': ssdIndex,
+  'agent-tooling.json': agentToolingJob, 'comfyui-vision.json': comfyVisionJob };
 await fs.mkdir(OUT, { recursive: true });
 await Promise.all(Object.entries(jobs).filter(([k]) => !only.length || only.some((o) => k.startsWith(o))).map(([k, fn]) => job(k, fn, { 'server-gpu-asks.json': 'static/server-gpu-asks.json', 'gpus-new.json': 'static/gpus-new.json' }[k])));
 await fs.writeFile(path.join(OUT, 'meta.json'), JSON.stringify({ lastRefresh: now() }, null, 1));

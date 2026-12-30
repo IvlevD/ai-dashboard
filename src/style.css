@@ -233,3 +233,22 @@ h1 .slash { color: var(--lime); text-shadow: 0 0 12px rgba(163,230,53,.6); }
 .badge.stale { color: var(--red); border-color: rgba(251,113,133,.6); background: rgba(251,113,133,.12); }
 .pill.stale { color: var(--red); background: rgba(251,113,133,.12); }
 .stale-text { color: var(--red, #fb7185); }
+
+/* ---------- trending orchestration / harnesses / ComfyUI models ---------- */
+.tbl.trend td.name { max-width: 230px; }
+.tbl.trend .tp-repo { display: block; font: var(--foot-size)/var(--foot-line) var(--mono); color: var(--dim); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tbl.trend .pill { margin-left: 0; margin-right: 4px; }
+.tbl.trend td.name .pill { margin-left: 6px; }
+.tbl.trend .tp-type { margin-left: 0; white-space: nowrap; }
+.tbl.trend .tp-sup { max-width: 220px; overflow: hidden; text-overflow: ellipsis; }
+.tbl.trend .tp-sup a { color: var(--cyan); }
+.tbl.trend .tp-kind { display: block; font: var(--foot-size)/var(--foot-line) var(--mono); color: var(--dim); }
+@media (max-width: 599px) { .tbl.trend .tp-sup { max-width: 150px; } }
+.tbl.trend { min-width: 560px; }
+.tbl.trend.comfy { min-width: 640px; }
+#orch .scroll, #harness .scroll, #comfy .scroll { overflow-x: auto; }
+@media (min-width: 900px) and (max-width: 1299px) {
+  #orch .tbl.trend, #harness .tbl.trend { min-width: 0; }
+  #orch .tbl.trend td.name, #harness .tbl.trend td.name { max-width: 150px; }
+  #orch .tbl.trend th, #orch .tbl.trend td, #harness .tbl.trend th, #harness .tbl.trend td { padding-left: 4px; padding-right: 4px; }
+}
