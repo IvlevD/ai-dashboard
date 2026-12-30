@@ -24,7 +24,8 @@ jobs:
       - name: Build static site
         run: npm run build
       - name: Commit refreshed data to main
-        if: github.event_name != 'push'
+        # Also commit push-triggered refreshes so main matches the published site.
+        # Commits pushed with GITHUB_TOKEN do not start another push workflow.
         run: |
           git config user.name  "dashboard-bot"
           git config user.email "dashboard-bot@users.noreply.github.com"

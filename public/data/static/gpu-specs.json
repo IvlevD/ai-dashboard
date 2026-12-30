@@ -34,7 +34,8 @@
   "rtx-a6000": 768,
   "rtx-a5000": 768,
   "rtx-6000-ada": 960,
-  "cmp-170hx": 1493
+  "cmp-170hx": 1493,
+  "cmp-100-210": 829.4
  },
  "itemSources": {
   "cmp-170hx": {
@@ -43,6 +44,21 @@
     "https://askgeek.io/en/gpus/NVIDIA/CMP-170HX-8-GB",
     "https://en.gamegpu.com/news/zhelezo/nvidia-cmp-170hx-pervye-testy-proizvoditelnosti-samoj-effektivnoj-serii-cmp-dlya-majninga-ethereum",
     "https://it-still-boots.github.io/cmp-170hx-docs/hardware/specifications/"
+   ]
+  },
+  "cmp-100-210": {
+   "note": "Stock CMP 100-210 (CMP 100HX-210): Volta GV100, 16 GB HBM2, 4096-bit, 829.4 GB/s, 250 W maximum via 8-pin EPS, PCIe 1.0 x1. Not the CMP 100-200, CMP 170HX or V100.",
+   "architecture": "Volta (GV100)",
+   "vramGB": 16,
+   "memoryType": "HBM2",
+   "memoryBusBits": 4096,
+   "bandwidthGBs": 829.4,
+   "tdpW": 250,
+   "powerConnector": "8-pin EPS",
+   "pcie": "PCIe 1.0 x1",
+   "urls": [
+    "https://www.techpowerup.com/gpu-specs/cmp-100hx-210.c4495",
+    "https://gpus.axiomgaming.net/gpu/cmp-100hx-210"
    ]
   }
  }

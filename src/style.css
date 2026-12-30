@@ -228,3 +228,8 @@ h1 .slash { color: var(--lime); text-shadow: 0 0 12px rgba(163,230,53,.6); }
 .rig-sum { border-style: dashed; }
 .pill.own { background: rgba(163,230,53,.14); color: var(--lime); }
 .rig-sum .r-r { white-space: normal; }
+
+/* Stale data markers */
+.badge.stale { color: var(--red); border-color: rgba(251,113,133,.6); background: rgba(251,113,133,.12); }
+.pill.stale { color: var(--red); background: rgba(251,113,133,.12); }
+.stale-text { color: var(--red, #fb7185); }

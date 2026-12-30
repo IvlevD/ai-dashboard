@@ -1,21 +1,51 @@
 {
- "asOf": "2026-12-30T15:45:11.000Z",
- "fetchedAt": "2026-12-30T17:00:23.823Z",
+ "asOf": "2026-12-30T19:30:25.000Z",
+ "fetchedAt": "2026-12-30T19:50:14.434Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
+   "source": "Hacker News",
+   "title": "SpaceX reportedly used Anthropic's models to train Grok without permission",
+   "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/",
+   "date": "2026-12-30T19:30:25.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Claude 5.6 now bans genealogical research",
+   "url": "https://imgur.com/a/3YQon9a",
+   "date": "2026-12-30T19:13:52.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "AI is destroying the UK job market — recruitment firm reports a near 80% drop in jobs for graduates, and programming roles are among the most impacted",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted",
+   "date": "2026-12-30T18:59:33.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "SpaceX covertly used Anthropic AI to train Grok",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "date": "2026-12-30T18:09:34.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Chinese chip smuggler builds legitimate data center business while selling $400 million worth of banned Nvidia chips",
+   "url": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips",
+   "date": "2026-12-30T17:45:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Shrooms.md – recreational drugs for your agent",
+   "url": "https://github.com/xraymemory/shrooms.md",
+   "date": "2026-12-30T16:34:35.000Z"
+  },
+  {
    "source": "Tom's Hardware",
    "title": "Handheld enthusiast taps the NPU for frame generation on the ROG Xbox Ally X — Ally FrameGen reduces FPS losses and input lag compared to GPU-based frame generation on Ryzen AI Z2 Extreme",
    "url": "https://www.tomshardware.com/video-games/handheld-gaming/handheld-enthusiast-taps-the-npu-for-frame-generation-on-the-rog-xbox-ally-x-ally-framegen-reduces-fps-losses-and-input-lag-compared-to-gpu-based-frame-generation-on-ryzen-ai-z2-extreme",
    "date": "2026-12-30T15:45:11.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
-   "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
-   "date": "2026-12-30T15:42:51.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -130,12 +160,6 @@
    "title": "Nvidia&#8217;s biggest startup bets since 2023, from AI labs to robots",
    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
    "date": "2026-12-29T16:05:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-   "url": "https://github.com/simeronAI/marlin",
-   "date": "2026-12-29T15:45:09.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -340,30 +364,6 @@
    "title": "AI taught robots to think. Now they need to learn to move.",
    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
    "date": "2026-12-15T08:24:23.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-   "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-   "date": "2026-12-14T21:38:06.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "VMware now requires “entitlement-verified logins” to access support articles",
-   "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
-   "date": "2026-12-11T21:21:37.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-   "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-   "date": "2026-12-10T21:02:53.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
-   "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-   "date": "2026-12-09T19:24:38.000Z"
   }
  ]
 }

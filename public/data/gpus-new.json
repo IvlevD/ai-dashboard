@@ -1,0 +1,83 @@
+{
+ "asOf": "2026-12-30",
+ "fetchedAt": "2026-12-30T19:51:31.429Z",
+ "status": "live",
+ "source": "Lowest new in-stock US price — rtx.live (NVIDIA), vga.live (AMD), IT Creations (RTX 3090); MSRP = launch price",
+ "sourceUrl": "https://rtx.live/",
+ "items": [
+  {
+   "label": "RTX 5090",
+   "slug": "rtx-5090",
+   "msrp": 1999,
+   "newLow": 6900,
+   "newSrc": "rtx.live, in stock (as of 2026-12-30)",
+   "newUrl": "https://rtx.live/",
+   "asOf": "2026-12-30"
+  },
+  {
+   "label": "RTX 3090",
+   "slug": "rtx-3090-24",
+   "msrp": 1499,
+   "msrpSrc": "NVIDIA launch price, Sep 1 2020",
+   "newLow": 2895,
+   "newSrc": "IT Creations, MSI Ventus 3X, new condition, in stock (as of 2026-12-30)",
+   "newUrl": "https://www.itcreations.com/product/132529",
+   "note": "Out of production since 2022; mainstream retail stock is gone. This is a leftover-stock reseller price, not a mainstream retail price.",
+   "asOf": "2026-12-30"
+  },
+  {
+   "label": "RTX 5080",
+   "slug": "rtx-5080",
+   "msrp": 999,
+   "newLow": 1880,
+   "newSrc": "rtx.live, in stock (as of 2026-12-30)",
+   "newUrl": "https://rtx.live/",
+   "asOf": "2026-12-30"
+  },
+  {
+   "label": "RTX 5070 Ti",
+   "slug": "rtx-5070-ti",
+   "msrp": 749,
+   "newLow": 1370,
+   "newSrc": "rtx.live, in stock (as of 2026-12-30)",
+   "newUrl": "https://rtx.live/",
+   "asOf": "2026-12-30"
+  },
+  {
+   "label": "RTX 5070",
+   "slug": "rtx-5070",
+   "msrp": 549,
+   "newLow": 910,
+   "newSrc": "rtx.live, in stock (as of 2026-12-30)",
+   "newUrl": "https://rtx.live/",
+   "asOf": "2026-12-30"
+  },
+  {
+   "label": "RTX 5060 Ti 16GB",
+   "slug": "rtx-5060-ti-16",
+   "msrp": 429,
+   "newLow": 770,
+   "newSrc": "rtx.live, in stock (as of 2026-12-30)",
+   "newUrl": "https://rtx.live/",
+   "asOf": "2026-12-30"
+  },
+  {
+   "label": "RX 9070 XT",
+   "slug": "rx-9070-xt",
+   "msrp": 599,
+   "newLow": 970,
+   "newSrc": "vga.live, in stock (as of 2026-12-30)",
+   "newUrl": "https://vga.live/",
+   "asOf": "2026-12-30"
+  },
+  {
+   "label": "RTX 3060 12GB",
+   "slug": "rtx-3060-12",
+   "msrp": 329,
+   "newLow": 390,
+   "newSrc": "rtx.live, in stock (as of 2026-12-30)",
+   "newUrl": "https://rtx.live/",
+   "asOf": "2026-12-30"
+  }
+ ]
+}

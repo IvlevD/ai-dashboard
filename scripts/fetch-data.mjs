@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Fetches live data snapshots into public/data/*.json.
 // Every output file has: { asOf, fetchedAt, status: 'live'|'snapshot'|'sample', source, sourceUrl, items }
-// If a fetch fails, the previous JSON file is kept untouched (so the site never goes blank).
+// If a fetch fails, previous data and its original dates are kept and marked stale (so the site never goes blank).
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -27,10 +27,32 @@ async function save(name, data) {
   const n = Array.isArray(data.items) ? data.items.length : Object.keys(data.items || {}).length;
   console.log(`✓ ${name.padEnd(24)} ${String(n).padStart(4)} items  [${data.status}]`);
 }
-async function job(name, fn) {
-  try { await save(name, await fn()); }
-  catch (e) { console.warn(`✗ ${name}: ${e.message} (keeping previous file)`); }
+async function readData(name) {
+  try { return JSON.parse(await fs.readFile(path.join(OUT, name), 'utf8')); } catch { return null; }
 }
+async function job(name, fn, fallback) {
+  try { await save(name, await fn()); }
+  catch (e) {
+    console.warn(`✗ ${name}: ${e.message} (keeping previous data and marking it stale)`);
+    const prev = await readData(name) || (fallback ? await readData(fallback) : null);
+    if (prev) await save(name, { ...prev, stale: true, staleSince: prev.staleSince || now(), lastAttemptAt: now(), error: String(e.message) });
+  }
+}
+
+function decodeHtml(x) {
+  return String(x ?? '').replace(/<!--[\s\S]*?-->/g, '').replace(/<[^>]+>/g, ' ')
+    .replace(/&#(x[\da-f]+|\d+);/gi, (_, n) => String.fromCodePoint(n[0].toLowerCase() === 'x' ? parseInt(n.slice(1), 16) : +n))
+    .replace(/&(amp|quot|apos|lt|gt|nbsp|ndash|mdash|minus);/g, (_, n) => ({ amp: '&', quot: '"', apos: "'", lt: '<', gt: '>', nbsp: ' ', ndash: '–', mdash: '—', minus: '−' })[n])
+    .replace(/\s+/g, ' ').trim();
+}
+const visibleText = (html) => decodeHtml(html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' '));
+const money = (x) => +String(x).replace(/[$,]/g, '');
+function sourceDay(text) {
+  const d = new Date(text + ' 12:00:00 UTC');
+  if (isNaN(+d)) throw new Error(`unrecognized source date: ${text}`);
+  return d.toISOString().slice(0, 10);
+}
+const todayET = () => new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' });
 // Next.js RSC payload -> plain text
 function nextFlight(html) {
   const chunks = [...html.matchAll(/self\.__next_f\.push\(\[1,"((?:[^"\\]|\\.)*)"\]\)/g)].map((m) => m[1]);
@@ -73,12 +95,25 @@ async function stocks() {
   const to = new Date(), from = new Date(Date.now() - 35 * 864e5);
   const ymd = (d) => d.toISOString().slice(0, 10);
   const items = [];
+  let nasdaqDown = false, usedYahoo = false, usedNasdaq = false;
   for (const q of quotes) {
     let spark = [];
-    try {
-      const c = await get(`https://api.nasdaq.com/api/quote/${q.symbol}/chart?assetclass=stocks&fromdate=${ymd(from)}&todate=${ymd(to)}`, { json: true });
-      spark = (c.data?.chart || []).map((p) => +(+p.y).toFixed(2));
-    } catch (e) { console.warn('  spark', q.symbol, e.message); }
+    // Nasdaq chart API currently fails; use Yahoo Finance daily closes and stop retrying Nasdaq for this run after a failure.
+    if (!nasdaqDown) {
+      try {
+        const c = await get(`https://api.nasdaq.com/api/quote/${q.symbol}/chart?assetclass=stocks&fromdate=${ymd(from)}&todate=${ymd(to)}`, { json: true, timeout: 8000 });
+        spark = (c.data?.chart || []).map((p) => +(+p.y).toFixed(2));
+        if (!spark.length) throw new Error('empty Nasdaq chart');
+        usedNasdaq = true;
+      } catch (e) { nasdaqDown = true; console.warn('  spark nasdaq', q.symbol, e.message); }
+    }
+    if (!spark.length) {
+      try {
+        const c = await get(`https://query1.finance.yahoo.com/v8/finance/chart/${q.symbol}?range=1mo&interval=1d`, { json: true, timeout: 8000 });
+        spark = (c.chart?.result?.[0]?.indicators?.quote?.[0]?.close || []).filter((v) => v != null && Number.isFinite(v)).map((v) => +v.toFixed(2));
+        if (spark.length) usedYahoo = true;
+      } catch (e) { console.warn('  spark yahoo', q.symbol, e.message); }
+    }
     items.push({ symbol: q.symbol, name: q.onAirName || q.name, price: n(q.last), prevClose: n(q.previous_day_closing), change: n(q.change),
       changePct: n(q.change_pct), marketCap: q.mktcapView || null, spark, marketTime: q.last_time ? new Date(q.last_time).toISOString() : null });
     await sleep(120);
@@ -87,7 +122,7 @@ async function stocks() {
   const order = new Map(TICKERS.map((t, i) => [t, i]));
   items.sort((a, b) => order.get(a.symbol) - order.get(b.symbol));
   const asOf = items.map((i) => i.marketTime).filter(Boolean).sort().at(-1);
-  return { asOf, fetchedAt: now(), status: 'live', delayed: true, source: 'CNBC quote service + Nasdaq chart API (unofficial, may be delayed)', sourceUrl: 'https://www.cnbc.com/quotes/NVDA', items };
+  return { asOf, fetchedAt: now(), status: 'live', delayed: true, source: `CNBC quote service + ${[usedNasdaq ? 'Nasdaq chart API' : '', usedYahoo ? 'Yahoo Finance chart API' : ''].filter(Boolean).join(' / ') || 'chart history unavailable'} (unofficial, may be delayed)`, sourceUrl: 'https://www.cnbc.com/quotes/NVDA', items };
 }
 
 // ---------------- News (RSS) ----------------
@@ -151,18 +186,26 @@ async function artificialAnalysis() {
   const html = await get('https://artificialanalysis.ai/leaderboards/models', { timeout: 45000 });
   const t = nextFlight(html) || html.replace(/\\"/g, '"');
   const out = new Map();
+  const add = (o) => {
+    if (!o || o.intelligenceIndex == null || o.deprecated || !Number.isFinite(+o.intelligenceIndex)) return;
+    const slug = typeof o.slug === 'string' ? o.slug : o.id;
+    if (!slug || !(o.shortName || o.name)) return;
+    if (!out.has(slug)) out.set(slug, { slug, name: o.shortName || o.name, creator: o.modelCreatorName, color: o.modelCreatorColor,
+      openWeights: !!o.isOpenWeights, reasoning: !!o.isReasoning, index: +(+o.intelligenceIndex).toFixed(1),
+      priceIn: o.price1mInputTokens ?? null, priceOut: o.price1mOutputTokens ?? null, speed: o.outputSpeed ? Math.round(o.outputSpeed) : null,
+      context: o.contextWindowTokens ?? null });
+  };
+  // Current pages embed models in initialModels; slugs moved into a shared release object.
+  let mi = 0;
+  while ((mi = t.indexOf('"initialModels":[', mi)) !== -1) {
+    const start = mi + '"initialModels":'.length; mi = start + 1;
+    try { for (const o of JSON.parse(matchBracket(t, start))) add(o); } catch {}
+  }
   let idx = 0;
   while ((idx = t.indexOf('{"slug":"', idx)) !== -1) {
     const s = matchBracket(t, idx); idx += 8;
     if (!s || !s.includes('"intelligenceIndex"')) continue;
-    try {
-      const o = JSON.parse(s);
-      if (o.intelligenceIndex == null || o.deprecated) continue;
-      if (!out.has(o.slug)) out.set(o.slug, { slug: o.slug, name: o.shortName || o.name, creator: o.modelCreatorName, color: o.modelCreatorColor,
-        openWeights: !!o.isOpenWeights, reasoning: !!o.isReasoning, index: +o.intelligenceIndex.toFixed(1),
-        priceIn: o.price1mInputTokens ?? null, priceOut: o.price1mOutputTokens ?? null, speed: o.outputSpeed ? Math.round(o.outputSpeed) : null,
-        context: o.contextWindowTokens ?? null });
-    } catch {}
+    try { add(JSON.parse(s)); } catch {}
   }
   const items = [...out.values()].sort((a, b) => b.index - a.index);
   if (items.length < 10) throw new Error('AA parse failed');
@@ -210,32 +253,186 @@ const GPUS = [
   ['quadro-rtx-8000', 'Quadro RTX 8000', 'workstation', 48], ['rtx-a6000', 'RTX A6000', 'workstation', 48], ['rtx-a5000', 'RTX A5000', 'workstation', 24], ['rtx-6000-ada', 'RTX 6000 Ada', 'workstation', 48],
   // 8 GB SKU; VRAM stored as 64 GB (unlocked). GPU Sold started tracking this slug in late 2026.
   ['cmp-170hx', 'CMP 170HX', 'mining', 64],
+  // Volta GV100; distinct from CMP 100-200 and CMP 170HX. Specs are stored in static/gpu-specs.json.
+  ['cmp-100-210', 'CMP 100-210', 'mining', 16],
 ];
 async function usedGpus() {
   const items = [];
+  const prev = await readData('gpus-used.json');
+  const previous = new Map((prev?.items || []).map((x) => [x.slug, x]));
+  let fresh = 0;
   for (const [slug, label, kind, vram] of GPUS) {
     try {
       const html = await get(`https://gpusold.com/gpu/${slug}`);
+      const canonical = html.match(/<link[^>]+rel="canonical"[^>]+href="([^"]+)"/)?.[1];
+      if (canonical && new URL(canonical).pathname.replace(/\/$/, '') !== `/gpu/${slug}`) throw new Error(`unexpected GPU page: ${canonical}`);
       const t = nextFlight(html);
       const hi = t.indexOf('"history":[');
-      const history = hi > -1 ? JSON.parse(matchBracket(t, hi + 10)) : [];
-      const m = html.match(/sells for about \$([\d,]+)[^.]*?based on (\d+) sales in the last (\d+) days/);
-      const r = html.match(/Most sell between \$([\d,]+) and \$([\d,]+)/);
+      if (hi < 0) throw new Error('GPU Sold history not found');
+      const history = JSON.parse(matchBracket(t, hi + 10));
+      if (!Array.isArray(history) || history.some((h) => !/^\d{4}-\d{2}-\d{2}$/.test(h.date) || (h.median != null && !Number.isFinite(h.median)))) throw new Error('GPU Sold history format changed');
+      const visible = visibleText(html);
+      // Supports the original wording and the wording introduced in December 2026.
+      const summaryRe = /sells for about \$([\d,]+)[^.]*?based on ([\d,]+) (?:(?:completed|qualifying) )?sales(?: GPU Sold tracked)? in the last (\d+) days/;
+      const m = visible.match(summaryRe) || html.match(summaryRe);
+      const noPrice = t.match(/There (?:were|was) ([\d,]+) qualifying sales? in the last (\d+) days, from \$([\d,]+) to \$([\d,]+), shipping included: (too few|too spread out) to call (?:a|one) typical price yet\./);
+      const noTypical = /No typical price today\./.test(visible) || !!noPrice;
+      if (!m && !noTypical) throw new Error('GPU Sold price summary not recognized');
+      const r = visible.match(/Most sell between \$([\d,]+) and \$([\d,]+)/) || html.match(/Most sell between \$([\d,]+) and \$([\d,]+)/);
+      if (m && !r) throw new Error('GPU Sold typical price range not recognized');
       const num = (s) => +s.replace(/,/g, '');
-      const median = m ? num(m[1]) : null; // null => no reliable "typical" price today
+      if (!history.length) throw new Error('GPU Sold history is empty');
+      const updated = (visible.match(/Updated ([A-Z][a-z]{2} \d{1,2}, \d{4})/) || [])[1];
+      const median = m ? num(m[1]) : null; // null => GPU Sold explicitly has no reliable typical price today
       const last = history.at(-1);
       const weekAgo = history.at(-8);
       const item = { slug, label, kind, vram, median, lastTape: last?.median ?? null, lastDate: last?.date ?? null,
-        range: r ? [num(r[1]), num(r[2])] : null, sales: m ? +m[2] : null, windowDays: m ? +m[3] : null,
-        change7d: last && weekAgo ? +(((last.median - weekAgo.median) / weekAgo.median) * 100).toFixed(1) : null,
-        history: history.map((h) => [h.date, h.median, h.n]), url: `https://gpusold.com/gpu/${slug}` };
+        range: m && r ? [num(r[1]), num(r[2])] : null,
+        sales: m ? num(m[2]) : noPrice ? num(noPrice[1]) : null,
+        windowDays: m ? +m[3] : noPrice ? +noPrice[2] : null,
+        change7d: last && weekAgo && last.median != null && weekAgo.median ? +(((last.median - weekAgo.median) / weekAgo.median) * 100).toFixed(1) : null,
+        history: history.map((h) => [h.date, h.median, h.n]), url: `https://gpusold.com/gpu/${slug}`, fetchedAt: now() };
+      if (updated) item.sourceUpdated = sourceDay(updated);
+      if (!m) item.noPriceReason = noPrice
+        ? `${num(noPrice[1])} qualifying sales in the last ${noPrice[2]} days were ${noPrice[5] === 'too few' ? 'too few' : 'too spread out'} for a typical price; last daily sold median shown.`
+        : 'GPU Sold has no typical price today; last daily sold median shown.';
       if (slug === 'cmp-170hx') item.vramNote = '64 GB after the cmpunlocker driver patch (8 GB SKU); 8 GB stock. The 10 GB SKU unlocks to 40 GB.';
-      items.push(item);
-    } catch (e) { console.warn('  gpu', slug, e.message); }
+      if (slug === 'cmp-100-210') {
+        item.specs = 'Volta GV100 · 16 GB HBM2 (4096-bit) · 829.4 GB/s · 250 W max, 8-pin EPS · stock PCIe 1.0 x1';
+        item.specUrl = 'https://www.techpowerup.com/gpu-specs/cmp-100hx-210.c4495';
+      }
+      items.push(item); fresh++;
+    } catch (e) {
+      console.warn('  gpu', slug, e.message);
+      const old = previous.get(slug);
+      if (old) items.push({ ...old, stale: true, staleSince: old.staleSince || now(), fetchedAt: old.fetchedAt || prev.fetchedAt, error: String(e.message) });
+    }
     await sleep(400);
   }
-  if (items.length < 8) throw new Error('too few GPUs');
-  return { asOf: items.map((i) => i.lastDate).filter(Boolean).sort().at(-1), fetchedAt: now(), status: 'live', source: 'GPU Sold — US eBay sold-listing medians, shipping included', sourceUrl: 'https://gpusold.com/', items };
+  if (fresh < 8) throw new Error('too few GPUs');
+  const current = items.filter((i) => !i.stale);
+  return { asOf: current.map((i) => i.lastDate).filter(Boolean).sort().at(-1), fetchedAt: now(), status: 'live', source: 'GPU Sold — US eBay sold-listing medians, shipping included', sourceUrl: 'https://gpusold.com/', items };
+}
+
+// ---------------- Server GPU asking prices (CresvaMent) ----------------
+async function serverAsks() {
+  const base = await readData('static/server-gpu-asks.json');
+  const html = await get(base.sourceUrl);
+  const text = visibleText(html);
+  const dm = text.match(/daily index of US eBay asking prices,\s*([A-Z][a-z]+ \d{1,2}, \d{4}) snapshot/);
+  if (!dm) throw new Error('CresvaMent snapshot date not found');
+  const table = html.match(/<table[^>]*class="price-index-table"[^>]*>([\s\S]*?)<\/table>/)?.[1];
+  if (!table) throw new Error('CresvaMent price table not found');
+  const rows = new Map();
+  for (const tr of table.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/g)) {
+    const name = tr[1].match(/<th[^>]*scope="row"[^>]*>([\s\S]*?)<\/th>/);
+    if (!name) continue;
+    const cells = [...tr[1].matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)].map((x) => decodeHtml(x[1]));
+    rows.set(decodeHtml(name[1]).replace(/^NVIDIA\s+/, ''), cells);
+  }
+  const prev = (await readData('server-gpu-asks.json')) || base;
+  let fresh = 0;
+  const items = base.items.map((b) => {
+    const c = rows.get(b.label);
+    if (c && /^\$[\d,]+(?:\.\d+)?$/.test(c[0])) {
+      fresh++;
+      const listings = parseInt(c[2], 10);
+      return { label: b.label, ask: money(c[0]), chg: c[3] || '—', listings: Number.isFinite(listings) ? listings : null, asOf: sourceDay(dm[1]) };
+    }
+    const old = prev.items.find((x) => x.label === b.label) || b;
+    return { ...old, asOf: old.asOf || prev.asOf, stale: true, error: 'Card missing from CresvaMent table' };
+  });
+  if (!fresh) throw new Error('CresvaMent parse failed');
+  return { asOf: sourceDay(dm[1]), fetchedAt: now(), status: 'live', source: base.source, sourceUrl: base.sourceUrl, items };
+}
+
+// ---------------- New GPU retail prices (rtx.live, vga.live, IT Creations) ----------------
+async function newGpus() {
+  const base = await readData('static/gpus-new.json');
+  const prev = (await readData('gpus-new.json')) || base;
+  const pages = new Map();
+  const sources = {
+    rtx: { name: 'rtx.live', url: 'https://rtx.live/' },
+    vga: { name: 'vga.live', url: 'https://vga.live/' },
+    itc: { name: 'IT Creations', url: 'https://www.itcreations.com/product/132529' },
+  };
+  await Promise.all(Object.entries(sources).map(async ([k, src]) => {
+    try { pages.set(k, { html: await get(src.url) }); }
+    catch (e) { pages.set(k, { error: e.message }); }
+  }));
+  const summary = (k) => {
+    const p = pages.get(k);
+    if (p.error) throw new Error(p.error);
+    const text = visibleText(p.html);
+    const dm = text.match(/Prices in stock now,\s*([A-Z][a-z]{2,8} \d{1,2})\s*,?\s*(\d{4})/);
+    if (!dm) throw new Error(`${sources[k].name} date not found`);
+    return { html: p.html, asOf: sourceDay(`${dm[1]}, ${dm[2]}`) };
+  };
+  let fresh = 0;
+  const items = base.items.map((b) => {
+    try {
+      let price, asOf, key;
+      if (b.slug === 'rtx-3090-24') {
+        key = 'itc';
+        const p = pages.get(key); if (p.error) throw new Error(p.error);
+        const products = [];
+        const walk = (o) => {
+          if (!o || typeof o !== 'object') return;
+          if (Array.isArray(o)) return o.forEach(walk);
+          if (o['@type'] === 'Product') products.push(o);
+          if (o['@graph']) walk(o['@graph']);
+        };
+        for (const m of p.html.matchAll(/<script[^>]*application\/ld(?:\+|&#x2B;)json[^>]*>([\s\S]*?)<\/script>/gi)) {
+          try { walk(JSON.parse(m[1])); } catch {}
+        }
+        const product = products.find((o) => o.mpn === 'G3090V3X24C-RETAIL');
+        const offer = product?.offers;
+        if (!offer || offer.priceCurrency !== 'USD') throw new Error('IT Creations RTX 3090 offer not found');
+        if (!/\/InStock$/.test(offer.availability || '') || !/\/NewCondition$/.test(offer.itemCondition || '')) throw new Error('IT Creations RTX 3090 is not listed as new and in stock');
+        price = +offer.price;
+        const d = visibleText(p.html).match(/[Pp]ricing as of (\d{2})\/(\d{2})\/(\d{4})/);
+        asOf = d ? `${d[3]}-${d[1]}-${d[2]}` : todayET();
+      } else {
+        key = b.slug === 'rx-9070-xt' ? 'vga' : 'rtx';
+        const p = summary(key); asOf = p.asOf;
+        if (b.slug === 'rtx-3060-12') {
+          const section = p.html.slice(Math.max(0, p.html.indexOf('Cheapest in stock, per GPU')));
+          for (const a of section.matchAll(/<article[\s\S]*?<\/article>/g)) {
+            const article = a[0];
+            if (!/<span class="font-semibold text-accent">RTX 3060<\/span>/.test(article)) continue;
+            const title = article.match(/<h3[\s\S]*?<\/h3>/)?.[0] || '';
+            if (!/\b12\s?GB\b/i.test(decodeHtml(title))) continue;
+            const pm = article.match(/<span class="price[^"]*">\s*\$([\d,]+(?:\.\d+)?)\s*<\/span>/);
+            if (pm) price = money(pm[1]);
+            break;
+          }
+        } else {
+          for (const a of p.html.matchAll(/<li>\s*<a href="\/gpus\/[^"]+"[^>]*>([\s\S]*?)<\/a>\s*<\/li>/g)) {
+            const name = a[1].match(/<span class="block truncate text-sm font-semibold[^"]*">([\s\S]*?)<\/span>/);
+            if (!name || decodeHtml(name[1]) !== b.label) continue;
+            const stock = a[1].match(/(\d+) of \d+ in stock/);
+            const pm = a[1].match(/<span class="price[^"]*">\s*\$([\d,]+(?:\.\d+)?)\s*<\/span>/);
+            if (stock && +stock[1] > 0 && pm) price = money(pm[1]);
+            break;
+          }
+        }
+      }
+      if (!(price > 0)) throw new Error(`no current in-stock new price for ${b.label}`);
+      fresh++;
+      const item = { ...b, newLow: price, newSrc: key === 'itc' ? `IT Creations, MSI Ventus 3X, new condition, in stock (as of ${asOf})` : `${sources[key].name}, in stock (as of ${asOf})`,
+        newUrl: key === 'itc' ? b.newUrl : sources[key].url, asOf };
+      if (key === 'itc') item.note = 'Out of production since 2022; mainstream retail stock is gone. This is a leftover-stock reseller price, not a mainstream retail price.';
+      return item;
+    } catch (e) {
+      console.warn('  new gpu', b.slug, e.message);
+      const old = prev.items.find((x) => x.slug === b.slug) || b;
+      return { ...old, asOf: old.asOf || prev.asOf, stale: true, staleSince: old.staleSince || now(), error: String(e.message) };
+    }
+  });
+  if (!fresh) throw new Error('no new GPU prices');
+  return { asOf: items.filter((x) => !x.stale).map((x) => x.asOf).sort().at(-1), fetchedAt: now(), status: 'live',
+    source: 'Lowest new in-stock US price — rtx.live (NVIDIA), vga.live (AMD), IT Creations (RTX 3090); MSRP = launch price',
+    sourceUrl: 'https://rtx.live/', items };
 }
 
 // ---------------- RAM + SSD indices (RAMList daily CSV) ----------------
@@ -321,8 +518,8 @@ async function youtube() {
 const only = process.argv.slice(2);
 const jobs = { 'stocks.json': stocks, 'news.json': news, 'youtube.json': youtube, 'hf-trending.json': hfTrending, 'hf-abliterated.json': hfAbliterated,
   'aa-leaderboard.json': artificialAnalysis, 'openrouter.json': openrouter, 'datacenters.json': datacenters,
-  'gpus-used.json': usedGpus, 'cmp170hx.json': cmp170hx, 'ram.json': ramIndex, 'ssd.json': ssdIndex };
+  'gpus-used.json': usedGpus, 'server-gpu-asks.json': serverAsks, 'gpus-new.json': newGpus, 'cmp170hx.json': cmp170hx, 'ram.json': ramIndex, 'ssd.json': ssdIndex };
 await fs.mkdir(OUT, { recursive: true });
-await Promise.all(Object.entries(jobs).filter(([k]) => !only.length || only.some((o) => k.startsWith(o))).map(([k, fn]) => job(k, fn)));
+await Promise.all(Object.entries(jobs).filter(([k]) => !only.length || only.some((o) => k.startsWith(o))).map(([k, fn]) => job(k, fn, { 'server-gpu-asks.json': 'static/server-gpu-asks.json', 'gpus-new.json': 'static/gpus-new.json' }[k])));
 await fs.writeFile(path.join(OUT, 'meta.json'), JSON.stringify({ lastRefresh: now() }, null, 1));
 console.log('done', now());

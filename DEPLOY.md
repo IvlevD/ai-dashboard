@@ -46,9 +46,9 @@ Upload the **contents** of `dist/` (not the folder itself) in Porkbun's Static H
 
 | Data | How it refreshes |
 |---|---|
-| Stocks, news, HF trending + abliterated, Artificial Analysis, OpenRouter usage, Epoch datacenters, used-GPU prices, RAM/SSD indices | `npm run fetch` (GitHub Action) → `public/data/*.json` |
+| Stocks, news, HF trending + abliterated, Artificial Analysis, OpenRouter usage, Epoch datacenters, used-GPU prices, new-GPU retail, server-GPU asks, RAM/SSD indices | `npm run fetch` (GitHub Action) → `public/data/*.json` |
 | HF trending | also re-fetched **in the browser** on page load (HF API is keyless + CORS-friendly) |
-| LMArena, new-GPU retail, local AI boxes, server RAM, server-GPU asks, datacenter notes | hand-researched snapshots in `public/data/static/*.json` — edit the JSON (keep `asOf` + `sourceUrl`) |
+| LMArena, local AI boxes, server RAM, datacenter notes | hand-researched snapshots in `public/data/static/*.json` — edit the JSON (keep `asOf` + `sourceUrl`) |
 | GPU memory-bandwidth specs, "Your fleet" | static reference/config JSON |
 
 The page itself also reloads every 30 minutes when left open on a wall display.
