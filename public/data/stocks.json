@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-29T21:10:00.000Z",
- "fetchedAt": "2026-12-29T23:51:29.717Z",
+ "asOf": "2026-12-29T00:00:00.000Z",
+ "fetchedAt": "2026-12-30T06:41:21.239Z",
  "status": "live",
  "delayed": true,
  "source": "CNBC quote service + Nasdaq chart API (unofficial, may be delayed)",
@@ -10,265 +10,265 @@
    "symbol": "NVDA",
    "name": "Nvidia Corp",
    "price": 140.11,
-   "prevClose": 141.85,
+   "prevClose": 140.11,
    "change": -1.74,
    "changePct": -1.23,
    "marketCap": "3.363T",
    "spark": [],
-   "marketTime": "2026-12-29T21:00:00.000Z"
+   "marketTime": "2026-12-29T00:00:00.000Z"
   },
   {
    "symbol": "AMD",
    "name": "Advanced Micro",
    "price": 476.95,
-   "prevClose": 484.13,
+   "prevClose": 476.95,
    "change": -7.18,
    "changePct": -1.48,
    "marketCap": "782.239B",
    "spark": [],
-   "marketTime": "2026-12-29T21:00:00.000Z"
+   "marketTime": "2026-12-29T00:00:00.000Z"
   },
   {
    "symbol": "AVGO",
    "name": "Broadcom",
    "price": 397.98,
-   "prevClose": 404.12,
+   "prevClose": 397.98,
    "change": -6.14,
    "changePct": -1.52,
    "marketCap": "1.904T",
    "spark": [],
-   "marketTime": "2026-12-29T21:00:00.000Z"
+   "marketTime": "2026-12-29T00:00:00.000Z"
   },
   {
    "symbol": "TSM",
    "name": "Taiwan Semi",
    "price": 342.59,
-   "prevClose": 348.03,
+   "prevClose": 342.59,
    "change": -5.44,
    "changePct": -1.56,
    "marketCap": "1.777T",
    "spark": [],
-   "marketTime": "2026-12-29T21:10:00.000Z"
+   "marketTime": "2026-12-29T00:00:00.000Z"
   },
   {
    "symbol": "MSFT",
    "name": "Microsoft",
    "price": 461.84,
-   "prevClose": 463.73,
+   "prevClose": 461.84,
    "change": -1.89,
    "changePct": -0.41,
    "marketCap": "3.43T",
    "spark": [],
-   "marketTime": "2026-12-29T21:00:00.000Z"
+   "marketTime": "2026-12-29T00:00:00.000Z"
   },
   {
    "symbol": "GOOGL",
    "name": "Alphabet Class A",
    "price": 285.55,
-   "prevClose": 290.16,
+   "prevClose": 285.55,
    "change": -4.61,
    "changePct": -1.59,
    "marketCap": "3.425T",
    "spark": [],
-   "marketTime": "2026-12-29T21:00:00.000Z"
+   "marketTime": "2026-12-29T00:00:00.000Z"
   },
   {
    "symbol": "META",
    "name": "Meta Platforms",
    "price": 722.07,
-   "prevClose": 729.11,
+   "prevClose": 722.07,
    "change": -7.04,
    "changePct": -0.97,
    "marketCap": "1.875T",
    "spark": [],
-   "marketTime": "2026-12-29T21:00:00.000Z"
+   "marketTime": "2026-12-29T00:00:00.000Z"
   },
   {
    "symbol": "AMZN",
    "name": "Amazon.com",
    "price": 273.99,
-   "prevClose": 274.04,
+   "prevClose": 273.99,
    "change": -0.05,
    "changePct": -0.02,
    "marketCap": "2.963T",
    "spark": [],
-   "marketTime": "2026-12-29T21:00:00.000Z"
+   "marketTime": "2026-12-29T00:00:00.000Z"
   },
   {
    "symbol": "AAPL",
    "name": "Apple Inc.",
    "price": 343.4,
-   "prevClose": 343.76,
+   "prevClose": 343.4,
    "change": -0.36,
    "changePct": -0.1,
    "marketCap": "4.99T",
    "spark": [],
-   "marketTime": "2026-12-29T21:00:00.000Z"
+   "marketTime": "2026-12-29T00:00:00.000Z"
   },
   {
    "symbol": "ORCL",
    "name": "Oracle",
    "price": 115.26,
-   "prevClose": 117.71,
+   "prevClose": 115.26,
    "change": -2.45,
    "changePct": -2.08,
    "marketCap": "361.853B",
    "spark": [],
-   "marketTime": "2026-12-29T21:10:00.000Z"
+   "marketTime": "2026-12-29T00:00:00.000Z"
   },
   {
    "symbol": "SMCI",
    "name": "Super Micro Computer",
    "price": 26.34,
-   "prevClose": 26.73,
+   "prevClose": 26.34,
    "change": -0.39,
    "changePct": -1.46,
    "marketCap": "17.423B",
    "spark": [],
-   "marketTime": "2026-12-29T21:00:00.000Z"
+   "marketTime": "2026-12-29T00:00:00.000Z"
   },
   {
    "symbol": "ARM",
    "name": "ARM Holdings PLC",
    "price": 179.79,
-   "prevClose": 187.12,
+   "prevClose": 179.79,
    "change": -7.33,
    "changePct": -3.92,
    "marketCap": "192.375B",
    "spark": [],
-   "marketTime": "2026-12-29T21:00:00.000Z"
+   "marketTime": "2026-12-29T00:00:00.000Z"
   },
   {
    "symbol": "MU",
    "name": "Micron Technology, Inc",
    "price": 712.35,
-   "prevClose": 746.26,
+   "prevClose": 712.35,
    "change": -33.91,
    "changePct": -4.54,
    "marketCap": "805.422B",
    "spark": [],
-   "marketTime": "2026-12-29T21:00:00.000Z"
+   "marketTime": "2026-12-29T00:00:00.000Z"
   },
   {
    "symbol": "INTC",
    "name": "Intel",
    "price": 57.5,
-   "prevClose": 58.44,
+   "prevClose": 57.5,
    "change": -0.94,
    "changePct": -1.61,
    "marketCap": "305.613B",
    "spark": [],
-   "marketTime": "2026-12-29T21:00:00.000Z"
+   "marketTime": "2026-12-29T00:00:00.000Z"
   },
   {
    "symbol": "ASML",
    "name": "ASML Holding",
    "price": 1375.28,
-   "prevClose": 1402.11,
+   "prevClose": 1375.28,
    "change": -26.83,
    "changePct": -1.91,
    "marketCap": "533.812B",
    "spark": [],
-   "marketTime": "2026-12-29T21:00:00.000Z"
+   "marketTime": "2026-12-29T00:00:00.000Z"
   },
   {
    "symbol": "QCOM",
    "name": "Qualcomm",
    "price": 163.08,
-   "prevClose": 164.41,
+   "prevClose": 163.08,
    "change": -1.33,
    "changePct": -0.81,
    "marketCap": "174.496B",
    "spark": [],
-   "marketTime": "2026-12-29T21:00:00.000Z"
+   "marketTime": "2026-12-29T00:00:00.000Z"
   },
   {
    "symbol": "MRVL",
    "name": "Marvell Technology",
    "price": 159.62,
-   "prevClose": 161.91,
+   "prevClose": 159.62,
    "change": -2.29,
    "changePct": -1.41,
    "marketCap": "140.068B",
    "spark": [],
-   "marketTime": "2026-12-29T21:00:00.000Z"
+   "marketTime": "2026-12-29T00:00:00.000Z"
   },
   {
    "symbol": "DELL",
    "name": "Dell Technologies",
    "price": 357.18,
-   "prevClose": 357.63,
+   "prevClose": 357.18,
    "change": -0.45,
    "changePct": -0.13,
    "marketCap": "222.713B",
    "spark": [],
-   "marketTime": "2026-12-29T21:10:00.000Z"
+   "marketTime": "2026-12-29T00:00:00.000Z"
   },
   {
    "symbol": "PLTR",
    "name": "Palantir",
    "price": 208.53,
-   "prevClose": 206.82,
+   "prevClose": 208.53,
    "change": 1.71,
    "changePct": 0.83,
    "marketCap": "502.453B",
    "spark": [],
-   "marketTime": "2026-12-29T21:00:00.000Z"
+   "marketTime": "2026-12-29T00:00:00.000Z"
   },
   {
    "symbol": "CRWV",
    "name": "CoreWeave",
    "price": 56.46,
-   "prevClose": 57.79,
+   "prevClose": 56.46,
    "change": -1.33,
    "changePct": -2.3,
    "marketCap": "31.697B",
    "spark": [],
-   "marketTime": "2026-12-29T21:00:00.000Z"
+   "marketTime": "2026-12-29T00:00:00.000Z"
   },
   {
    "symbol": "VRT",
    "name": "Vertiv Holdings Co",
    "price": 183.45,
-   "prevClose": 187.58,
+   "prevClose": 183.45,
    "change": -4.13,
    "changePct": -2.2,
    "marketCap": "70.639B",
    "spark": [],
-   "marketTime": "2026-12-29T21:10:00.000Z"
+   "marketTime": "2026-12-29T00:00:00.000Z"
   },
   {
    "symbol": "ANET",
    "name": "Arista Networks",
    "price": 232.72,
-   "prevClose": 234.69,
+   "prevClose": 232.72,
    "change": -1.97,
    "changePct": -0.84,
    "marketCap": "294.019B",
    "spark": [],
-   "marketTime": "2026-12-29T21:10:00.000Z"
+   "marketTime": "2026-12-29T00:00:00.000Z"
   },
   {
    "symbol": "SNOW",
    "name": "Snowflake Inc.",
    "price": 303.62,
-   "prevClose": 302.31,
+   "prevClose": 303.62,
    "change": 1.31,
    "changePct": 0.43,
    "marketCap": "108.149B",
    "spark": [],
-   "marketTime": "2026-12-29T21:10:00.000Z"
+   "marketTime": "2026-12-29T00:00:00.000Z"
   },
   {
    "symbol": "TSLA",
    "name": "Tesla",
    "price": 384.24,
-   "prevClose": 385.83,
+   "prevClose": 384.24,
    "change": -1.59,
    "changePct": -0.41,
    "marketCap": "1.519T",
    "spark": [],
-   "marketTime": "2026-12-29T21:00:00.000Z"
+   "marketTime": "2026-12-29T00:00:00.000Z"
   }
  ]
 }

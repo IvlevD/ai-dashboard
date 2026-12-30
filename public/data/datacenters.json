@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-29T23:39:26.781Z",
- "fetchedAt": "2026-12-29T23:39:26.781Z",
+ "asOf": "2026-12-30T06:29:18.345Z",
+ "fetchedAt": "2026-12-30T06:29:18.345Z",
  "status": "live",
  "source": "Epoch AI — Frontier Data Centers dataset (CC BY 4.0)",
  "sourceUrl": "https://epoch.ai/data/data-centers",
@@ -11,8 +11,8 @@
    "h100e": 1475493,
    "powerMW": 1246,
    "costB": 47.2,
-   "owner": "SpaceXAI",
-   "users": "Anthropic, Cursor, SpaceXAI, Reflection",
+   "owner": "SpaceXSI",
+   "users": "Anthropic, Cursor, SpaceXSI, Reflection",
    "chips": "B200,B300",
    "country": "United States",
    "project": ""
@@ -176,7 +176,7 @@
    "h100e": 275796,
    "powerMW": 340,
    "costB": 12.9,
-   "owner": "SpaceXAI",
+   "owner": "SpaceXSI",
    "users": "Anthropic",
    "chips": "H100,H200,B200",
    "country": "United States",
@@ -223,6 +223,17 @@
    "owner": "",
    "users": "",
    "chips": "",
+   "country": "United States",
+   "project": ""
+  },
+  {
+   "name": "Anthropic Barber Lake",
+   "h100e": 234462,
+   "powerMW": 168,
+   "costB": 6.4,
+   "owner": "Cipher Mining",
+   "users": "Anthropic",
+   "chips": "TPU v7",
    "country": "United States",
    "project": ""
   },
@@ -322,17 +333,6 @@
    "owner": "Amazon",
    "users": "",
    "chips": "Trainium2,H100,H200,B200",
-   "country": "United States",
-   "project": ""
-  },
-  {
-   "name": "Google Omaha",
-   "h100e": 198585,
-   "powerMW": 237,
-   "costB": 9,
-   "owner": "Google",
-   "users": "Google DeepMind",
-   "chips": "TPU v5e,TPU v5p,TPU v6e,TPU v7",
    "country": "United States",
    "project": ""
   }
