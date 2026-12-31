@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-31T17:13:21.072Z",
- "fetchedAt": "2026-12-31T17:13:21.072Z",
+ "asOf": "2026-12-31T23:37:31.036Z",
+ "fetchedAt": "2026-12-31T23:37:31.036Z",
  "status": "live",
  "source": "Artificial Analysis Intelligence Index (public leaderboard page)",
  "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
@@ -15,7 +15,7 @@
    "index": 65.2,
    "priceIn": 4,
    "priceOut": 20,
-   "speed": 123,
+   "speed": 122,
    "context": 1000000
   },
   {
@@ -28,7 +28,7 @@
    "index": 62.1,
    "priceIn": 4,
    "priceOut": 20,
-   "speed": 118,
+   "speed": 117,
    "context": 1000000
   },
   {
@@ -67,7 +67,7 @@
    "index": 61.2,
    "priceIn": 4,
    "priceOut": 20,
-   "speed": 119,
+   "speed": 118,
    "context": 1000000
   },
   {
@@ -80,8 +80,34 @@
    "index": 60.7,
    "priceIn": 8,
    "priceOut": 40,
-   "speed": 51,
+   "speed": 49,
    "context": 1000000
+  },
+  {
+   "slug": "7b62153e-a8ed-46cc-b630-e48f8ea6cc67",
+   "name": "Grok 5 (high)",
+   "creator": "SpaceX",
+   "color": "#736cd3",
+   "openWeights": false,
+   "reasoning": true,
+   "index": 59.8,
+   "priceIn": 2,
+   "priceOut": 6,
+   "speed": 158,
+   "context": 500000
+  },
+  {
+   "slug": "bdf5e5d1-4b0b-4324-b7af-b72549b1fd27",
+   "name": "Grok 5 (max)",
+   "creator": "SpaceX",
+   "color": "#736cd3",
+   "openWeights": false,
+   "reasoning": true,
+   "index": 59.6,
+   "priceIn": 2,
+   "priceOut": 6,
+   "speed": 118,
+   "context": 500000
   },
   {
    "slug": "7c667f2d-0149-4eb1-864c-7e66c166ad88",
@@ -93,7 +119,7 @@
    "index": 59.4,
    "priceIn": 3,
    "priceOut": 15,
-   "speed": 103,
+   "speed": 109,
    "context": 1000000
   },
   {
@@ -106,7 +132,7 @@
    "index": 59.3,
    "priceIn": 2,
    "priceOut": 10,
-   "speed": 166,
+   "speed": 167,
    "context": 1000000
   },
   {
@@ -132,7 +158,7 @@
    "index": 58.9,
    "priceIn": 4,
    "priceOut": 20,
-   "speed": 120,
+   "speed": 119,
    "context": 1000000
   },
   {
@@ -145,7 +171,7 @@
    "index": 58.9,
    "priceIn": 8,
    "priceOut": 40,
-   "speed": 51,
+   "speed": 50,
    "context": 1000000
   },
   {
@@ -158,7 +184,7 @@
    "index": 58.7,
    "priceIn": 4,
    "priceOut": 20,
-   "speed": 119,
+   "speed": 118,
    "context": 1000000
   },
   {
@@ -171,7 +197,7 @@
    "index": 58.1,
    "priceIn": 8,
    "priceOut": 40,
-   "speed": 108,
+   "speed": 107,
    "context": 1000000
   },
   {
@@ -184,7 +210,7 @@
    "index": 57.6,
    "priceIn": 8,
    "priceOut": 40,
-   "speed": 53,
+   "speed": 52,
    "context": 1000000
   },
   {
@@ -210,8 +236,21 @@
    "index": 56.8,
    "priceIn": 3,
    "priceOut": 15,
-   "speed": 116,
+   "speed": 117,
    "context": 1000000
+  },
+  {
+   "slug": "a765ad9c-d5ad-401a-bfeb-23164f5e9d86",
+   "name": "Grok 5 (medium)",
+   "creator": "SpaceX",
+   "color": "#736cd3",
+   "openWeights": false,
+   "reasoning": true,
+   "index": 56.8,
+   "priceIn": 2,
+   "priceOut": 6,
+   "speed": 165,
+   "context": 500000
   },
   {
    "slug": "909ed0ba-bcc5-4f38-8162-08a4e187a772",
@@ -223,7 +262,7 @@
    "index": 55.3,
    "priceIn": 4,
    "priceOut": 20,
-   "speed": 70,
+   "speed": 74,
    "context": 1000000
   },
   {
@@ -236,7 +275,7 @@
    "index": 55.3,
    "priceIn": 1.5,
    "priceOut": 7.5,
-   "speed": 220,
+   "speed": 224,
    "context": 1000000
   },
   {
@@ -275,7 +314,7 @@
    "index": 53.7,
    "priceIn": 8,
    "priceOut": 40,
-   "speed": 56,
+   "speed": 52,
    "context": 1000000
   },
   {
@@ -288,7 +327,7 @@
    "index": 53.6,
    "priceIn": 8,
    "priceOut": 40,
-   "speed": 107,
+   "speed": 106,
    "context": 1000000
   },
   {
@@ -301,7 +340,7 @@
    "index": 53.5,
    "priceIn": 4,
    "priceOut": 20,
-   "speed": 67,
+   "speed": 70,
    "context": 1000000
   },
   {
@@ -340,7 +379,7 @@
    "index": 50.9,
    "priceIn": 1.5,
    "priceOut": 7.5,
-   "speed": 188,
+   "speed": 192,
    "context": 1000000
   },
   {
@@ -353,7 +392,7 @@
    "index": 50.6,
    "priceIn": 8,
    "priceOut": 40,
-   "speed": 105,
+   "speed": 106,
    "context": 1000000
   },
   {
@@ -366,7 +405,7 @@
    "index": 50.5,
    "priceIn": 3,
    "priceOut": 15,
-   "speed": 124,
+   "speed": 122,
    "context": 1000000
   },
   {
@@ -379,7 +418,7 @@
    "index": 50.3,
    "priceIn": 4,
    "priceOut": 20,
-   "speed": 69,
+   "speed": 68,
    "context": 1000000
   },
   {
@@ -392,7 +431,7 @@
    "index": 50.1,
    "priceIn": 1.5,
    "priceOut": 7.5,
-   "speed": 206,
+   "speed": 211,
    "context": 1000000
   },
   {
@@ -405,7 +444,7 @@
    "index": 49.1,
    "priceIn": 2,
    "priceOut": 10,
-   "speed": 156,
+   "speed": 155,
    "context": 1000000
   },
   {
@@ -418,8 +457,21 @@
    "index": 47.9,
    "priceIn": 2,
    "priceOut": 10,
-   "speed": 77,
+   "speed": 74,
    "context": 1000000
+  },
+  {
+   "slug": "c13a93ac-6049-4e35-88bb-82eab56800c3",
+   "name": "Grok 5 (low)",
+   "creator": "SpaceX",
+   "color": "#736cd3",
+   "openWeights": false,
+   "reasoning": true,
+   "index": 47.7,
+   "priceIn": 2,
+   "priceOut": 6,
+   "speed": 163,
+   "context": 500000
   },
   {
    "slug": "dae0262d-26a4-44d1-925a-6f2731cbda6a",
@@ -431,7 +483,7 @@
    "index": 47.3,
    "priceIn": 1.5,
    "priceOut": 7.5,
-   "speed": 191,
+   "speed": 195,
    "context": 1000000
   },
   {
@@ -470,7 +522,7 @@
    "index": 45.9,
    "priceIn": 2,
    "priceOut": 10,
-   "speed": 153,
+   "speed": 152,
    "context": 1000000
   },
   {
@@ -483,7 +535,7 @@
    "index": 43.7,
    "priceIn": 0.3,
    "priceOut": 1.2,
-   "speed": 149,
+   "speed": 151,
    "context": 1048576
   },
   {
@@ -496,7 +548,7 @@
    "index": 43.4,
    "priceIn": 0.8,
    "priceOut": 3.1,
-   "speed": 79,
+   "speed": 80,
    "context": 1000000
   },
   {
@@ -509,7 +561,7 @@
    "index": 43.2,
    "priceIn": 2,
    "priceOut": 10,
-   "speed": 36,
+   "speed": 37,
    "context": 1000000
   },
   {
@@ -561,7 +613,7 @@
    "index": 40.3,
    "priceIn": 4,
    "priceOut": 20,
-   "speed": 253,
+   "speed": 250,
    "context": 1048576
   },
   {
@@ -574,7 +626,7 @@
    "index": 39.9,
    "priceIn": 1.5,
    "priceOut": 7.5,
-   "speed": 213,
+   "speed": 218,
    "context": 1000000
   },
   {
@@ -600,7 +652,7 @@
    "index": 39.5,
    "priceIn": 0.3,
    "priceOut": 1.2,
-   "speed": 149,
+   "speed": 150,
    "context": 1048576
   },
   {
@@ -613,7 +665,7 @@
    "index": 39.4,
    "priceIn": 1.5,
    "priceOut": 4.5,
-   "speed": 91,
+   "speed": 90,
    "context": 983616
   },
   {
@@ -626,7 +678,7 @@
    "index": 38.8,
    "priceIn": 3,
    "priceOut": 15,
-   "speed": 118,
+   "speed": 119,
    "context": 1000000
   },
   {
@@ -639,7 +691,7 @@
    "index": 38.6,
    "priceIn": 8,
    "priceOut": 40,
-   "speed": 52,
+   "speed": 49,
    "context": 1000000
   },
   {
@@ -665,7 +717,7 @@
    "index": 37.8,
    "priceIn": 0.8,
    "priceOut": 3.1,
-   "speed": 81,
+   "speed": 80,
    "context": 1000000
   },
   {
@@ -678,7 +730,7 @@
    "index": 37.5,
    "priceIn": 0.1,
    "priceOut": 0.5,
-   "speed": 146,
+   "speed": 143,
    "context": 4194304
   },
   {
@@ -691,7 +743,7 @@
    "index": 37.4,
    "priceIn": 0.07,
    "priceOut": 0.35,
-   "speed": 286,
+   "speed": 287,
    "context": 1048576
   },
   {
@@ -704,7 +756,7 @@
    "index": 37.4,
    "priceIn": 0.3,
    "priceOut": 1.2,
-   "speed": 220,
+   "speed": 221,
    "context": 1000000
   },
   {
@@ -717,7 +769,7 @@
    "index": 37.2,
    "priceIn": 1.4,
    "priceOut": 4.4,
-   "speed": 111,
+   "speed": 110,
    "context": 1000000
   },
   {
@@ -730,7 +782,7 @@
    "index": 36.7,
    "priceIn": 4,
    "priceOut": 20,
-   "speed": 239,
+   "speed": 240,
    "context": 1048576
   },
   {
@@ -743,7 +795,7 @@
    "index": 36.7,
    "priceIn": 0.21,
    "priceOut": 0.6,
-   "speed": 179,
+   "speed": 201,
    "context": 1000000
   },
   {
@@ -756,7 +808,7 @@
    "index": 36.6,
    "priceIn": 1,
    "priceOut": 2.7,
-   "speed": 165,
+   "speed": 166,
    "context": 1000000
   },
   {
@@ -769,7 +821,7 @@
    "index": 36.4,
    "priceIn": 1.5,
    "priceOut": 7.5,
-   "speed": 176,
+   "speed": 178,
    "context": 1000000
   },
   {
@@ -795,7 +847,7 @@
    "index": 35.7,
    "priceIn": 0.07,
    "priceOut": 0.35,
-   "speed": 289,
+   "speed": 291,
    "context": 1048576
   },
   {
@@ -808,7 +860,7 @@
    "index": 35.4,
    "priceIn": 0.3,
    "priceOut": 1.2,
-   "speed": 234,
+   "speed": 232,
    "context": 1000000
   },
   {
@@ -821,21 +873,8 @@
    "index": 35.1,
    "priceIn": 1,
    "priceOut": 3,
-   "speed": 328,
+   "speed": 330,
    "context": 1000000
-  },
-  {
-   "slug": "59627802-1546-422c-9a65-65b61c022d36",
-   "name": "Grok 4.7 (xhigh)",
-   "creator": "SpaceXAI",
-   "color": "#736cd3",
-   "openWeights": false,
-   "reasoning": true,
-   "index": 34.4,
-   "priceIn": 2,
-   "priceOut": 6,
-   "speed": 67,
-   "context": 500000
   },
   {
    "slug": "7d064a11-6e78-4030-b535-cdf940615041",
@@ -847,7 +886,7 @@
    "index": 34.2,
    "priceIn": 0.1,
    "priceOut": 0.5,
-   "speed": 253,
+   "speed": 254,
    "context": 1000000
   },
   {
@@ -860,21 +899,8 @@
    "index": 33.8,
    "priceIn": 0.07,
    "priceOut": 0.35,
-   "speed": 298,
+   "speed": 299,
    "context": 1048576
-  },
-  {
-   "slug": "272f5f03-aea9-4675-a244-2b753b618cdf",
-   "name": "Grok 4.7 (high)",
-   "creator": "SpaceXAI",
-   "color": "#736cd3",
-   "openWeights": false,
-   "reasoning": true,
-   "index": 33.7,
-   "priceIn": 2,
-   "priceOut": 6,
-   "speed": 70,
-   "context": 500000
   },
   {
    "slug": "c441e158-a87d-4116-911b-93325e4b4f1c",
@@ -899,7 +925,7 @@
    "index": 33.5,
    "priceIn": 0.105,
    "priceOut": 0.3,
-   "speed": 290,
+   "speed": 306,
    "context": 1000000
   },
   {
@@ -912,7 +938,7 @@
    "index": 33.1,
    "priceIn": 0.3,
    "priceOut": 1.2,
-   "speed": 144,
+   "speed": 147,
    "context": 1048576
   },
   {
@@ -938,7 +964,7 @@
    "index": 32.2,
    "priceIn": 0.834,
    "priceOut": 2.501,
-   "speed": 91,
+   "speed": 93,
    "context": 1048576
   },
   {
@@ -964,7 +990,7 @@
    "index": 31,
    "priceIn": 0.3,
    "priceOut": 1.2,
-   "speed": 202,
+   "speed": 209,
    "context": 1048576
   },
   {
@@ -990,7 +1016,7 @@
    "index": 28.3,
    "priceIn": 1,
    "priceOut": 5,
-   "speed": 68,
+   "speed": 69,
    "context": 1000000
   },
   {
@@ -1007,19 +1033,6 @@
    "context": 1048576
   },
   {
-   "slug": "208c16f0-8c5b-4524-ac8a-ac74c02e80a9",
-   "name": "Grok 4.7 (low)",
-   "creator": "SpaceXAI",
-   "color": "#736cd3",
-   "openWeights": false,
-   "reasoning": true,
-   "index": 27.9,
-   "priceIn": 2,
-   "priceOut": 6,
-   "speed": 66,
-   "context": 500000
-  },
-  {
    "slug": "e2ed7885-d46b-4da7-a873-f12f88af0081",
    "name": "Inkling 2 Small",
    "creator": "Thinking Machines",
@@ -1029,21 +1042,8 @@
    "index": 27.9,
    "priceIn": 0.3,
    "priceOut": 1,
-   "speed": 126,
+   "speed": 124,
    "context": 1024000
-  },
-  {
-   "slug": "24d8fdfe-6241-424e-b7b7-1b6efb06e4fb",
-   "name": "MiMo-V2.6-Pro",
-   "creator": "Xiaomi",
-   "color": "#ff6900",
-   "openWeights": true,
-   "reasoning": true,
-   "index": 27.5,
-   "priceIn": 0.435,
-   "priceOut": 0.87,
-   "speed": 209,
-   "context": 1000000
   }
  ]
 }
