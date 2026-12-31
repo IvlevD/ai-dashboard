@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-31",
- "fetchedAt": "2026-12-31T06:23:19.836Z",
+ "fetchedAt": "2026-12-31T17:13:21.446Z",
  "status": "live",
  "source": "Lowest new in-stock US price — rtx.live (NVIDIA), vga.live (AMD), IT Creations (RTX 3090); MSRP = launch price",
  "sourceUrl": "https://rtx.live/",
@@ -20,10 +20,10 @@
    "msrp": 1499,
    "msrpSrc": "NVIDIA launch price, Sep 1 2020",
    "newLow": 2895,
-   "newSrc": "IT Creations, MSI Ventus 3X, new condition, in stock (as of 2026-12-30)",
+   "newSrc": "IT Creations, MSI Ventus 3X, new condition, in stock (as of 2026-12-31)",
    "newUrl": "https://www.itcreations.com/product/132529",
    "note": "Out of production since 2022; mainstream retail stock is gone. This is a leftover-stock reseller price, not a mainstream retail price.",
-   "asOf": "2026-12-30"
+   "asOf": "2026-12-31"
   },
   {
    "label": "RTX 5080",

@@ -1,27 +1,93 @@
 {
- "asOf": "2026-12-31T05:56:02.000Z",
- "fetchedAt": "2026-12-31T06:23:22.192Z",
+ "asOf": "2026-12-31T17:00:00.000Z",
+ "fetchedAt": "2026-12-31T17:13:22.873Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
-   "source": "Hacker News",
-   "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
-   "url": "https://www.hallattorneys.com/dockets/anthropic",
-   "date": "2026-12-31T05:56:02.000Z"
+   "source": "Tom's Hardware",
+   "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies — early imec design study demonstrates 2.5% frequency gain on 1nm-class process",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process",
+   "date": "2026-12-31T17:00:00.000Z"
   },
   {
    "source": "Hacker News",
-   "title": "Request Your Claude Data",
-   "url": "https://declauding.org/",
-   "date": "2026-12-31T04:22:03.000Z"
+   "title": "Microsoft's AI Chief: 15 predictions for 2027",
+   "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+   "date": "2026-12-31T16:34:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Whistleblower claims Supermicro CEO knew about bribes in AI GPU smuggling scheme — Nvidia inspector allegedly paid off while middlemen offered colleagues up to $100,000 to look the other way as illicit sales continued ‘for years’",
+   "url": "https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years",
+   "date": "2026-12-31T16:12:36.000Z"
   },
   {
    "source": "Hacker News",
-   "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-   "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
-   "date": "2026-12-31T01:14:32.000Z"
+   "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+   "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+   "date": "2026-12-31T15:09:24.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "ChatGPT Desktop uploads local code with training and analytics off",
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "date": "2026-12-31T15:01:25.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "\"Good Enough\" Local Inference on Mac",
+   "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+   "date": "2026-12-31T14:04:36.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+   "date": "2026-12-31T13:57:20.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Unrequested \"safety\" changes by Claude",
+   "url": "https://claude-safety-audit.hambonethewise.workers.dev",
+   "date": "2026-12-31T13:49:01.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Open-source Nouveau Linux driver reaches 60% of Nvidia's binary performance",
+   "url": "https://www.tomshardware.com/software/linux/open-source-nouveau-linux-driver-reaches-60-percent-of-nvidias-binary-performance-year-on-year-10-percent-speed-bump-is-welcome-news-for-open-source-gamers",
+   "date": "2026-12-31T13:20:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail",
+   "date": "2026-12-31T12:44:28.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Software engineer cracks Nintendo Switch 2 dock check with GPT-6.3 Astra and Gemini Neon",
+   "url": "https://www.tomshardware.com/video-games/nintendo/software-engineer-cracks-nintendo-switch-2-dock-check-with-gpt-6-3-astra-and-gemini-neon-1-907-byte-patch-turns-baseus-usb-c-hub-into-a-4k-60hz-hdr-dock",
+   "date": "2026-12-31T12:20:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "2026’s biggest power play",
+   "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "date": "2026-12-31T12:00:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+   "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+   "date": "2026-12-31T09:16:33.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Claude Sift Beacon Evidence",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "date": "2026-12-31T08:50:46.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -34,18 +100,6 @@
    "title": "Chinese chip smuggler builds legitimate data center business while selling $400 million worth of banned Nvidia chips",
    "url": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips",
    "date": "2026-12-30T17:45:00.000Z"
-  },
-  {
-   "source": "Hacker News",
-   "title": "Shrooms.md – recreational drugs for your agent",
-   "url": "https://github.com/xraymemory/shrooms.md",
-   "date": "2026-12-30T16:34:35.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Handheld enthusiast taps the NPU for frame generation on the ROG Xbox Ally X — Ally FrameGen reduces FPS losses and input lag compared to GPU-based frame generation on Ryzen AI Z2 Extreme",
-   "url": "https://www.tomshardware.com/video-games/handheld-gaming/handheld-enthusiast-taps-the-npu-for-frame-generation-on-the-rog-xbox-ally-x-ally-framegen-reduces-fps-losses-and-input-lag-compared-to-gpu-based-frame-generation-on-ryzen-ai-z2-extreme",
-   "date": "2026-12-30T15:45:11.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -67,7 +121,7 @@
   },
   {
    "source": "Tom's Hardware",
-   "title": "China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4 — mystery client and application kept under wraps",
+   "title": "China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4",
    "url": "https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps",
    "date": "2026-12-30T13:20:00.000Z"
   },
@@ -79,7 +133,7 @@
   },
   {
    "source": "Tom's Hardware",
-   "title": "Free tool gives Nvidia RTX 20-series and 16-series cards the Resizable BAR support Nvidia never did — RTX 2070 owner reports 17% higher FPS in Dead Space remake after driver tweaks",
+   "title": "Free tool gives Nvidia RTX 20-series and 16-series cards the Resizable BAR support Nvidia never did",
    "url": "https://www.tomshardware.com/pc-components/gpus/free-tool-gives-nvidia-rtx-20-series-and-16-series-cards-the-resizable-bar-support-nvidia-never-did-rtx-2070-owner-reports-17-percent-higher-fps-in-dead-space-remake-after-driver-tweaks",
    "date": "2026-12-30T13:00:00.000Z"
   },
@@ -102,12 +156,6 @@
    "date": "2026-12-30T11:00:48.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models",
-   "url": "https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen",
-   "date": "2026-12-30T11:00:00.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
@@ -126,22 +174,10 @@
    "date": "2026-12-29T22:44:41.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
-   "date": "2026-12-29T20:49:42.000Z"
-  },
-  {
    "source": "TechCrunch AI",
    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
    "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
    "date": "2026-12-29T20:15:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Soaring PC hardware prices fuel workplace GPU, RAM, and SSD hardware theft in South Korea",
-   "url": "https://www.tomshardware.com/pc-components/ram/soaring-pc-hardware-prices-fuel-workplace-gpu-ram-and-ssd-hardware-theft-in-south-korea-usd128-000-sk-hynix-ram-heist-stolen-battery-plant-ssds-and-warehouse-gpu-theft-detailed",
-   "date": "2026-12-29T16:06:35.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -154,12 +190,6 @@
    "title": "AI will get cheaper to use, and pricier to build, in 2027",
    "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
    "date": "2026-12-29T15:45:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Hobbyists run neural networks and DOOM inside 1985's Super Mario Bros. game",
-   "url": "https://www.tomshardware.com/software/programming/hobbyists-run-neural-networks-and-doom-inside-1985s-super-mario-bros-game-controller-only-memory-exploit-injects-code-right-into-nes-ram",
-   "date": "2026-12-29T14:46:22.000Z"
   },
   {
    "source": "The Verge AI",
@@ -202,12 +232,6 @@
    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
    "date": "2026-12-28T20:33:01.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-   "date": "2026-12-28T15:13:10.000Z"
   },
   {
    "source": "Ars Technica",
@@ -340,30 +364,6 @@
    "title": "Modernizing enterprise infrastructure for AI",
    "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
    "date": "2026-12-16T13:30:00.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Making data security an advantage in the AI era",
-   "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-   "date": "2026-12-16T13:00:00.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "AI taught robots to think. Now they need to learn to move.",
-   "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-   "date": "2026-12-15T08:24:23.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-   "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-   "date": "2026-12-14T21:38:06.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "VMware now requires “entitlement-verified logins” to access support articles",
-   "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
-   "date": "2026-12-11T21:21:37.000Z"
   }
  ]
 }
