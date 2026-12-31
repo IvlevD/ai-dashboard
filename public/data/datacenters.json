@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-30T23:38:30.595Z",
- "fetchedAt": "2026-12-30T23:38:30.595Z",
+ "asOf": "2026-12-31T06:23:19.432Z",
+ "fetchedAt": "2026-12-31T06:23:19.432Z",
  "status": "live",
  "source": "Epoch AI — Frontier Data Centers dataset (CC BY 4.0)",
  "sourceUrl": "https://epoch.ai/data/data-centers",
@@ -84,6 +84,17 @@
    "project": ""
   },
   {
+   "name": "QTS Cedar Rapids",
+   "h100e": 510479,
+   "powerMW": 448,
+   "costB": 17,
+   "owner": "Meta",
+   "users": "Meta",
+   "chips": "B300",
+   "country": "United States",
+   "project": ""
+  },
+  {
    "name": "DayOne Kempas",
    "h100e": 480639,
    "powerMW": 421.691664,
@@ -139,6 +150,28 @@
    "project": ""
   },
   {
+   "name": "Google Cedar Rapids",
+   "h100e": 323002,
+   "powerMW": 145,
+   "costB": 5.5,
+   "owner": "Google",
+   "users": "Google DeepMind",
+   "chips": "",
+   "country": "United States",
+   "project": ""
+  },
+  {
+   "name": "CoreWeave Ellendale ND",
+   "h100e": 300152,
+   "powerMW": 88,
+   "costB": 3.3,
+   "owner": "CoreWeave",
+   "users": "OpenAI",
+   "chips": "B200",
+   "country": "United States",
+   "project": ""
+  },
+  {
    "name": "Anthropic Lake Mariner",
    "h100e": 292830,
    "powerMW": 210,
@@ -180,6 +213,17 @@
    "users": "Anthropic",
    "chips": "H100,H200,B200",
    "country": "United States",
+   "project": ""
+  },
+  {
+   "name": "Microsoft Narvik Norway",
+   "h100e": 265285,
+   "powerMW": 92,
+   "costB": 3.5,
+   "owner": "Nscale",
+   "users": "Microsoft",
+   "chips": "Rubin",
+   "country": "Norway",
    "project": ""
   },
   {
@@ -227,6 +271,17 @@
    "project": ""
   },
   {
+   "name": "Anthropic Abernathy",
+   "h100e": 234462,
+   "powerMW": 168,
+   "costB": 6.4,
+   "owner": "AI XPV Platform",
+   "users": "Anthropic",
+   "chips": "TPU v7",
+   "country": "United States",
+   "project": ""
+  },
+  {
    "name": "Anthropic Barber Lake",
    "h100e": 234462,
    "powerMW": 168,
@@ -234,6 +289,17 @@
    "owner": "Cipher Mining",
    "users": "Anthropic",
    "chips": "TPU v7",
+   "country": "United States",
+   "project": ""
+  },
+  {
+   "name": "QTS Eagle Mountain",
+   "h100e": 231311,
+   "powerMW": 203,
+   "costB": 7.7,
+   "owner": "Meta",
+   "users": "Meta",
+   "chips": "B300",
    "country": "United States",
    "project": ""
   },
@@ -269,72 +335,6 @@
    "chips": "Trainium2",
    "country": "United States",
    "project": "Project Rainier"
-  },
-  {
-   "name": "Google Bristow",
-   "h100e": 209861,
-   "powerMW": 238,
-   "costB": 9,
-   "owner": "Google",
-   "users": "Google DeepMind",
-   "chips": "TPU v5e,TPU v5p,TPU v6e,TPU v7",
-   "country": "United States",
-   "project": ""
-  },
-  {
-   "name": "Microsoft Goodyear",
-   "h100e": 205154,
-   "powerMW": 202,
-   "costB": 7.7,
-   "owner": "Microsoft",
-   "users": "OpenAI, Microsoft",
-   "chips": "H100,B200",
-   "country": "United States",
-   "project": ""
-  },
-  {
-   "name": "Meta Jeffersonville",
-   "h100e": 203133,
-   "powerMW": 178,
-   "costB": 6.7,
-   "owner": "Meta",
-   "users": "Meta",
-   "chips": "B300",
-   "country": "United States",
-   "project": ""
-  },
-  {
-   "name": "Google Kansas City East",
-   "h100e": 202628,
-   "powerMW": 105,
-   "costB": 4,
-   "owner": "Google",
-   "users": "",
-   "chips": "",
-   "country": "United States",
-   "project": ""
-  },
-  {
-   "name": "Meta Temple",
-   "h100e": 202473,
-   "powerMW": 178,
-   "costB": 6.7,
-   "owner": "Meta",
-   "users": "Meta",
-   "chips": "B300",
-   "country": "United States",
-   "project": ""
-  },
-  {
-   "name": "AWS New Albany",
-   "h100e": 201112,
-   "powerMW": 213,
-   "costB": 8.1,
-   "owner": "Amazon",
-   "users": "",
-   "chips": "Trainium2,H100,H200,B200",
-   "country": "United States",
-   "project": ""
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-30",
- "fetchedAt": "2026-12-30T20:50:33.601Z",
+ "fetchedAt": "2026-12-31T06:23:45.355Z",
  "status": "live",
  "source": "RAMList SSD Price Index (median $/TB, new drives, US retail; 100 = Sep 2 2026)",
  "sourceUrl": "https://ramlist.com/ssd-price-index",
@@ -1094,9 +1094,5 @@
    "sata1": 154.5,
    "sata2": 103.25
   }
- ],
- "stale": true,
- "staleSince": "2026-12-30T23:39:00.373Z",
- "lastAttemptAt": "2026-12-30T23:39:00.373Z",
- "error": "This operation was aborted"
+ ]
 }

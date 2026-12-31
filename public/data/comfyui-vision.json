@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-30T23:38:34.293Z",
- "fetchedAt": "2026-12-30T23:38:34.294Z",
+ "asOf": "2026-12-31T06:23:23.369Z",
+ "fetchedAt": "2026-12-31T06:23:23.369Z",
  "status": "live",
  "source": "Hugging Face trending score; ComfyUI support verified via official Comfy-Org workflow templates and Comfy-Org repos",
  "sourceUrl": "https://huggingface.co/models?sort=trending",
@@ -18,9 +18,9 @@
    "id": "Lightricks/LTX-2.5",
    "url": "https://huggingface.co/Lightricks/LTX-2.5",
    "author": "Lightricks",
-   "trending": 382,
+   "trending": 380,
    "downloads": 3930808,
-   "likes": 18175,
+   "likes": 18201,
    "pipeline": "image-to-video",
    "createdAt": "2026-07-23",
    "type": "Video",
@@ -41,9 +41,9 @@
    "id": "black-forest-labs/flux-3-image-klein-comfy",
    "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
    "author": "black-forest-labs",
-   "trending": 201,
+   "trending": 204,
    "downloads": 1240185,
-   "likes": 6368,
+   "likes": 6401,
    "pipeline": "image-to-image",
    "createdAt": "2026-10-14",
    "type": "Image generation & editing",
@@ -64,9 +64,9 @@
    "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
    "author": "ideogram-ai",
-   "trending": 150,
+   "trending": 151,
    "downloads": 662071,
-   "likes": 2126,
+   "likes": 2144,
    "pipeline": "image-to-image",
    "createdAt": "2026-12-07",
    "type": "Image generation & editing",
@@ -87,9 +87,9 @@
    "id": "Comfy-Org/MiniMax-H3",
    "url": "https://huggingface.co/Comfy-Org/MiniMax-H3",
    "author": "Comfy-Org",
-   "trending": 44,
+   "trending": 45,
    "downloads": 40300528,
-   "likes": 2941,
+   "likes": 2943,
    "pipeline": null,
    "createdAt": "2026-07-30",
    "type": "Video",
@@ -114,7 +114,7 @@
    "author": "circlestone-labs",
    "trending": 31,
    "downloads": 3454732,
-   "likes": 2849,
+   "likes": 2850,
    "pipeline": null,
    "createdAt": "2026-01-29",
    "type": "Image generation",
@@ -135,9 +135,9 @@
    "id": "black-forest-labs/FLUX.2-klein-base-9b-fp8",
    "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-base-9b-fp8",
    "author": "black-forest-labs",
-   "trending": 29,
+   "trending": 31,
    "downloads": 52361,
-   "likes": 2270,
+   "likes": 2273,
    "pipeline": "image-to-image",
    "createdAt": "2026-01-14",
    "type": "Image generation & editing",
@@ -158,9 +158,9 @@
    "id": "Comfy-Org/Wan-2.2",
    "url": "https://huggingface.co/Comfy-Org/Wan-2.2",
    "author": "Comfy-Org",
-   "trending": 24,
+   "trending": 25,
    "downloads": 25171960,
-   "likes": 1164,
+   "likes": 1167,
    "pipeline": "image-to-video",
    "createdAt": "2025-07-27",
    "type": "Video",
@@ -183,9 +183,9 @@
    "id": "Comfy-Org/Krea-2",
    "url": "https://huggingface.co/Comfy-Org/Krea-2",
    "author": "Comfy-Org",
-   "trending": 22,
+   "trending": 25,
    "downloads": 8533372,
-   "likes": 1012,
+   "likes": 1015,
    "pipeline": "text-to-image",
    "createdAt": "2026-06-16",
    "type": "Image generation",
@@ -206,9 +206,9 @@
    "id": "Comfy-Org/MOSS-Image",
    "url": "https://huggingface.co/Comfy-Org/MOSS-Image",
    "author": "Comfy-Org",
-   "trending": 21,
+   "trending": 22,
    "downloads": 6055283,
-   "likes": 844,
+   "likes": 846,
    "pipeline": null,
    "createdAt": "2026-10-16",
    "type": "Image generation & editing",
@@ -229,9 +229,9 @@
    "id": "stabilityai/stable-diffusion-xl-base-1.0",
    "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0",
    "author": "stabilityai",
-   "trending": 21,
+   "trending": 22,
    "downloads": 5098068,
-   "likes": 8529,
+   "likes": 8532,
    "pipeline": "text-to-image",
    "createdAt": "2023-07-25",
    "type": "Image generation",
@@ -253,9 +253,9 @@
    "id": "Comfy-Org/Qwen-Image-2.1",
    "url": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1",
    "author": "Comfy-Org",
-   "trending": 17,
+   "trending": 18,
    "downloads": 12098686,
-   "likes": 1447,
+   "likes": 1448,
    "pipeline": "text-to-image",
    "createdAt": "2026-09-15",
    "type": "Image generation & editing",
@@ -274,35 +274,12 @@
    "rank": 11
   },
   {
-   "id": "akatz-ai/MiniMax-H3-Character-Swap-LoRA",
-   "url": "https://huggingface.co/akatz-ai/MiniMax-H3-Character-Swap-LoRA",
-   "author": "akatz-ai",
-   "trending": 17,
-   "downloads": 197387,
-   "likes": 933,
-   "pipeline": "video-to-video",
-   "createdAt": "2026-09-25",
-   "type": "Video",
-   "categories": [
-    "Characters & Avatars"
-   ],
-   "support": {
-    "kind": "Official ComfyUI template",
-    "label": "MiniMax H3: Video Character Swap",
-    "url": "https://github.com/Comfy-Org/workflow_templates/blob/main/templates/video_minimax_h3_character_swap.json",
-    "templates": 1,
-    "customNodes": []
-   },
-   "templateUsage90d": 0,
-   "rank": 12
-  },
-  {
    "id": "black-forest-labs/FLUX.2-klein-9B",
    "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-9B",
    "author": "black-forest-labs",
-   "trending": 16,
+   "trending": 18,
    "downloads": 82094,
-   "likes": 2061,
+   "likes": 2063,
    "pipeline": "image-to-image",
    "createdAt": "2026-01-14",
    "type": "Image generation",
@@ -321,15 +298,15 @@
     ]
    },
    "templateUsage90d": 132,
-   "rank": 13
+   "rank": 12
   },
   {
    "id": "Lightricks/LTX-Video",
    "url": "https://huggingface.co/Lightricks/LTX-Video",
    "author": "Lightricks",
-   "trending": 15,
+   "trending": 16,
    "downloads": 4823744,
-   "likes": 2496,
+   "likes": 2499,
    "pipeline": "image-to-video",
    "createdAt": "2024-10-31",
    "type": "Video",
@@ -344,6 +321,29 @@
     "customNodes": []
    },
    "templateUsage90d": 47,
+   "rank": 13
+  },
+  {
+   "id": "akatz-ai/MiniMax-H3-Character-Swap-LoRA",
+   "url": "https://huggingface.co/akatz-ai/MiniMax-H3-Character-Swap-LoRA",
+   "author": "akatz-ai",
+   "trending": 16,
+   "downloads": 197387,
+   "likes": 934,
+   "pipeline": "video-to-video",
+   "createdAt": "2026-09-25",
+   "type": "Video",
+   "categories": [
+    "Characters & Avatars"
+   ],
+   "support": {
+    "kind": "Official ComfyUI template",
+    "label": "MiniMax H3: Video Character Swap",
+    "url": "https://github.com/Comfy-Org/workflow_templates/blob/main/templates/video_minimax_h3_character_swap.json",
+    "templates": 1,
+    "customNodes": []
+   },
+   "templateUsage90d": 0,
    "rank": 14
   },
   {
@@ -352,7 +352,7 @@
    "author": "Comfy-Org",
    "trending": 12,
    "downloads": 5444442,
-   "likes": 617,
+   "likes": 618,
    "pipeline": "text-to-image",
    "createdAt": "2026-11-08",
    "type": "Image generation & editing",
@@ -374,9 +374,9 @@
    "id": "Kijai/WanVideo_comfy",
    "url": "https://huggingface.co/Kijai/WanVideo_comfy",
    "author": "Kijai",
-   "trending": 10,
+   "trending": 11,
    "downloads": 2644170,
-   "likes": 2608,
+   "likes": 2609,
    "pipeline": null,
    "createdAt": "2025-02-25",
    "type": "Video",
@@ -404,9 +404,9 @@
    "id": "black-forest-labs/FLUX.2-klein-9b-fp8",
    "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-9b-fp8",
    "author": "black-forest-labs",
-   "trending": 10,
+   "trending": 11,
    "downloads": 68124,
-   "likes": 1283,
+   "likes": 1286,
    "pipeline": "image-to-image",
    "createdAt": "2026-01-14",
    "type": "Image editing",
@@ -424,35 +424,10 @@
    "rank": 17
   },
   {
-   "id": "Lightricks/LTX-2.5-22b-IC-LoRA-Pixel-Spatial-Upscaler",
-   "url": "https://huggingface.co/Lightricks/LTX-2.5-22b-IC-LoRA-Pixel-Spatial-Upscaler",
-   "author": "Lightricks",
-   "trending": 10,
-   "downloads": 20945,
-   "likes": 237,
-   "pipeline": "video-to-video",
-   "createdAt": "2026-08-11",
-   "type": "Upscale / restore",
-   "categories": [
-    "Video"
-   ],
-   "support": {
-    "kind": "Official template (custom nodes)",
-    "label": "LTX-2.5 DFR: Image to Video",
-    "url": "https://github.com/Comfy-Org/workflow_templates/blob/main/templates/video_ltx2_5_dfr_i2v.json",
-    "templates": 1,
-    "customNodes": [
-     "ComfyUI-LTXVideo"
-    ]
-   },
-   "templateUsage90d": 202,
-   "rank": 18
-  },
-  {
    "id": "Comfy-Org/Z-Image-Turbo",
    "url": "https://huggingface.co/Comfy-Org/Z-Image-Turbo",
    "author": "Comfy-Org",
-   "trending": 9,
+   "trending": 10,
    "downloads": 21327932,
    "likes": 1127,
    "pipeline": null,
@@ -471,15 +446,15 @@
     "customNodes": []
    },
    "templateUsage90d": 10288,
-   "rank": 19
+   "rank": 18
   },
   {
    "id": "lightx2v/Minimax-h3-Turbo",
    "url": "https://huggingface.co/lightx2v/Minimax-h3-Turbo",
    "author": "lightx2v",
-   "trending": 9,
+   "trending": 10,
    "downloads": 2308402,
-   "likes": 1236,
+   "likes": 1237,
    "pipeline": null,
    "createdAt": "2026-08-07",
    "type": "Video",
@@ -494,15 +469,15 @@
     "customNodes": []
    },
    "templateUsage90d": 12132,
-   "rank": 20
+   "rank": 19
   },
   {
    "id": "Comfy-Org/Wan-2.1",
    "url": "https://huggingface.co/Comfy-Org/Wan-2.1",
    "author": "Comfy-Org",
-   "trending": 8,
+   "trending": 9,
    "downloads": 9066489,
-   "likes": 1085,
+   "likes": 1086,
    "pipeline": null,
    "createdAt": "2025-02-25",
    "type": "Video",
@@ -518,15 +493,39 @@
     "customNodes": []
    },
    "templateUsage90d": 894,
+   "rank": 20
+  },
+  {
+   "id": "Lightricks/LTX-2.3",
+   "url": "https://huggingface.co/Lightricks/LTX-2.3",
+   "author": "Lightricks",
+   "trending": 9,
+   "downloads": 1895715,
+   "likes": 2079,
+   "pipeline": "image-to-video",
+   "createdAt": "2026-03-04",
+   "type": "Video",
+   "categories": [
+    "Video",
+    "Video Tools"
+   ],
+   "support": {
+    "kind": "Official ComfyUI template",
+    "label": "LTX-2.3: Image to Video",
+    "url": "https://github.com/Comfy-Org/workflow_templates/blob/main/templates/video_ltx2_3_i2v.json",
+    "templates": 10,
+    "customNodes": []
+   },
+   "templateUsage90d": 12767,
    "rank": 21
   },
   {
    "id": "Comfy-Org/SenseNova-U1",
    "url": "https://huggingface.co/Comfy-Org/SenseNova-U1",
    "author": "Comfy-Org",
-   "trending": 8,
+   "trending": 9,
    "downloads": 338869,
-   "likes": 76,
+   "likes": 77,
    "pipeline": "any-to-any",
    "createdAt": "2026-11-18",
    "type": "Image generation & editing",
@@ -544,81 +543,82 @@
    "rank": 22
   },
   {
-   "id": "kandinskylab/Kandinsky-ImageSR-2.0-INT8-ConvRot",
-   "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0-INT8-ConvRot",
-   "author": "kandinskylab",
-   "trending": 8,
-   "downloads": 98525,
-   "likes": 42,
+   "id": "fal/Qwen-Image-Edit-2511-Multiple-Angles-LoRA",
+   "url": "https://huggingface.co/fal/Qwen-Image-Edit-2511-Multiple-Angles-LoRA",
+   "author": "fal",
+   "trending": 9,
+   "downloads": 132463,
+   "likes": 1640,
    "pipeline": "image-to-image",
-   "createdAt": "2026-11-30",
-   "type": "Upscale / restore",
+   "createdAt": "2026-01-07",
+   "type": "Image editing",
    "categories": [
-    "Image Tools"
+    "Image Tools",
+    "Characters & Avatars"
    ],
    "support": {
     "kind": "Official ComfyUI template",
-    "label": "Image Upscale: Kandinsky ImageSR 2.0",
-    "url": "https://github.com/Comfy-Org/workflow_templates/blob/main/templates/utility_kandinsky_imagesr_2_0_upscale_image.json",
-    "templates": 1,
+    "label": "Generate Multiple Angles with 3D Camera Node",
+    "url": "https://github.com/Comfy-Org/workflow_templates/blob/main/templates/template_qwen_multiangle.app.json",
+    "templates": 3,
     "customNodes": []
    },
-   "templateUsage90d": 0,
+   "templateUsage90d": 773,
    "rank": 23
   },
   {
-   "id": "Lightricks/LTX-2.3",
-   "url": "https://huggingface.co/Lightricks/LTX-2.3",
+   "id": "Lightricks/LTX-2.5-22b-IC-LoRA-Pixel-Spatial-Upscaler",
+   "url": "https://huggingface.co/Lightricks/LTX-2.5-22b-IC-LoRA-Pixel-Spatial-Upscaler",
    "author": "Lightricks",
-   "trending": 7,
-   "downloads": 1895715,
-   "likes": 2077,
-   "pipeline": "image-to-video",
-   "createdAt": "2026-03-04",
-   "type": "Video",
+   "trending": 9,
+   "downloads": 20945,
+   "likes": 237,
+   "pipeline": "video-to-video",
+   "createdAt": "2026-08-11",
+   "type": "Upscale / restore",
    "categories": [
-    "Video",
-    "Video Tools"
+    "Video"
    ],
    "support": {
-    "kind": "Official ComfyUI template",
-    "label": "LTX-2.3: Image to Video",
-    "url": "https://github.com/Comfy-Org/workflow_templates/blob/main/templates/video_ltx2_3_i2v.json",
-    "templates": 10,
-    "customNodes": []
+    "kind": "Official template (custom nodes)",
+    "label": "LTX-2.5 DFR: Image to Video",
+    "url": "https://github.com/Comfy-Org/workflow_templates/blob/main/templates/video_ltx2_5_dfr_i2v.json",
+    "templates": 1,
+    "customNodes": [
+     "ComfyUI-LTXVideo"
+    ]
    },
-   "templateUsage90d": 12767,
+   "templateUsage90d": 202,
    "rank": 24
   },
   {
-   "id": "Comfy-Org/Qwen-Image",
-   "url": "https://huggingface.co/Comfy-Org/Qwen-Image",
+   "id": "Comfy-Org/Ming-Image",
+   "url": "https://huggingface.co/Comfy-Org/Ming-Image",
    "author": "Comfy-Org",
-   "trending": 6,
-   "downloads": 5118346,
-   "likes": 580,
+   "trending": 8,
+   "downloads": 752340,
+   "likes": 138,
    "pipeline": null,
-   "createdAt": "2025-08-05",
-   "type": "Image generation",
+   "createdAt": "2026-09-24",
+   "type": "Image generation & editing",
    "categories": [
-    "Image",
-    "Brand & Design"
+    "Image"
    ],
    "support": {
     "kind": "Official ComfyUI template",
-    "label": "Qwen Image: Illustration LoRA",
-    "url": "https://github.com/Comfy-Org/workflow_templates/blob/main/templates/template_qwen_image_illustration_lora.json",
-    "templates": 12,
+    "label": "Ming Image 0.2 Design: Text to Image",
+    "url": "https://github.com/Comfy-Org/workflow_templates/blob/main/templates/image_ming_image_01_design_t2i.json",
+    "templates": 2,
     "customNodes": []
    },
-   "templateUsage90d": 540,
+   "templateUsage90d": 189,
    "rank": 25
   }
  ],
  "collectedBy": {
   "environment": "github-actions",
-  "runId": "52863574304",
+  "runId": "52915355928",
   "runAttempt": "1"
  },
- "durationMs": 3927
+ "durationMs": 4210
 }
