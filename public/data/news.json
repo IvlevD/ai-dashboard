@@ -1,33 +1,87 @@
 {
- "asOf": "2026-12-31T22:05:10.000Z",
- "fetchedAt": "2027-01-01T06:56:02.609Z",
+ "asOf": "2027-01-01T16:24:32.000Z",
+ "fetchedAt": "2027-01-01T17:25:47.506Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
    "source": "Hacker News",
-   "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-   "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-   "date": "2026-12-31T22:05:10.000Z"
+   "title": "Crusader Kings III and AI Use",
+   "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+   "date": "2027-01-01T16:24:32.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Anthropic's ongoing privacy firestorm tests the case for locally run AI",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ongoing-privacy-firestorm-tests-the-case-for-locally-run-ai-2027-sets-the-stage-for-a-fierce-battle-between-open-weights-and-cloud-models",
+   "date": "2027-01-01T16:20:00.000Z"
   },
   {
    "source": "Hacker News",
-   "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-   "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
-   "date": "2026-12-31T22:05:00.000Z"
+   "title": "The frustrations of Show HN in the AI age",
+   "url": "https://timjansen.id/p/feed/post/21",
+   "date": "2027-01-01T15:42:20.000Z"
   },
   {
    "source": "Hacker News",
-   "title": "Ask HN: Good alternatives to Claude?",
-   "url": "https://news.ycombinator.com/item?id=51139409",
-   "date": "2026-12-31T22:05:00.000Z"
+   "title": "DINO.mp4: A tiny vision model compiled to H.264",
+   "url": "https://github.com/dimentary/dino-mp4",
+   "date": "2027-01-01T15:29:57.000Z"
   },
   {
    "source": "Hacker News",
-   "title": "Grok 5",
-   "url": "https://spacexsi.com/news/grok-5",
-   "date": "2026-12-31T20:43:39.000Z"
+   "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+   "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+   "date": "2027-01-01T15:04:49.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Google's TPUs emerge as Nvidia's chief rival in the AI race with over 25% of compute in mid-2026, report claims",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute",
+   "date": "2027-01-01T15:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Open-source driver supports using Nvidia and AMD GPUs with Apple M4",
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads",
+   "date": "2027-01-01T14:40:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs",
+   "url": "https://www.tomshardware.com/pc-components/gpus/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstruction-to-nvidia-amd-and-intel-gpus-claims-up-to-30-percent-speed-lead-over-nvidia-but-only-at-native-4k",
+   "date": "2027-01-01T14:00:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Meet the new tech laws of 2027",
+   "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "date": "2027-01-01T13:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "User details conning AI spambots out of about $960 in crypto after posing as their admin",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/user-details-conning-ai-spambots-out-of-about-usd960-in-crypto-after-posing-as-their-admin-bot-said-no-three-times-before-leaking-its-login-key-and-later-thanked-the-thief",
+   "date": "2027-01-01T12:40:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Car buyers deploy AI agents to out-negotiate car dealerships, cutting potential upsells and revenue",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/auto-dealers-face-relentless-ai-negotiators-cutting-potential-upsells-and-revenue-would-be-customers-use-ai-agents-to-get-the-best-out-the-door-price",
+   "date": "2027-01-01T12:20:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Tell HN: You can't ever change your Anthropic email",
+   "url": "https://news.ycombinator.com/item?id=51145835",
+   "date": "2027-01-01T12:02:37.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Developer jams a sub-1MB AI model onto a TI-84 calculator that writes its own programs offline",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb",
+   "date": "2027-01-01T11:40:00.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -78,12 +132,6 @@
    "date": "2026-12-31T17:00:00.000Z"
   },
   {
-   "source": "Hacker News",
-   "title": "Claude Sift Beacon Evidence",
-   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-   "date": "2026-12-31T16:22:24.000Z"
-  },
-  {
    "source": "Tom's Hardware",
    "title": "Whistleblower claims Supermicro CEO knew about bribes in AI GPU smuggling scheme",
    "url": "https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years",
@@ -96,40 +144,10 @@
    "date": "2026-12-31T13:57:20.000Z"
   },
   {
-   "source": "Tom's Hardware",
-   "title": "Open-source Nouveau Linux driver reaches 60% of Nvidia's binary performance",
-   "url": "https://www.tomshardware.com/software/linux/open-source-nouveau-linux-driver-reaches-60-percent-of-nvidias-binary-performance-year-on-year-10-percent-speed-bump-is-welcome-news-for-open-source-gamers",
-   "date": "2026-12-31T13:20:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail",
-   "date": "2026-12-31T12:44:28.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Software engineer cracks Nintendo Switch 2 dock check with GPT-6.3 Astra and Gemini Neon",
-   "url": "https://www.tomshardware.com/video-games/nintendo/software-engineer-cracks-nintendo-switch-2-dock-check-with-gpt-6-3-astra-and-gemini-neon-1-907-byte-patch-turns-baseus-usb-c-hub-into-a-4k-60hz-hdr-dock",
-   "date": "2026-12-31T12:20:00.000Z"
-  },
-  {
    "source": "The Verge AI",
    "title": "2026’s biggest power play",
    "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
    "date": "2026-12-31T12:00:00.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "AI is destroying the UK job market — recruitment firm reports a near 80% drop in jobs for graduates, and programming roles are among the most impacted",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted",
-   "date": "2026-12-30T18:59:33.000Z"
-  },
-  {
-   "source": "Tom's Hardware",
-   "title": "Chinese chip smuggler builds legitimate data center business while selling $400 million worth of banned Nvidia chips",
-   "url": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips",
-   "date": "2026-12-30T17:45:00.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -214,12 +232,6 @@
    "title": "A guide to Congress’ big plans for Big Tech",
    "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
    "date": "2026-12-29T13:00:00.000Z"
-  },
-  {
-   "source": "The Verge AI",
-   "title": "Anthropic removes Claude feature that silently scanned your devices",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-   "date": "2026-12-29T11:11:29.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -352,18 +364,6 @@
    "title": "Bots have taken over the internet. The data confirms it",
    "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
    "date": "2026-12-16T14:00:00.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Modernizing enterprise infrastructure for AI",
-   "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-   "date": "2026-12-16T13:30:00.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Making data security an advantage in the AI era",
-   "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-   "date": "2026-12-16T13:00:00.000Z"
   }
  ]
 }

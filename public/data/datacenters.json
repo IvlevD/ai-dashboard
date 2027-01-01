@@ -1,6 +1,6 @@
 {
- "asOf": "2027-01-01T06:56:02.183Z",
- "fetchedAt": "2027-01-01T06:56:02.183Z",
+ "asOf": "2027-01-01T17:25:46.382Z",
+ "fetchedAt": "2027-01-01T17:25:46.382Z",
  "status": "live",
  "source": "Epoch AI — Frontier Data Centers dataset (CC BY 4.0)",
  "sourceUrl": "https://epoch.ai/data/data-centers",
@@ -249,17 +249,6 @@
    "project": ""
   },
   {
-   "name": "OpenAI Stargate UAE",
-   "h100e": 252653,
-   "powerMW": 200,
-   "costB": 7.6,
-   "owner": "G42",
-   "users": "OpenAI",
-   "chips": "B300",
-   "country": "United Arab Emirates",
-   "project": "Stargate"
-  },
-  {
    "name": "QTS Richmond 1",
    "h100e": 242547,
    "powerMW": 238,
@@ -335,6 +324,17 @@
    "chips": "Trainium2",
    "country": "United States",
    "project": "Project Rainier"
+  },
+  {
+   "name": "Google Bristow",
+   "h100e": 209861,
+   "powerMW": 238,
+   "costB": 9,
+   "owner": "Google",
+   "users": "Google DeepMind",
+   "chips": "TPU v5e,TPU v5p,TPU v6e,TPU v7",
+   "country": "United States",
+   "project": ""
   }
  ]
 }
