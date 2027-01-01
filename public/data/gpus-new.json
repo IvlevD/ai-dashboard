@@ -1,6 +1,6 @@
 {
  "asOf": "2027-01-01",
- "fetchedAt": "2027-01-01T17:25:46.634Z",
+ "fetchedAt": "2027-01-01T23:38:51.757Z",
  "status": "live",
  "source": "Lowest new in-stock US price — rtx.live (NVIDIA), vga.live (AMD), IT Creations (RTX 3090); MSRP = launch price",
  "sourceUrl": "https://rtx.live/",
@@ -47,7 +47,7 @@
    "label": "RTX 5070",
    "slug": "rtx-5070",
    "msrp": 549,
-   "newLow": 910,
+   "newLow": 920,
    "newSrc": "rtx.live, in stock (as of 2027-01-01)",
    "newUrl": "https://rtx.live/",
    "asOf": "2027-01-01"
