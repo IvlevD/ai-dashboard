@@ -1,81 +1,81 @@
 {
- "asOf": "2026-12-31T23:37:31.047Z",
- "fetchedAt": "2026-12-31T23:37:31.047Z",
+ "asOf": "2027-01-01T06:56:02.167Z",
+ "fetchedAt": "2027-01-01T06:56:02.167Z",
  "status": "live",
  "source": "OpenRouter rankings — top models by tokens (week view)",
  "sourceUrl": "https://openrouter.ai/rankings",
  "items": [
   {
    "slug": "deepseek/deepseek-v4.1-flash",
-   "tokens": 161418350100321
+   "tokens": 163542763318190
   },
   {
    "slug": "tencent/hy4.1-flash",
-   "tokens": 24887059358117
+   "tokens": 25675022912740
   },
   {
    "slug": "openai/gpt-6-luna",
-   "tokens": 7063434997329
+   "tokens": 6991279786811
   },
   {
    "slug": "z-ai/glm-5.3-flash",
-   "tokens": 6460382959035
+   "tokens": 6708074489779
   },
   {
    "slug": "moonshotai/kimi-k3.1-pro",
-   "tokens": 5825962677920
+   "tokens": 5698309930091
   },
   {
    "slug": "meta/muse-ember-1.1",
-   "tokens": 5606350883420
+   "tokens": 5217432311253
   },
   {
    "slug": "minimax/minimax-m4",
-   "tokens": 4376982742482
+   "tokens": 4893268370328
   },
   {
    "slug": "anthropic/claude-opus-5.5",
-   "tokens": 4049778167891
+   "tokens": 4027023883474
   },
   {
    "slug": "mistralai/mistral-5-flash",
-   "tokens": 3544119765689
+   "tokens": 3756586878988
   },
   {
    "slug": "nvidia/nemotron-3.5-super-vl",
-   "tokens": 3295652797309
-  },
-  {
-   "slug": "perplexity/pplx-decider-v1.3",
-   "tokens": 3092772892599
-  },
-  {
-   "slug": "google/gemini-4-neon",
-   "tokens": 2726185882935
-  },
-  {
-   "slug": "anthropic/claude-haiku-5.5",
-   "tokens": 2715340990854
+   "tokens": 3205325753359
   },
   {
    "slug": "moonshotai/kimi-k3.2-flash",
-   "tokens": 2660226329775
+   "tokens": 3152025717198
+  },
+  {
+   "slug": "perplexity/pplx-decider-v1.3",
+   "tokens": 2988374793378
+  },
+  {
+   "slug": "anthropic/claude-haiku-5.5",
+   "tokens": 2684152164314
+  },
+  {
+   "slug": "google/gemini-4-neon",
+   "tokens": 2628672159743
   },
   {
    "slug": "minimax/minimax-m3.1-flash",
-   "tokens": 2603669079279
+   "tokens": 2583358342900
   },
   {
    "slug": "typesafe/jev-1.16",
-   "tokens": 2401114115934
+   "tokens": 2579401600824
   },
   {
    "slug": "qwen/qwen4-35b-a3b",
-   "tokens": 2270106199209
+   "tokens": 2253738697299
   },
   {
    "slug": "typesafe/jev-1.13",
-   "tokens": 2229721125452
+   "tokens": 2175844661823
   }
  ]
 }

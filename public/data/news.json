@@ -1,13 +1,37 @@
 {
- "asOf": "2026-12-31T19:52:04.000Z",
- "fetchedAt": "2026-12-31T23:38:01.116Z",
+ "asOf": "2026-12-31T22:05:10.000Z",
+ "fetchedAt": "2027-01-01T06:56:02.609Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
  "items": [
   {
+   "source": "Hacker News",
+   "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+   "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+   "date": "2026-12-31T22:05:10.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+   "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+   "date": "2026-12-31T22:05:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Ask HN: Good alternatives to Claude?",
+   "url": "https://news.ycombinator.com/item?id=51139409",
+   "date": "2026-12-31T22:05:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Grok 5",
+   "url": "https://spacexsi.com/news/grok-5",
+   "date": "2026-12-31T20:43:39.000Z"
+  },
+  {
    "source": "Tom's Hardware",
-   "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027",
+   "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography",
    "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
    "date": "2026-12-31T19:52:04.000Z"
   },
@@ -19,9 +43,15 @@
   },
   {
    "source": "Tom's Hardware",
-   "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio",
+   "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio",
    "date": "2026-12-31T19:07:12.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
+   "url": "https://river.ai/river-1-base",
+   "date": "2026-12-31T18:35:42.000Z"
   },
   {
    "source": "TechCrunch AI",
@@ -31,13 +61,13 @@
   },
   {
    "source": "Tom's Hardware",
-   "title": "Oracle’s $43 billion Michigan data center has 12-year tax break halted — Judge orders freeze just two days before it would have taken effect",
+   "title": "Oracle’s $43 billion Michigan data center has 12-year tax break halted",
    "url": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect",
    "date": "2026-12-31T18:10:58.000Z"
   },
   {
    "source": "Tom's Hardware",
-   "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27",
+   "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
    "date": "2026-12-31T17:32:23.000Z"
   },
@@ -46,6 +76,12 @@
    "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies",
    "url": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process",
    "date": "2026-12-31T17:00:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Claude Sift Beacon Evidence",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "date": "2026-12-31T16:22:24.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -328,42 +364,6 @@
    "title": "Making data security an advantage in the AI era",
    "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
    "date": "2026-12-16T13:00:00.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "AI taught robots to think. Now they need to learn to move.",
-   "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-   "date": "2026-12-15T08:24:23.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-   "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-   "date": "2026-12-14T21:38:06.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "VMware now requires “entitlement-verified logins” to access support articles",
-   "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
-   "date": "2026-12-11T21:21:37.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-   "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-   "date": "2026-12-10T21:02:53.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
-   "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-   "date": "2026-12-09T19:24:38.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "Microsoft president says AI models converse using \"language\" humans don&#039;t understand",
-   "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-   "date": "2026-12-08T19:44:47.000Z"
   }
  ]
 }
