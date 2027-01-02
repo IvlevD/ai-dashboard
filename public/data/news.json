@@ -1,6 +1,6 @@
 {
  "asOf": "2027-01-01T21:08:31.000Z",
- "fetchedAt": "2027-01-01T23:39:01.908Z",
+ "fetchedAt": "2027-01-02T06:17:24.404Z",
  "status": "live",
  "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
  "sourceUrl": "https://hnrss.org/",
@@ -10,6 +10,12 @@
    "title": "Plaud says a hacker may have accessed your private recordings and conversations",
    "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
    "date": "2027-01-01T21:08:31.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Detecting speech without AI in just 18 KiB of C",
+   "url": "https://arxiv.org/abs/2612.49265",
+   "date": "2027-01-01T20:54:03.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -42,10 +48,22 @@
    "date": "2027-01-01T16:56:47.000Z"
   },
   {
+   "source": "Hacker News",
+   "title": "Newer Claude seems more willing to implement user tracking",
+   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "date": "2027-01-01T16:38:30.000Z"
+  },
+  {
    "source": "Tom's Hardware",
    "title": "Anthropic's ongoing privacy firestorm tests the case for locally run AI",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ongoing-privacy-firestorm-tests-the-case-for-locally-run-ai-2027-sets-the-stage-for-a-fierce-battle-between-open-weights-and-cloud-models",
    "date": "2027-01-01T16:20:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "The frustrations of Show HN in the AI age",
+   "url": "https://timjansen.id/p/feed/post/21",
+   "date": "2027-01-01T15:42:20.000Z"
   },
   {
    "source": "Tom's Hardware",
@@ -60,10 +78,22 @@
    "date": "2027-01-01T14:40:00.000Z"
   },
   {
+   "source": "Hacker News",
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "url": "https://news.ycombinator.com/item?id=51147014",
+   "date": "2027-01-01T14:12:19.000Z"
+  },
+  {
    "source": "Tom's Hardware",
    "title": "Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs",
    "url": "https://www.tomshardware.com/pc-components/gpus/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstruction-to-nvidia-amd-and-intel-gpus-claims-up-to-30-percent-speed-lead-over-nvidia-but-only-at-native-4k",
    "date": "2027-01-01T14:00:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Ask HN: What career will you switch to when AI replaces developers?",
+   "url": "https://news.ycombinator.com/item?id=51146328",
+   "date": "2027-01-01T13:04:49.000Z"
   },
   {
    "source": "The Verge AI",
@@ -334,36 +364,6 @@
    "title": "Bots have taken over the internet. The data confirms it",
    "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
    "date": "2026-12-16T14:00:00.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Modernizing enterprise infrastructure for AI",
-   "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-   "date": "2026-12-16T13:30:00.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "Making data security an advantage in the AI era",
-   "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-   "date": "2026-12-16T13:00:00.000Z"
-  },
-  {
-   "source": "MIT Tech Review AI",
-   "title": "AI taught robots to think. Now they need to learn to move.",
-   "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-   "date": "2026-12-15T08:24:23.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-   "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-   "date": "2026-12-14T21:38:06.000Z"
-  },
-  {
-   "source": "Ars Technica",
-   "title": "VMware now requires “entitlement-verified logins” to access support articles",
-   "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
-   "date": "2026-12-11T21:21:37.000Z"
   }
  ]
 }

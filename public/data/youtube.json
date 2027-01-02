@@ -148,5 +148,9 @@
    "fetchedAt": "2027-01-01T23:38:51.349Z",
    "thumb": "https://i.ytimg.com/vi/lLYHbagSFko/mqdefault.jpg"
   }
- ]
+ ],
+ "stale": true,
+ "staleSince": "2027-01-02T06:17:24.698Z",
+ "lastAttemptAt": "2027-01-02T06:17:24.698Z",
+ "error": "no YouTube feeds"
 }

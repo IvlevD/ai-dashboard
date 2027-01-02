@@ -1,6 +1,6 @@
 {
- "asOf": "2027-01-01",
- "fetchedAt": "2027-01-01T23:38:51.757Z",
+ "asOf": "2027-01-02",
+ "fetchedAt": "2027-01-02T06:17:24.055Z",
  "status": "live",
  "source": "Lowest new in-stock US price — rtx.live (NVIDIA), vga.live (AMD), IT Creations (RTX 3090); MSRP = launch price",
  "sourceUrl": "https://rtx.live/",
@@ -10,9 +10,9 @@
    "slug": "rtx-5090",
    "msrp": 1999,
    "newLow": 6900,
-   "newSrc": "rtx.live, in stock (as of 2027-01-01)",
+   "newSrc": "rtx.live, in stock (as of 2027-01-02)",
    "newUrl": "https://rtx.live/",
-   "asOf": "2027-01-01"
+   "asOf": "2027-01-02"
   },
   {
    "label": "RTX 3090",
@@ -30,54 +30,54 @@
    "slug": "rtx-5080",
    "msrp": 999,
    "newLow": 1880,
-   "newSrc": "rtx.live, in stock (as of 2027-01-01)",
+   "newSrc": "rtx.live, in stock (as of 2027-01-02)",
    "newUrl": "https://rtx.live/",
-   "asOf": "2027-01-01"
+   "asOf": "2027-01-02"
   },
   {
    "label": "RTX 5070 Ti",
    "slug": "rtx-5070-ti",
    "msrp": 749,
-   "newLow": 1430,
-   "newSrc": "rtx.live, in stock (as of 2027-01-01)",
+   "newLow": 1320,
+   "newSrc": "rtx.live, in stock (as of 2027-01-02)",
    "newUrl": "https://rtx.live/",
-   "asOf": "2027-01-01"
+   "asOf": "2027-01-02"
   },
   {
    "label": "RTX 5070",
    "slug": "rtx-5070",
    "msrp": 549,
    "newLow": 920,
-   "newSrc": "rtx.live, in stock (as of 2027-01-01)",
+   "newSrc": "rtx.live, in stock (as of 2027-01-02)",
    "newUrl": "https://rtx.live/",
-   "asOf": "2027-01-01"
+   "asOf": "2027-01-02"
   },
   {
    "label": "RTX 5060 Ti 16GB",
    "slug": "rtx-5060-ti-16",
    "msrp": 429,
    "newLow": 770,
-   "newSrc": "rtx.live, in stock (as of 2027-01-01)",
+   "newSrc": "rtx.live, in stock (as of 2027-01-02)",
    "newUrl": "https://rtx.live/",
-   "asOf": "2027-01-01"
+   "asOf": "2027-01-02"
   },
   {
    "label": "RX 9070 XT",
    "slug": "rx-9070-xt",
    "msrp": 599,
    "newLow": 970,
-   "newSrc": "vga.live, in stock (as of 2027-01-01)",
+   "newSrc": "vga.live, in stock (as of 2027-01-02)",
    "newUrl": "https://vga.live/",
-   "asOf": "2027-01-01"
+   "asOf": "2027-01-02"
   },
   {
    "label": "RTX 3060 12GB",
    "slug": "rtx-3060-12",
    "msrp": 329,
    "newLow": 390,
-   "newSrc": "rtx.live, in stock (as of 2027-01-01)",
+   "newSrc": "rtx.live, in stock (as of 2027-01-02)",
    "newUrl": "https://rtx.live/",
-   "asOf": "2027-01-01"
+   "asOf": "2027-01-02"
   }
  ]
 }

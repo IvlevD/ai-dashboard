@@ -1,6 +1,6 @@
 {
- "asOf": "2027-01-01",
- "fetchedAt": "2027-01-01T23:38:51.702Z",
+ "asOf": "2027-01-02",
+ "fetchedAt": "2027-01-02T06:17:27.598Z",
  "status": "live",
  "source": "CresvaMent daily index of US eBay ASKING prices (not sold prices)",
  "sourceUrl": "https://cresvament.com/used-datacenter-gpu-prices",
@@ -10,35 +10,35 @@
    "ask": 2695,
    "chg": "-8.6% since Dec 9",
    "listings": 1,
-   "asOf": "2027-01-01"
+   "asOf": "2027-01-02"
   },
   {
    "label": "L4 24GB",
    "ask": 3500,
-   "chg": "-29.3% since Dec 1",
+   "chg": "-29.3% since Dec 2",
    "listings": 3,
-   "asOf": "2027-01-01"
+   "asOf": "2027-01-02"
   },
   {
    "label": "L40S 48GB",
    "ask": 9395,
-   "chg": "+34.2% since Dec 1",
+   "chg": "+34.2% since Dec 2",
    "listings": 5,
-   "asOf": "2027-01-01"
+   "asOf": "2027-01-02"
   },
   {
    "label": "A100 40GB PCIe",
    "ask": 4970,
-   "chg": "-22.3% since Dec 1",
+   "chg": "-0.6% since Dec 2",
    "listings": 2,
-   "asOf": "2027-01-01"
+   "asOf": "2027-01-02"
   },
   {
    "label": "A100 80GB PCIe",
    "ask": 19450,
-   "chg": "+63.5% since Dec 1",
+   "chg": "+63.5% since Dec 2",
    "listings": 4,
-   "asOf": "2027-01-01"
+   "asOf": "2027-01-02"
   }
  ]
 }
