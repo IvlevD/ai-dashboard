@@ -1,0 +1,369 @@
+{
+ "asOf": "2027-01-01T21:08:31.000Z",
+ "fetchedAt": "2027-01-02T06:17:24.404Z",
+ "status": "live",
+ "source": "Hacker News · The Verge AI · TechCrunch AI · Ars Technica · MIT Tech Review AI · Tom's Hardware",
+ "sourceUrl": "https://hnrss.org/",
+ "items": [
+  {
+   "source": "The Verge AI",
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "date": "2027-01-01T21:08:31.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Detecting speech without AI in just 18 KiB of C",
+   "url": "https://arxiv.org/abs/2612.49265",
+   "date": "2027-01-01T20:54:03.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT — latest Adrenalin driver reportedly leaves room for up to 192",
+   "url": "https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192",
+   "date": "2027-01-01T19:10:18.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "AMD's Ryzen 7 7800X3D drops to $329 at Amazon, hitting the lowest price since November",
+   "url": "https://www.tomshardware.com/pc-components/amds-ryzen-7-7800x3d-drops-to-usd329-at-amazon-hitting-the-lowest-price-since-november-get-usd120-off-one-of-the-best-gaming-cpus-on-am5",
+   "date": "2027-01-01T18:20:41.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore providers",
+   "url": "https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers",
+   "date": "2027-01-01T18:02:37.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "date": "2027-01-01T18:00:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "date": "2027-01-01T16:56:47.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Newer Claude seems more willing to implement user tracking",
+   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "date": "2027-01-01T16:38:30.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Anthropic's ongoing privacy firestorm tests the case for locally run AI",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ongoing-privacy-firestorm-tests-the-case-for-locally-run-ai-2027-sets-the-stage-for-a-fierce-battle-between-open-weights-and-cloud-models",
+   "date": "2027-01-01T16:20:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "The frustrations of Show HN in the AI age",
+   "url": "https://timjansen.id/p/feed/post/21",
+   "date": "2027-01-01T15:42:20.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Google's TPUs emerge as Nvidia's chief rival in the AI race with over 25% of compute in mid-2026, report claims",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute",
+   "date": "2027-01-01T15:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Open-source driver supports using Nvidia and AMD GPUs with Apple M4",
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads",
+   "date": "2027-01-01T14:40:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "url": "https://news.ycombinator.com/item?id=51147014",
+   "date": "2027-01-01T14:12:19.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs",
+   "url": "https://www.tomshardware.com/pc-components/gpus/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstruction-to-nvidia-amd-and-intel-gpus-claims-up-to-30-percent-speed-lead-over-nvidia-but-only-at-native-4k",
+   "date": "2027-01-01T14:00:00.000Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Ask HN: What career will you switch to when AI replaces developers?",
+   "url": "https://news.ycombinator.com/item?id=51146328",
+   "date": "2027-01-01T13:04:49.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Meet the new tech laws of 2027",
+   "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "date": "2027-01-01T13:00:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "User details conning AI spambots out of about $960 in crypto after posing as their admin",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/user-details-conning-ai-spambots-out-of-about-usd960-in-crypto-after-posing-as-their-admin-bot-said-no-three-times-before-leaking-its-login-key-and-later-thanked-the-thief",
+   "date": "2027-01-01T12:40:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Car buyers deploy AI agents to out-negotiate car dealerships, cutting potential upsells and revenue",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/auto-dealers-face-relentless-ai-negotiators-cutting-potential-upsells-and-revenue-would-be-customers-use-ai-agents-to-get-the-best-out-the-door-price",
+   "date": "2027-01-01T12:20:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Developer jams a sub-1MB AI model onto a TI-84 calculator that writes its own programs offline",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb",
+   "date": "2027-01-01T11:40:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+   "date": "2026-12-31T19:52:04.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "AI is coming up with math that even experts find strange",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "date": "2026-12-31T19:27:58.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio",
+   "date": "2026-12-31T19:07:12.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "The AI graveyard: a running list of projects and startups that didn&#8217;t make it",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "date": "2026-12-31T18:30:00.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Oracle’s $43 billion Michigan data center has 12-year tax break halted",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect",
+   "date": "2026-12-31T18:10:58.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
+   "date": "2026-12-31T17:32:23.000Z"
+  },
+  {
+   "source": "Tom's Hardware",
+   "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process",
+   "date": "2026-12-31T17:00:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "2026’s biggest power play",
+   "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "date": "2026-12-31T12:00:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "date": "2026-12-30T15:27:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "date": "2026-12-30T14:28:47.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "date": "2026-12-30T13:00:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "The year AI hacked it all",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+   "date": "2026-12-30T12:00:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "date": "2026-12-30T11:00:48.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "date": "2026-12-30T00:02:26.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "date": "2026-12-29T23:23:56.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "date": "2026-12-29T22:44:41.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "date": "2026-12-29T20:15:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Nvidia&#8217;s biggest startup bets since 2023, from AI labs to robots",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "date": "2026-12-29T16:05:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "date": "2026-12-29T15:45:00.000Z"
+  },
+  {
+   "source": "The Verge AI",
+   "title": "PlayStation has been training AI on your personal data for months",
+   "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "date": "2026-12-29T13:57:14.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "AI&#8217;s gift to workers in 2027 could be more security holes to patch",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "date": "2026-12-28T22:30:28.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Can a word-guessing game keep AI under control?",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "date": "2026-12-28T21:27:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "date": "2026-12-28T20:33:01.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "2026 was the year that AI changed security forever",
+   "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "date": "2026-12-28T13:00:38.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "date": "2026-12-27T22:15:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "date": "2026-12-27T19:32:22.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "date": "2026-12-27T17:00:00.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "date": "2026-12-26T21:30:32.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "date": "2026-12-26T18:25:12.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "date": "2026-12-25T23:25:29.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "date": "2026-12-24T22:32:42.000Z"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Why tech made us feel insane this year",
+   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "date": "2026-12-24T16:01:28.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "AI is giving people an extreme case of future shock",
+   "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+   "date": "2026-12-24T10:00:00.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "See the data behind our investigation of deaths at the border",
+   "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+   "date": "2026-12-23T17:00:00.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don&#8217;t see it.",
+   "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+   "date": "2026-12-23T17:00:00.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "AI in science: 5 existential questions, answered",
+   "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+   "date": "2026-12-22T10:00:00.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Why biologists sense an AI reckoning ahead",
+   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+   "date": "2026-12-21T19:26:41.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+   "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+   "date": "2026-12-18T22:55:08.000Z"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+   "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+   "date": "2026-12-18T17:23:52.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "These 10 charts show what changed in AI in 2026",
+   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+   "date": "2026-12-17T09:40:09.000Z"
+  },
+  {
+   "source": "MIT Tech Review AI",
+   "title": "Bots have taken over the internet. The data confirms it",
+   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+   "date": "2026-12-16T14:00:00.000Z"
+  }
+ ]
+}

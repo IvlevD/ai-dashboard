@@ -1,0 +1,81 @@
+{
+ "asOf": "2027-01-02T06:17:23.886Z",
+ "fetchedAt": "2027-01-02T06:17:23.886Z",
+ "status": "live",
+ "source": "OpenRouter rankings — top models by tokens (week view)",
+ "sourceUrl": "https://openrouter.ai/rankings",
+ "items": [
+  {
+   "slug": "deepseek/deepseek-v4.1-flash",
+   "tokens": 161619984853383
+  },
+  {
+   "slug": "tencent/hy4.1-flash",
+   "tokens": 24082873752002
+  },
+  {
+   "slug": "openai/gpt-6-luna",
+   "tokens": 6756306356274
+  },
+  {
+   "slug": "z-ai/glm-5.3-flash",
+   "tokens": 6624688053098
+  },
+  {
+   "slug": "moonshotai/kimi-k3.1-pro",
+   "tokens": 5637455505467
+  },
+  {
+   "slug": "minimax/minimax-m4",
+   "tokens": 5317829469366
+  },
+  {
+   "slug": "meta/muse-ember-1.1",
+   "tokens": 4892236796834
+  },
+  {
+   "slug": "anthropic/claude-opus-5.5",
+   "tokens": 4055567809287
+  },
+  {
+   "slug": "moonshotai/kimi-k3.2-flash",
+   "tokens": 3778819241227
+  },
+  {
+   "slug": "mistralai/mistral-5-flash",
+   "tokens": 3646474485918
+  },
+  {
+   "slug": "nvidia/nemotron-3.5-super-vl",
+   "tokens": 2844889547967
+  },
+  {
+   "slug": "perplexity/pplx-decider-v1.3",
+   "tokens": 2788655205143
+  },
+  {
+   "slug": "typesafe/jev-1.16",
+   "tokens": 2742330406294
+  },
+  {
+   "slug": "anthropic/claude-haiku-5.5",
+   "tokens": 2653333285136
+  },
+  {
+   "slug": "google/gemini-4-neon",
+   "tokens": 2550418540225
+  },
+  {
+   "slug": "minimax/minimax-m3.1-flash",
+   "tokens": 2546375423644
+  },
+  {
+   "slug": "qwen/qwen4-35b-a3b",
+   "tokens": 2249082349655
+  },
+  {
+   "slug": "typesafe/jev-1.13",
+   "tokens": 2173437761158
+  }
+ ]
+}

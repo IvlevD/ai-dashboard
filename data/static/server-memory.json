@@ -1,0 +1,14 @@
+{
+ "asOf": "2026-11-10", "status": "snapshot",
+ "source": "Capital & Compute server RAM tracker (DatacenterDisk listings), DIMMsum used RDIMM, TrendForce spot, Team Group via Tom's Hardware",
+ "sourceUrl": "https://capitalandcompute.net/memory-prices/server/",
+ "rdimmDDR5": {"asOf":"2026-11-03","sourceUrl":"https://capitalandcompute.net/memory-prices/server/","items":[
+   {"label":"16GB","price":639},{"label":"32GB","price":1300},{"label":"64GB","price":2245},{"label":"96GB","price":3950},{"label":"128GB","price":5000,"note":"last in-stock read Sep 26"},{"label":"256GB","price":7520}]},
+ "rdimmDDR4Used": {"asOf":"2026-11-10","sourceUrl":"https://dimmsum.com/ddr4/32gb-2666-rdimm","items":[
+   {"label":"32GB DDR4-2400 RDIMM (used)","low":175,"medianAsk":195,"url":"https://dimmsum.com/ddr4/32gb-2400-rdimm"},
+   {"label":"32GB DDR4-2666 RDIMM (used)","low":190,"medianAsk":280,"url":"https://dimmsum.com/ddr4/32gb-2666-rdimm"}]},
+ "dramSpot": {"asOf":"2026-11-10","sourceUrl":"https://www.trendforce.com/price/dram/dram_contract","items":[
+   {"label":"DDR5 16Gb chip (spot avg)","price":60.167},{"label":"DDR4 16Gb chip (spot avg)","price":79.99},
+   {"label":"DDR5 UDIMM 16GB module (spot, Nov 2)","price":243.33}]},
+ "contractChange": {"label":"DDR5 16Gb contract price","from":8.70,"fromDate":"2025-10","to":48,"toDate":"2026-09","sourceUrl":"https://www.tomshardware.com/pc-components/dram/team-group-ceo-warns-memory-crisis-could-reach-point-where-even-money-cant-buy-goods-will-get-worse-next-year-with-no-downward-trend-in-price-whatsoever"}
+}

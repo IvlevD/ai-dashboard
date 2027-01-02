@@ -1,0 +1,20 @@
+{
+ "asOf": "2026-11-09", "status": "snapshot",
+ "source": "Underclassic — Local AI computers compared (US list prices)",
+ "sourceUrl": "https://underclassic.com/home-ai-computers.html",
+ "items": [
+  {"name":"Mac mini (M6, 16GB)","maker":"Apple","price":899,"memGB":16,"bwGBs":null,"type":"unified"},
+  {"name":"Oki Home","maker":"Oki","price":2299,"memGB":16,"bwGBs":448,"type":"VRAM (RTX 5060 Ti)","note":"Batch 2, ships Q1 2027"},
+  {"name":"GMKtec EVO-X2 64GB","maker":"GMKtec","price":2199.99,"memGB":64,"bwGBs":256,"type":"unified (Strix Halo)"},
+  {"name":"Ghost Core","maker":"Ghost","price":3499,"memGB":24,"bwGBs":432,"type":"VRAM (RTX PRO 4000)"},
+  {"name":"GMKtec EVO-X2 128GB","maker":"GMKtec","price":3499.99,"memGB":128,"bwGBs":256,"type":"unified (Strix Halo)"},
+  {"name":"AMD Ryzen AI Halo 128GB","maker":"AMD","price":3999.99,"memGB":128,"bwGBs":256,"type":"unified (Strix Halo)"},
+  {"name":"GB10 partner box 64GB","maker":"ASUS/Dell/HP/Lenovo","price":4999,"memGB":64,"bwGBs":273,"type":"unified (GB10)"},
+  {"name":"Mac Studio M5 Max 128GB","maker":"Apple","price":5099,"memGB":128,"bwGBs":614,"type":"unified","note":"price \"about\" per source"},
+  {"name":"Surface RTX Spark Dev Box","maker":"Microsoft","price":5999.99,"memGB":128,"bwGBs":null,"type":"unified (RTX Spark)"},
+  {"name":"TOPC TXA2 192GB","maker":"TOPC","price":6499,"memGB":192,"bwGBs":273,"type":"unified (AI Max+ PRO 495)","note":"Black Friday price"},
+  {"name":"Framework Desktop 192GB","maker":"Framework","price":6799,"memGB":192,"bwGBs":273,"type":"unified (AI Max+ PRO 495)"},
+  {"name":"NVIDIA DGX Spark 128GB","maker":"NVIDIA","price":6950,"memGB":128,"bwGBs":273,"type":"unified (GB10)"},
+  {"name":"tinybox (4× RX 9070 XT)","maker":"tiny corp","price":11000,"memGB":64,"bwGBs":null,"type":"VRAM (4 GPUs)"}
+ ]
+}
